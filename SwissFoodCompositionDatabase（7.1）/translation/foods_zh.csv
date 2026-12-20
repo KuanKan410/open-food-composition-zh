@@ -88,7 +88,7 @@
 756-FSVO-G1017,甜椒，绿色，炖煮（无脂肪和盐添加）,"Bell pepper, green, stewed (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G360,甜椒，红色，生的,"Bell pepper, red, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1018,甜椒，红色，炖煮（无脂肪和盐添加）,"Bell pepper, red, stewed (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G851,柏林糕点,Berliner pastry,Q1,Berliner 为德国柏林式糕点（果酱夹心油炸面团），无统一中文名，按字面译,FSVO (Switzerland),CH,en,,44,2026-07-01
+756-FSVO-G851,柏林糕点,Berliner pastry,Q2,Berliner 为德国柏林式糕点（果酱夹心油炸面团），无统一中文名，按字面译,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G1211,伯尔尼阿尔卑斯奶酪,Bernese alp cheese,Q1,,FSVO (Switzerland),CH,en,,19,2026-07-01
 756-FSVO-G1212,伯尔尼切片奶酪,Bernese cheese for slicing,Q1,,FSVO (Switzerland),CH,en,,22,2026-07-01
 756-FSVO-G790,伯尔尼舌肠,Bernese tongue sausage,Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -107,7 +107,7 @@
 756-FSVO-G1596,黑莓派，自制，烘焙（蛋糕面团）,"Blackberry pie, homemade, baked (with cake dough)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1594,黑莓派，自制，烘焙（千层酥皮）,"Blackberry pie, homemade, baked (with puff pastry)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G383,黑莓，新鲜,"Blackberry, fresh",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G13395,法式鲜奶酪，原味，低脂,"Blanc battu, plain, low fat",Q1,Blanc battu 为搅打法式鲜奶酪，原文仅 low fat，不额外推入脱脂,FSVO (Switzerland),CH,en,,44,2026-07-01
+756-FSVO-G13395,法式鲜奶酪，原味，低脂,"Blanc battu, plain, low fat",Q2,Blanc battu 为搅打法式鲜奶酪，原文仅 low fat，不额外推入脱脂,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G1191,蓝纹奶酪（平均）,Blue cheese (average),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14101,蓝莓，冷冻干燥,"Blueberry, freeze-dried",Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
 756-FSVO-G389,蓝莓，生的,"Blueberry, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -147,7 +147,7 @@
 756-FSVO-G901,黄油蛋糕,Butter cake,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G836,黄油可颂，白色,"Butter croissant, white",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G834,黄油可颂，全麦,"Butter croissant, wholemeal",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G49,自选黄油,Butter of choice,Q1,原文 Butter of choice，指任选类型黄油，具体类型未指明,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G49,自选黄油,Butter of choice,Q2,原文 Butter of choice，指任选类型黄油，具体类型未指明,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G191,黄油，40% 脂肪,"Butter, 40% fat",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G60,黄油，奶酪乳品厂制,"Butter, cheese dairy",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G50,澄清黄油,"Butter, clarified",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -159,8 +159,8 @@
 756-FSVO-G1167,甘蓝类蔬菜（平均），生的,"Cabbage vegetables (average), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1176,蛋糕面团（含黄油），生的,"Cake dough (with butter), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G906,蛋糕面团（含植物脂），生的,"Cake dough (with vegetable fat), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G13417,蛋糕面团，整块（含黄油），生的,"Cake dough, whole (with butter), raw",Q1,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译",FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G13416,蛋糕面团，整块（含植物脂），生的,"Cake dough, whole (with vegetable fat), raw",Q1,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译",FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G13417,蛋糕面团，整块（含黄油），生的,"Cake dough, whole (with butter), raw",Q2,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译",FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G13416,蛋糕面团，整块（含植物脂），生的,"Cake dough, whole (with vegetable fat), raw",Q2,"原文 Cake dough, whole 中 whole 含义不明确（疑为整块/未分份），按字面译",FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G877,费南雪蛋糕,Cake financier,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G916,胡萝卜蛋糕,Cake with carrots,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G10486,卡里莫乔（红葡萄酒混合可乐）,Calimocho (red wine mixed with cola),Q1,Calimocho 通行音译卡里莫乔；红葡萄酒混合可乐饮品,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -176,7 +176,7 @@
 756-FSVO-G14282,刺山柑，醋腌渍,"Capers, pickled in vinegar",Q1,,FSVO (Switzerland),CH,en,,43,2026-07-01
 756-FSVO-G1121,卡布奇诺（不含巧克力粉），无添加糖,"Cappuccino (without chocolate powder), no sugar added",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1692,Capuns，预制,"Capuns, prepared",Q2,瑞士格劳宾登州传统菜肴，无通行中文名，保留原文,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G14060,狂欢节糕点,Carnival pastry,Q1,原文仅作 Carnival pastry，未指明具体糕点种类，按字面译,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G14060,狂欢节糕点,Carnival pastry,Q2,原文仅作 Carnival pastry，未指明具体糕点种类，按字面译,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G566,胡萝卜汁,Carrot juice,Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
 756-FSVO-G355,胡萝卜，生的,"Carrot, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1002,胡萝卜，蒸制（无盐添加）,"Carrot, steamed (without addition of salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -210,7 +210,7 @@
 756-FSVO-G1545,樱桃派，自制，烘焙（千层酥皮）,"Cherry pie, homemade, baked (with puff pastry)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G394,樱桃，生的,"Cherry, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1052,樱桃，炖煮，沥干（无添加糖）,"Cherry, stewed, drained (without addition of sugar)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G14300,栗子泥（制细条用）,Chestnut puree (for vermicelli),Q1,原文 (for vermicelli) 指瑞士甜点 Vermicelles 用栗子泥挤成细条状，按字面译,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G14300,栗子泥（制细条用）,Chestnut puree (for vermicelli),Q2,原文 (for vermicelli) 指瑞士甜点 Vermicelles 用栗子泥挤成细条状，按字面译,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G272,栗子，生的,"Chestnut, raw",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G14301,栗子，烤制,"Chestnut, roasted",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G13457,奇亚籽,Chia seed,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -254,8 +254,8 @@
 756-FSVO-G876,肉桂曲奇，星形，自制,"Cinnamon cookie, star-shaped, homemade",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1126,柑橘类水果（平均），生的,"Citrus fruits (average), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1683,鸡尾酒酱，以菜籽油蛋黄酱调制，自制,"Cocktail sauce with rapeseed mayonnaise, home-made",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G14303,椰蓉蛋白霜饼,Coco macaroon,Q1,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G888,椰蓉蛋白霜饼，自制,"Coco macaroon, homemade",Q1,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G14303,椰蓉蛋白霜饼,Coco macaroon,Q2,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G888,椰蓉蛋白霜饼，自制,"Coco macaroon, homemade",Q2,Coco macaroon 为椰蓉蛋白霜饼干（macaroon），采用描述性译名,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14220,可可饮料，加糖，调制（加牛奶）,"Cocoa beverage, with sugar, prepared (with milk)",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G978,可可粉，脱油，无糖,"Cocoa powder, deoiled, without sugar",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G581,可可粉，无糖,"Cocoa powder, without sugar",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -305,7 +305,7 @@
 756-FSVO-G987,蔓越莓，新鲜,"Cranberry, fresh",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1195,奶油（平均）,Cream (average),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G567,奶油奶酪，至少 60% fidm,"Cream cheese, min. 60% fidm",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
-756-FSVO-G924,奶油夹心酥皮点心,Cream slice,Q1,Cream slice（瑞士 Cremeschnitte 类奶油酥皮糕点），描述性意译,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G924,奶油夹心酥皮点心,Cream slice,Q2,Cream slice（瑞士 Cremeschnitte 类奶油酥皮糕点），描述性意译,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G65,奶油，35% 脂肪，巴氏杀菌,"Cream, 35% fat, pasteurized",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G66,奶油，35% 脂肪，超高温灭菌,"Cream, 35% fat, UHT",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G798,奶油，至少 45 % 乳脂，巴氏杀菌,"Cream, at least 45 % milk fat, pasteurized",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -337,7 +337,7 @@
 756-FSVO-G14208,阿尔萨斯法式披萨用面团，烘焙,"Dough for french pizza from Alsace, baked",Q1,french pizza from Alsace 指阿尔萨斯火焰薄饼（tarte flambée）,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G709,干肉（霍贝尔、格劳宾登、瓦莱、提契诺干肉）,"Dried meat (Hobel-, Bündner-, Walliser-, Tessiner- dried meat)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G47,饮用水（瑞士平均）,Drinking water (average Switzerland),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G10535,焦糖牛奶酱,Dulce de Leche,Q1,Dulce de Leche 为拉美甜牛奶酱，描述性意译焦糖牛奶酱,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G10535,焦糖牛奶酱,Dulce de Leche,Q2,Dulce de Leche 为拉美甜牛奶酱，描述性意译焦糖牛奶酱,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G423,硬粒小麦粗粒粉,Durum wheat semolina,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14192,硬粒小麦，预煮去壳籽粒，熟制（无脂肪和盐添加）,"Durum wheat, precooked hulled grain, cooked (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14160,毛豆（未成熟大豆），去壳，冷冻,"Edamame (immature soy bean), shelled, frozen",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -390,7 +390,7 @@
 756-FSVO-G1186,馥芮白（多奶），无添加糖,"Flat white (much milk), no sugar added",Q1,Flat white 通行译名馥芮白（澳白）,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1187,馥芮白，无添加糖,"Flat white, no sugar added",Q1,Flat white 通行译名馥芮白（澳白）,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G13405,亚麻籽油，冷榨,"Flaxseed oil, cold pressed",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G14007,佛罗伦萨饼干,Florentine,Q1,Florentine 为杏仁焦糖酥脆饼干（法式 Florentin），无统一中文名,FSVO (Switzerland),CH,en,,43,2026-07-01
+756-FSVO-G14007,佛罗伦萨饼干,Florentine,Q2,Florentine 为杏仁焦糖酥脆饼干（法式 Florentin），无统一中文名,FSVO (Switzerland),CH,en,,43,2026-07-01
 756-FSVO-G13351,比目鱼，鱼柳，蒸制（无脂肪和盐添加）,"Flounder, filet, steamed (without addition of fat and Salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G481,比目鱼，生的,"Flounder, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1135,面粉（平均）,Flour (average),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -404,7 +404,7 @@
 756-FSVO-G1694,面粉煎蛋饼，加糖和肉桂，预制,"Flour omelette with sugar and cinnamon, prepared",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1522,面粉煎蛋饼，自制，预制,"Flour omelette, homemade, prepared",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1136,面粉，白面粉和半白面粉（平均）,"Flour, white and semi-white (average)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G1475,芝士火锅（moitié-moitié），预制,"Fondue moitié-moitié, prepared",Q1,moitié-moitié 为瑞士芝士火锅做法名（两种奶酪各半），保留原名,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G1475,芝士火锅（moitié-moitié），预制,"Fondue moitié-moitié, prepared",Q2,moitié-moitié 为瑞士芝士火锅做法名（两种奶酪各半），保留原名,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G797,芝士火锅，预制,"Fondue, prepared",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1476,芝士火锅，加苹果酒，预制,"Fondue, prepared with cider",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G10450,炸薯条（烤箱烘焙），无盐添加,"French fries (baked in the oven), unsalted",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -476,11 +476,11 @@
 756-FSVO-G270,榛子,Hazelnut,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G703,榛子巧克力涂抹酱,Hazelnut-chocolate spread,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G903,榛子曲奇,Hazelnut cookie,Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
-756-FSVO-G869,榛子蛋白饼，自制,"Hazelnut macaroon, homemade",Q1,macaroon 指蛋白坚果酥饼（非意式马卡龙），此处为榛子版,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G869,榛子蛋白饼，自制,"Hazelnut macaroon, homemade",Q2,macaroon 指蛋白坚果酥饼（非意式马卡龙），此处为榛子版,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14108,榛子油,Hazelnut oil,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14091,大麻籽油,Hempseed oil,Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G666,荷兰酱,Hollandaise sauce,Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
-756-FSVO-G472,花源蜂蜜,"Honey, from flowers",Q1,原文 from flowers 指花源蜂蜜（Blütenhonig），非花蜜（nectar）,FSVO (Switzerland),CH,en,,39,2026-07-01
+756-FSVO-G472,花源蜂蜜,"Honey, from flowers",Q2,原文 from flowers 指花源蜂蜜（Blütenhonig），非花蜜（nectar）,FSVO (Switzerland),CH,en,,39,2026-07-01
 756-FSVO-G1670,马肉炖肉块，带酱汁，预制,"Horse ragout with sauce, prepared",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G13328,马肉，菲力，煎制（无脂肪和盐添加）,"Horse, filet, pan fried (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G685,马肉，菲力，生的,"Horse, filet, raw",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -489,7 +489,7 @@
 756-FSVO-G652,猎人酱,Huntsman sauce,Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
 756-FSVO-G13960,冰淇淋棒或雪糕棒，巧克力涂层,"Ice cream bar or stick, chocolate coated",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G13959,冰淇淋蛋筒,Ice cream cone,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G694,乳制水果冰淇淋,"Ice cream, dairy, fruit",Q1,"原文 Ice cream, dairy, fruit，指乳基水果冰淇淋，按成分顺序译",FSVO (Switzerland),CH,en,,44,2026-07-01
+756-FSVO-G694,乳制水果冰淇淋,"Ice cream, dairy, fruit",Q2,"原文 Ice cream, dairy, fruit，指乳基水果冰淇淋，按成分顺序译",FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G14206,风味冰淇淋,"Ice cream, with flavor",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G804,冰茶，加糖,"Ice Tea, sweetened",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G459,冰山生菜，生的,"Iceberg lettuce, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -579,8 +579,8 @@
 756-FSVO-G13318,肉类，切碎（牛肉、犊牛肉、猪肉、禽肉平均），煎制（无脂肪和盐添加）,"Meat, chopped (average of beef, veal, pork, poultry), pan fried (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1104,肉类，切碎（牛肉、犊牛肉、猪肉、禽肉平均），生的,"Meat, chopped (average of beef, veal, pork, poultry), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G399,甜瓜，哈密瓜（网纹甜瓜），生的,"Melon, cantaloupe (sweet melon), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G14289,蛋白霜壳,"Meringue, shell",Q1,"原文 Meringue, shell 指壳状蛋白霜（马林糖壳）",FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G879,米兰曲奇，黄油，甜，自制,"Milanese cookie, butter, sweet, homemade",Q1,Milanese cookie 为米兰风味黄油甜曲奇，按字面与成分顺序译,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G14289,蛋白霜壳,"Meringue, shell",Q2,"原文 Meringue, shell 指壳状蛋白霜（马林糖壳）",FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G879,米兰曲奇，黄油，甜，自制,"Milanese cookie, butter, sweet, homemade",Q2,Milanese cookie 为米兰风味黄油甜曲奇，按字面与成分顺序译,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1194,牛奶（平均）,Milk (average),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G195,牛奶巧克力,Milk chocolate,Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G642,坚果夹心牛奶巧克力（巧克力棒）,Milk chocolate filled with nuts (chocolate bar),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -588,13 +588,13 @@
 756-FSVO-G612,牛奶巧克力，含坚果,Milk chocolate with nuts,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G641,牛奶巧克力，含葡萄干、坚果、杏仁,"Milk chocolate with raisins, nuts, almonds",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G654,牛奶巧克力，酒精夹心,"Milk chocolate, filled with alcohol",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G655,牛奶巧克力，奶油夹心（榛子巧克力酱，牛轧糖）,"Milk chocolate, filled with cream (gianduja, nougat)",Q1,gianduja 为意大利榛子牛奶巧克力酱（吉安杜亚）,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G655,牛奶巧克力，奶油夹心（榛子巧克力酱，牛轧糖）,"Milk chocolate, filled with cream (gianduja, nougat)",Q2,gianduja 为意大利榛子牛奶巧克力酱（吉安杜亚）,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G59,牛奶，半脱脂，巴氏杀菌,"Milk partially skimmed, pasteurized",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G61,牛奶，半脱脂，超高温灭菌,"Milk partially skimmed, UHT",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G13399,牛奶，半脱脂，1.5 % 脂肪，超高温灭菌,"Milk, half skimmed 1.5 % fat, UHT",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1586,小米意式烩饭，熟制,"Millet risotto, cooked",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G422,小米，去壳籽粒,"Millet, grain peeled",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G938,全谷小米片,"Millet, wholemeal flakes",Q1,原文 wholemeal flakes 指全谷物压制片；wholemeal 不适用于小米，按全谷小米片译,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G938,全谷小米片,"Millet, wholemeal flakes",Q2,原文 wholemeal flakes 指全谷物压制片；wholemeal 不适用于小米，按全谷小米片译,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G13317,绞碎肉（牛肉、犊牛肉、猪肉、鸡肉平均），煎制（无脂肪和盐添加）,"Minced meat (average of beef, veal, pork, chicken), pan fried (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1105,绞碎肉（牛肉、犊牛肉、猪肉、鸡肉平均），生的,"Minced meat (average of beef, veal, pork, chicken), raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14145,绞碎肉替代品，纯素，大豆或豌豆蛋白基，生的,"Minced meat substitute, vegan,  based on soy or pea protein, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -696,7 +696,7 @@
 756-FSVO-G884,巧克力小黄油曲奇（Petit Beurre）,"Peiti Beurre with chocolate, cookie",Q2,原文写作 Peiti Beurre，应为 Petit Beurre（法式小黄油饼干）笔误,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G463,薄荷，新鲜,"Peppermint, fresh",Q1,,FSVO (Switzerland),CH,en,,39,2026-07-01
 756-FSVO-G13459,青酱（罗勒松子酱）,"Pesto sauce, green",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G13447,红青酱（番茄罗勒酱）,"Pesto sauce, red",Q1,pesto rosso 即红青酱，通常以番茄和罗勒制成,FSVO (Switzerland),CH,en,,44,2026-07-01
+756-FSVO-G13447,红青酱（番茄罗勒酱）,"Pesto sauce, red",Q2,pesto rosso 即红青酱，通常以番茄和罗勒制成,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G14074,小黄油曲奇（Petit Beurre）,"Petit Beurre, cookie",Q2,Petit Beurre 为法式小黄油饼干，保留原文,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14067,全麦小黄油曲奇（Petit Beurre）,"Petit beurre, wholemeal cookie",Q2,Petit Beurre 为法式小黄油饼干，保留原文；全麦,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G416,狗鱼，生的,"Pike, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -813,15 +813,15 @@
 756-FSVO-G458,红菊苣，生的,"Radicchio red, raw",Q1,,FSVO (Switzerland),CH,en,,41,2026-07-01
 756-FSVO-G361,萝卜，生的,"Radish, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G456,萝卜，红色，生的,"Radish, red, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G477,葡萄干（葡萄）/无核葡萄干（苏丹娜）,"Raisins, dried (grape)/ sultanas",Q1,"原文 Raisins, dried (grape)/ sultanas；Raisins 即葡萄干，dried 不再重复译「干制」；sultanas 为无核葡萄干（苏丹娜）",FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G477,葡萄干（葡萄）/无核葡萄干（苏丹娜）,"Raisins, dried (grape)/ sultanas",Q2,"原文 Raisins, dried (grape)/ sultanas；Raisins 即葡萄干，dried 不再重复译「干制」；sultanas 为无核葡萄干（苏丹娜）",FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G600,菜籽油,Rapeseed oil,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1069,菜籽油 HOLL（高油酸低亚麻酸）,"Rapeseed oil HOLL (high oleic, low linolenic)",Q1,"HOLL = high oleic, low linolenic（高油酸低亚麻酸）",FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G917,Rascal（夹果酱的酥饼曲奇）,Rascal (Shortbread cookie with jam),Q2,Rascal 为瑞士夹果酱酥饼曲奇，无通行中文名，保留原文,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G390,覆盆子，生的,"Raspberry, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1665,普罗旺斯炖菜，预制,"Ratatouille, prepared",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
-756-FSVO-G1117,生腌肉，生的（平均）,Raw cured meat raw (average),Q1,原文 Raw cured meat raw (average)，首词 raw 指生腌肉类别，末词 raw 为状态,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G1117,生腌肉，生的（平均）,Raw cured meat raw (average),Q2,原文 Raw cured meat raw (average)，首词 raw 指生腌肉类别，末词 raw 为状态,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1114,生香肠（平均）,Raw sausages (average),Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G1115,生香肠，成熟中断（平均）,Raw sausages with interrupted maturation (average),Q1,原文 with interrupted maturation 指成熟（发酵）过程中断的生香肠,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G1115,生香肠，成熟中断（平均）,Raw sausages with interrupted maturation (average),Q2,原文 with interrupted maturation 指成熟（发酵）过程中断的生香肠,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G533,勒布洛雄奶酪,Reblochon cheese,Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G364,紫甘蓝，生的,"Red cabbage, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G1022,紫甘蓝，炖煮（无脂肪和盐添加）,"Red cabbage, stewed (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
@@ -881,7 +881,7 @@
 756-FSVO-G13502,沙拉调味汁，意式,"Salad dressing, italienisch style",Q1,原文 italienisch 为德语拼写（意式）,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G783,Salametti 香肠,Salametti,Q2,Salametti 为瑞士小萨拉米香肠，无通行中文名，保留原文,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G1091,萨拉米香肠,Salami,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G1094,"萨拉米香肠，""budget"" 类型","Salami ""budget"" type",Q1,"原文引号内 ""budget"" 指平价/经济型",FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G1094,"萨拉米香肠，""budget"" 类型","Salami ""budget"" type",Q2,"原文引号内 ""budget"" 指平价/经济型",FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G13354,三文鱼，养殖，鱼柳，蒸制（无脂肪和盐添加）,"Salmon, cultured, filet, steamed (without addition of fat and salt)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G194,三文鱼，养殖，生的,"Salmon, cultured, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G193,三文鱼，熏制,"Salmon, smoked",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
@@ -956,7 +956,7 @@
 756-FSVO-G14043,酥面皮（含黄油），甜，生的,"Short pastry base (with butter), sweet, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14045,酥面皮（含植物脂肪），甜，烘焙,"Short pastry base (with vegetable fat), sweet, baked",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G909,酥面皮（含植物脂肪），甜，生的,"Short pastry base (with vegetable fat), sweet, raw",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
-756-FSVO-G1498,虾仁鸡尾沙拉，预制,"Shrimp cocktail, prepared",Q1,Shrimp cocktail 为西式虾仁冷盘（常配鸡尾酒酱），按语义译为虾仁鸡尾沙拉,FSVO (Switzerland),CH,en,,45,2026-07-01
+756-FSVO-G1498,虾仁鸡尾沙拉，预制,"Shrimp cocktail, prepared",Q2,Shrimp cocktail 为西式虾仁冷盘（常配鸡尾酒酱），按语义译为虾仁鸡尾沙拉,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G14293,虾，去皮，熟制,"Shrimp, peeled, cooked",Q1,,FSVO (Switzerland),CH,en,,44,2026-07-01
 756-FSVO-G766,虾，去皮，生的（新鲜或冷冻）,"Shrimp, peeled, raw (fresh or frozen)",Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
 756-FSVO-G578,脱脂奶粉,Skimmed milk powder,Q1,,FSVO (Switzerland),CH,en,,45,2026-07-01
