@@ -1,0 +1,11 @@
+﻿database,check_type,detail
+USDA,duplicate_name_zh,264 duplicated names
+USDA,latin_residue,1178 rows with untranslated residue
+AUSNUT,latin_residue,23 rows with untranslated residue
+Ciqual,duplicate_name_zh,7 duplicated names
+Ciqual,latin_residue,85 rows with untranslated residue
+CoFID,duplicate_name_zh,2 duplicated names
+CoFID,latin_residue,24 rows with untranslated residue
+MEXT,latin_residue,9 rows with untranslated residue
+RDA,latin_residue,386 rows with untranslated residue
+FSVO,latin_residue,113 rows with untranslated residue
