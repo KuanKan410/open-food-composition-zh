@@ -1,25 +1,33 @@
-# 七库翻译二次审计报告
+# 七库翻译修复审计摘要
 
-审计日期：2026-12-19
+审计日期：2026-12-20  
+基线：`origin/main` @ `f025028`  
+审计对象：`fix/q2-translation-fixes` 最终状态
 
-审计范围：7 个数据库，30,871 条食物名，1,959,710 行营养素
+## 统计结果
 
-审计模式：纯自动化全量扫描，仅报告不改数据
+| 数据库 | 行数 | Q1 | Q2 | Q3 | 同名组/行 |
+|---|---:|---:|---:|---:|---:|
+| USDA | 13,658 | 12,301 | 1,357 | 0 | 260 / 568 |
+| AUSNUT | 3,735 | 3,551 | 184 | 0 | 0 / 0 |
+| Ciqual | 3,442 | 2,326 | 1,116 | 0 | 7 / 14 |
+| CoFID | 2,886 | 2,750 | 136 | 0 | 2 / 4 |
+| MEXT | 2,538 | 2,500 | 38 | 0 | 0 / 0 |
+| RDA | 3,366 | 2,678 | 688 | 0 | 0 / 0 |
+| FSVO | 1,246 | 1,131 | 115 | 0 | 0 / 0 |
+| **合计** | **30,871** | **27,237** | **3,634** | **0** | — |
 
-## 各库审计结果
+- Q2/Q3 复核清单：`Q2_Q3_REVIEW.csv` 在七库均与 `foods_zh.csv` 的 Q2/Q3 行逐字段、逐顺序一致。
+- FIX_LOG：覆盖基线 3,729 条 Q2；实际改译并升 Q1 共 95 条（USDA 89、Ciqual 6），其余 3,634 条为 `keep_q2`（含回退的 2,563 条原 `verify_ok`）。
+- 同名冲突：与基线一致，无新增同名组。
+- 修复条目 `note`：不含“待核定/未确认/无统一中文名/描述性/按字面译/含义不明确”等未决标记。
 
-| 数据库 | 发现数 | 关键问题 |
-|---|---|---|
-| USDA | 2 | duplicate_name_zh; latin_residue |
-| AUSNUT | 1 | latin_residue |
-| Ciqual | 2 | duplicate_name_zh; latin_residue |
-| CoFID | 2 | duplicate_name_zh; latin_residue |
-| MEXT | 1 | latin_residue |
-| RDA | 1 | latin_residue |
-| FSVO | 1 | latin_residue |
+## 可复现检查
 
-## 跨库术语一致性
+在仓库根目录执行：
 
+```bash
+node docs/q2-translation-fixes/verify_snapshot.js
+```
 
----
-*本报告由自动化审计脚本生成，不修改任何翻译数据。*
+脚本只读校验上述行数、分级计数、Q2/Q3 清单一致性、同名组、FIX_LOG 与最终文件对应关系；明细见 `docs/q2-translation-fixes/audit_details.csv`。

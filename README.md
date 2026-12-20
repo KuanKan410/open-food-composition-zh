@@ -23,13 +23,13 @@
 
 | 数据库 | 国家 | 食物数 | 翻译后 | 质量分布 | 状态 |
 |---|---|---|---|---|---|
-| USDA | 美国 | 13,658 | 13,658 | Q1=99.3% / Q2=0.7% / Q3=0% | ✅ 完成 |
-| AUSNUT | 澳大利亚 | 3,735 | 3,735 | Q1=98.2% / Q2=1.8% / Q3=0% | ✅ 完成 |
-| Ciqual | 法国 | 3,442 | 3,442 | Q1=96.7% / Q2=3.3% / Q3=0% | ✅ 完成 |
-| CoFID | 英国 | 2,886 | 2,886 | Q1=100.0% / Q2=0.0% / Q3=0% | ✅ 完成 |
-| 日本食品標準成分表（八訂） | 日本 | 2,538 | 2,538 | Q1=99.1% / Q2=0.9% / Q3=0% | ✅ 完成 |
-| 국가표준식품성분표（10.4） | 韩国 | 3,366 | 3,366 | Q1=79.9% / Q2=20.1% / Q3=0% | ✅ 完成 |
-| SwissFoodCompositionDatabase（7.1） | 瑞士 | 1,246 | 1,246 | Q1=92.9% / Q2=7.1% / Q3=0% | ✅ 完成 |
+| USDA | 美国 | 13,658 | 13,658 | Q1=90.1% / Q2=9.9% / Q3=0% | ✅ 完成 |
+| AUSNUT | 澳大利亚 | 3,735 | 3,735 | Q1=95.1% / Q2=4.9% / Q3=0% | ✅ 完成 |
+| Ciqual | 法国 | 3,442 | 3,442 | Q1=67.6% / Q2=32.4% / Q3=0% | ✅ 完成 |
+| CoFID | 英国 | 2,886 | 2,886 | Q1=95.3% / Q2=4.7% / Q3=0% | ✅ 完成 |
+| 日本食品標準成分表（八訂） | 日本 | 2,538 | 2,538 | Q1=98.5% / Q2=1.5% / Q3=0% | ✅ 完成 |
+| 국가표준식품성분표（10.4） | 韩国 | 3,366 | 3,366 | Q1=79.6% / Q2=20.4% / Q3=0% | ✅ 完成 |
+| SwissFoodCompositionDatabase（7.1） | 瑞士 | 1,246 | 1,246 | Q1=90.8% / Q2=9.2% / Q3=0% | ✅ 完成 |
 
 合计已翻译 30,871 条食物名，1,959,710 行营养值。
 
@@ -56,7 +56,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（13,658 行）
 │       ├── food_nutrients_zh.csv 中文翻译（1,010,670 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 101 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 1,357 / Q3 0 条）
 ├── AUSNUT/
 │   ├── LICENSE            CC-BY 3.0 AU
 │   ├── SOURCE.md
@@ -65,7 +65,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,735 行）
 │       ├── food_nutrients_zh.csv 中文翻译（134,460 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 68 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 184 / Q3 0 条）
 ├── Ciqual/
 │   ├── LICENSE            Licence Ouverte 2.0
 │   ├── SOURCE.md
@@ -74,7 +74,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,442 行）
 │       ├── food_nutrients_zh.csv 中文翻译（103,283 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 112 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 1,116 / Q3 0 条）
 ├── CoFID/
 │   ├── LICENSE            Open Government Licence v3.0
 │   ├── SOURCE.md
@@ -83,7 +83,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（2,886 行）
 │       ├── food_nutrients_zh.csv 中文翻译（95,549 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 0 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 136 / Q3 0 条）
 ├── 日本食品標準成分表（八訂）/
 │   ├── LICENSE            政府標準利用規約（第2.0版）
 │   ├── SOURCE.md          来源与署名
@@ -92,7 +92,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（2,538 行）
 │       ├── food_nutrients_zh.csv 中文翻译（253,360 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 24 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 38 / Q3 0 条）
 ├── 국가표준식품성분표（10.4）/
 │   ├── LICENSE            공공누리 제1유형（KOGL Type 1）
 │   ├── SOURCE.md          来源与署名
@@ -101,7 +101,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（3,366 行）
 │       ├── food_nutrients_zh.csv 中文翻译（307,785 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 677 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 688 / Q3 0 条）
 ├── SwissFoodCompositionDatabase（7.1）/
 │   ├── LICENSE            FSVO terms_by（Open use. Must provide the source）
 │   ├── SOURCE.md          来源与署名
@@ -110,7 +110,7 @@
 │   └── translation/
 │       ├── foods_zh.csv   中文翻译（1,246 行）
 │       ├── food_nutrients_zh.csv 中文翻译（54,603 行）
-│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 89 / Q3 0 条）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 115 / Q3 0 条）
 └── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
@@ -132,34 +132,34 @@
 日本食品標準成分表（八訂）沿用同样流程完成食物名翻译：2,538 条按 6 块（每块 423 条）切块翻译后合并；
 `food_id` 规则为 `392-MEXT-<食品番号>`（`source_database=MEXT (Japan)`、`countries=JP`、`name_language=ja`）；
 跨块短语审计已检查「生 / ゆで / 焼き」等状态词译法（主译法分别为 生的 / 水煮 / 烤制）。
-Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、怒平鲉、羽鼬䲁、银鰤鲳）提升为 Q1，其余 38 条保持 Q2（含 11 条暂无通行中文名、保留原文或采用描述性译法的日本地方食品，以及 3 条原表含 `カラダ` 的疑似笔误条目）；明细见本地审计文件（不入库，`.gitignore`）。 2026-12-20 第二轮复核：38 条 Q2 中 14 条核验译名准确升为 Q1，24 条维持 Q2。
+Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、怒平鲉、羽鼬䲁、银鰤鲳）提升为 Q1，其余 38 条保持 Q2（含 11 条暂无通行中文名、保留原文或采用描述性译法的日本地方食品，以及 3 条原表含 `カラダ` 的疑似笔误条目）；明细见本地审计文件（不入库，`.gitignore`）。
 营养素表以源表 `表全体` 的 53 个营养成分列为基线（不含 `REFUSE`；43 个映射到 FIHD 既有词汇、10 个为 JP 新增词汇），并按食品番号并入 5 张每 100 g 基准的分表（`_04` 氨基酸第1表、`_09` 脂肪酸第1表、`_13` 炭水化物本表、`_14` 食物繊維別表1、`_15` 有機酸別表2），最终 253,360 行、171 个 (营养素, 单位) 组合（119 个使用四库共享词名、52 个 JP 独有：22 个已确认、30 个暂定）；`_05`–`_07`（按 g 基准氮/蛋白质）与 `_10`–`_11`（按 100 g 脂肪酸 / 1 g 脂质基准）因基准不同未并入。括号推定值保留数值、`Tr` 按 0、`-` / `*` 记为缺失；`_14` 的 `FIBTG` 与主表 `Fiber, total dietary` 有 184/1451 个食物数值不同，保留主表值；详见 `translation/audit/qa_report.md` §9。
 已修订 3 组译名同名冲突：猪/羊「ロース」统一译「外脊」（与「ヒレ」里脊区分），にんじん「根 皮」译「根皮」（与「皮つき」带皮区分）；修订后 `food_name_zh` 无同名冲突。
 
-韩国食品标准成分表（10.4）沿用同一流程：3,366 条按 7 块（481×6 + 480）串行翻译后合并；`food_id` 规则为 `410-RDA-<DB10.4 색인>`（`source_database=RDA (Korea)`、`countries=KR`、`name_language=ko`）；术语锁定「생것→生的、말린것→干制、삶은것→水煮、데친것→焯水、구운것→烤制、찐것→蒸制、볶은것→炒制、튀긴것→油炸」及 등심→外脊 / 안심→里脊 等部位词，跨块短语审计一致；Q2 691 条复核：688 条维持 Q2（韩国品种名、肉类细分部位、无通行中文名的鱼类与地方食品等保留原文并附依据），410-RDA-925（瓜木）、410-RDA-3347（水正果）、410-RDA-2964（米露/食醯）3 条经核实规范中文名后升为 Q1；合并后 `food_name_zh` 同名冲突 0。营养素表基于主表 `국가표준식품성분 Database 10.4` 的 131 个营养列（列 5–135，`폐기율` 列 136 排除；`식염상당량` 列为 `Salt equivalent||G`），映射到共享词表：114 对共享、7 对复用 JP-only、10 对 KR-only（5 confirmed / 5 provisional），共 307,785 行、131 个 (营养素, 单位) 组合；括号推定值保留数值、`Tr`/`(Tr)` 按 0、`-` 缺失不输出、`(6,229)` 千分位去逗号、浮点噪声规范化；氨基酸与个别脂肪酸按 `mg→g`（÷1000）精确换算，单位仅用 G/MG/UG/KCAL；`nutrient_count` 已回填（6–131，均值 91.44）。 2026-12-20 第二轮复核：11 条核验译名准确升为 Q1，677 条维持 Q2。
+韩国食品标准成分表（10.4）沿用同一流程：3,366 条按 7 块（481×6 + 480）串行翻译后合并；`food_id` 规则为 `410-RDA-<DB10.4 색인>`（`source_database=RDA (Korea)`、`countries=KR`、`name_language=ko`）；术语锁定「생것→生的、말린것→干制、삶은것→水煮、데친것→焯水、구운것→烤制、찐것→蒸制、볶은것→炒制、튀긴것→油炸」及 등심→外脊 / 안심→里脊 等部位词，跨块短语审计一致；Q2 691 条复核：688 条维持 Q2（韩国品种名、肉类细分部位、无通行中文名的鱼类与地方食品等保留原文并附依据），410-RDA-925（瓜木）、410-RDA-3347（水正果）、410-RDA-2964（米露/食醯）3 条经核实规范中文名后升为 Q1；合并后 `food_name_zh` 同名冲突 0。营养素表基于主表 `국가표준식품성분 Database 10.4` 的 131 个营养列（列 5–135，`폐기율` 列 136 排除；`식염상당량` 列为 `Salt equivalent||G`），映射到共享词表：114 对共享、7 对复用 JP-only、10 对 KR-only（5 confirmed / 5 provisional），共 307,785 行、131 个 (营养素, 单位) 组合；括号推定值保留数值、`Tr`/`(Tr)` 按 0、`-` 缺失不输出、`(6,229)` 千分位去逗号、浮点噪声规范化；氨基酸与个别脂肪酸按 `mg→g`（÷1000）精确换算，单位仅用 G/MG/UG/KCAL；`nutrient_count` 已回填（6–131，均值 91.44）。
 
-瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded），`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸（煎制语境译「煎制」）」等状态词，Branded 品牌名保留原文或通行音译并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、初版改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella，台账共 140 条），最终 Q1=1,157 / Q2=89 / Q3=0（2026-12-20 第二轮复核后）；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列映射为 45 个 (营养素, 单位) 对（39 个共享四库词、4 个复用 JP-only、2 个 CH-only 新词），共 54,603 行（Generic 53,575 + Branded 1,028）；`tr.` 与 `<x` 记 `0`、`n.d.`/空/`-` 缺失不输出，估算与计算值均保留且按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，`nutrient_count` 已回填（8–45，均值 43.82）、仅 ID 1539 的 `Matrix unit` 为空按 100 g 可食部处理；详见 `SOURCE.md` 与本地 `translation/audit/qa_report.md`。
+瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded），`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸（煎制语境译「煎制」）」等状态词，Branded 品牌名保留原文或通行音译并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、初版改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella，台账共 140 条），最终 Q1=1,131 / Q2=115 / Q3=0；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列映射为 45 个 (营养素, 单位) 对（39 个共享四库词、4 个复用 JP-only、2 个 CH-only 新词），共 54,603 行（Generic 53,575 + Branded 1,028）；`tr.` 与 `<x` 记 `0`、`n.d.`/空/`-` 缺失不输出，估算与计算值均保留且按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，`nutrient_count` 已回填（8–45，均值 43.82）、仅 ID 1539 的 `Matrix unit` 为空按 100 g 可食部处理；详见 `SOURCE.md` 与本地 `translation/audit/qa_report.md`。
 
 ## Q2 / Q3 复核清单
 
 每个库的 `translation/Q2_Q3_REVIEW.csv` 列出该库所有 `Q2` 与 `Q3` 级别的食物名条目，字段为：
 `food_id, source_database, name_language, food_name_original, food_name_zh, quality_grade, note`
 （现行翻译 = `food_name_zh`，原名 = `food_name_original`，注释 = `note`；UTF-8 BOM + CRLF）。
-当前所有库的 Q3 均为 0，因此清单实际只包含 Q2 条目；Q2 合计 1,071 条。
+当前所有库的 Q3 均为 0，因此清单实际只包含 Q2 条目；Q2 合计 3,634 条。
 2026-12-20 完成首轮 Q2 复评：对 USDA、Ciqual、CoFID、AUSNUT、RDA 共 574 条按术语组核证规范中文名后升为 Q1（分别为 329、152、57、33、3 条），其余 Q2 条目仍待逐条复核；各库明细见本地 `translation/audit/Q2_PROMOTIONS_2026-12-20.csv`。
 
-2026-12-20 完成第二轮 Q2 逐条复核（基于首轮后剩余的 3,729 条 Q2）：逐条对照原文复核，实际修订 95 条错译/未译译名（`food_name_zh` 字面修改）并升为 Q1，2,563 条译名经核验准确升为 Q1，1,071 条（品牌名、无通行中文名等）维持 Q2；各库明细见本地审计分支 `q2-fix-process/`。
+2026-12-20 完成第二轮 Q2 重点复核修复：修正 USDA 89 条、Ciqual 6 条真实错译/未译译名为 Q1；对原分支缺乏逐条核证依据的 2,563 条 Q2→Q1 晋级已全部回退，其余 Q2 维持待复核。明细见 `docs/q2-translation-fixes/REPORT.md`、`FIX_LOG.csv` 与 `audit_summary.md`。
 
 | 数据库 | Q1 | Q2 | Q3 | 清单文件 |
 |---|---:|---:|---:|---|
-| USDA | 13,557 | 101 | 0 | [USDA/translation/Q2_Q3_REVIEW.csv](USDA/translation/Q2_Q3_REVIEW.csv) |
-| AUSNUT | 3,667 | 68 | 0 | [AUSNUT/translation/Q2_Q3_REVIEW.csv](AUSNUT/translation/Q2_Q3_REVIEW.csv) |
-| Ciqual | 3,330 | 112 | 0 | [Ciqual/translation/Q2_Q3_REVIEW.csv](Ciqual/translation/Q2_Q3_REVIEW.csv) |
-| CoFID | 2,886 | 0 | 0 | [CoFID/translation/Q2_Q3_REVIEW.csv](CoFID/translation/Q2_Q3_REVIEW.csv) |
-| 日本食品標準成分表（八訂） | 2,514 | 24 | 0 | [日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv](<日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv>) |
-| 국가표준식품성분표（10.4） | 2,689 | 677 | 0 | [국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv](<국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv>) |
-| SwissFoodCompositionDatabase（7.1） | 1,157 | 89 | 0 | [SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv](<SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv>) |
-| **合计** | **29,800** | **1,071** | **0** | — |
+| USDA | 12,301 | 1,357 | 0 | [USDA/translation/Q2_Q3_REVIEW.csv](USDA/translation/Q2_Q3_REVIEW.csv) |
+| AUSNUT | 3,551 | 184 | 0 | [AUSNUT/translation/Q2_Q3_REVIEW.csv](AUSNUT/translation/Q2_Q3_REVIEW.csv) |
+| Ciqual | 2,326 | 1,116 | 0 | [Ciqual/translation/Q2_Q3_REVIEW.csv](Ciqual/translation/Q2_Q3_REVIEW.csv) |
+| CoFID | 2,750 | 136 | 0 | [CoFID/translation/Q2_Q3_REVIEW.csv](CoFID/translation/Q2_Q3_REVIEW.csv) |
+| 日本食品標準成分表（八訂） | 2,500 | 38 | 0 | [日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv](<日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv>) |
+| 국가표준식품성분표（10.4） | 2,678 | 688 | 0 | [국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv](<국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv>) |
+| SwissFoodCompositionDatabase（7.1） | 1,131 | 115 | 0 | [SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv](<SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv>) |
+| **合计** | **27,237** | **3,634** | **0** | — |
 
 ## 许可与分发
 

@@ -1,11 +1,30 @@
 ﻿database,check_type,detail
-USDA,duplicate_name_zh,264 duplicated names
-USDA,latin_residue,1178 rows with untranslated residue
-AUSNUT,latin_residue,23 rows with untranslated residue
-Ciqual,duplicate_name_zh,7 duplicated names
-Ciqual,latin_residue,85 rows with untranslated residue
-CoFID,duplicate_name_zh,2 duplicated names
-CoFID,latin_residue,24 rows with untranslated residue
-MEXT,latin_residue,9 rows with untranslated residue
-RDA,latin_residue,386 rows with untranslated residue
-FSVO,latin_residue,113 rows with untranslated residue
+USDA,row_count,"13,658 rows"
+USDA,grade_counts,"Q1=12,301; Q2=1,357; Q3=0"
+USDA,duplicate_name_zh,260 groups / 568 rows (baseline 260 / 568)
+USDA,q2_q3_review,"1,357 Q2/Q3 rows match foods_zh 1:1"
+AUSNUT,row_count,"3,735 rows"
+AUSNUT,grade_counts,"Q1=3,551; Q2=184; Q3=0"
+AUSNUT,duplicate_name_zh,0 groups / 0 rows
+AUSNUT,q2_q3_review,184 Q2/Q3 rows match foods_zh 1:1
+Ciqual,row_count,"3,442 rows"
+Ciqual,grade_counts,"Q1=2,326; Q2=1,116; Q3=0"
+Ciqual,duplicate_name_zh,7 groups / 14 rows (baseline 7 / 14)
+Ciqual,q2_q3_review,"1,116 Q2/Q3 rows match foods_zh 1:1"
+CoFID,row_count,"2,886 rows"
+CoFID,grade_counts,"Q1=2,750; Q2=136; Q3=0"
+CoFID,duplicate_name_zh,2 groups / 4 rows (baseline 2 / 4)
+CoFID,q2_q3_review,136 Q2/Q3 rows match foods_zh 1:1
+MEXT,row_count,"2,538 rows"
+MEXT,grade_counts,"Q1=2,500; Q2=38; Q3=0"
+MEXT,duplicate_name_zh,0 groups / 0 rows
+MEXT,q2_q3_review,38 Q2/Q3 rows match foods_zh 1:1
+RDA,row_count,"3,366 rows"
+RDA,grade_counts,"Q1=2,678; Q2=688; Q3=0"
+RDA,duplicate_name_zh,0 groups / 0 rows
+RDA,q2_q3_review,688 Q2/Q3 rows match foods_zh 1:1
+FSVO,row_count,"1,246 rows"
+FSVO,grade_counts,"Q1=1,131; Q2=115; Q3=0"
+FSVO,duplicate_name_zh,0 groups / 0 rows
+FSVO,q2_q3_review,115 Q2/Q3 rows match foods_zh 1:1
+ALL,fix_log,"3,729 baseline Q2 rows: 95 fix_untranslated/fix_mistranslation (USDA 89, Ciqual 6) + 3,634 keep_q2 (incl. 2,563 reverted verify_ok)"
