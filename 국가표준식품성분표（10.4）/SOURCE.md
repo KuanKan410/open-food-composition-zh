@@ -49,7 +49,7 @@ Rural Development Administration, 2026. Korean Food Composition Database 10.4. h
 - Chinese translations (`translation/foods_zh.csv`,
   `translation/food_nutrients_zh.csv`) keep the source names alongside the
   translated names and add the translation QA columns `quality_grade` /
-  `note`. Food-name grading: Q1 2,678 / Q2 688 / Q3 0 (three entries — 410-RDA-925, 410-RDA-3347, 410-RDA-2964 — were promoted from Q2 to Q1 in the 2026-12-20 verified review; Q2 entries retain
+  `note`. Food-name grading: Q1 2,689 / Q2 677 / Q3 0 (three entries — 410-RDA-925, 410-RDA-3347, 410-RDA-2964 — were promoted from Q2 to Q1 in the 2026-12-20 verified review; Q2 entries retain
   Korean cultivar/cut/species names in original where no standard Chinese
   name exists; review details in the local `translation/audit/` directory).
 

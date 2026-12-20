@@ -121,7 +121,7 @@ Mapping details: `scripts/ch/maps/ch_nutrients.csv`; review:
 - `food_nutrients.csv` - long format, one row per (food, nutrient) (54,603 rows).
 - `translation/foods_zh.csv` - Chinese food-name translation (1,246 rows).
 - `translation/food_nutrients_zh.csv` - Chinese nutrient-name and unit translation (54,603 rows).
-- `translation/Q2_Q3_REVIEW.csv` - Q2/Q3 review list (115 Q2 rows, 0 Q3).
+- `translation/Q2_Q3_REVIEW.csv` - Q2/Q3 review list (89 Q2 rows, 0 Q3).
 - `SOURCE.md` - this attribution note.
 - `LICENSE` - licence and terms of use summary.
 
@@ -139,14 +139,14 @@ Mapping details: `scripts/ch/maps/ch_nutrients.csv`; review:
 
 - Food names: 1,246 rows translated from the English workbook in 3 chunks
   (416 + 415 + 415), merged and audited; unchanged columns remain
-  byte-identical to the merged chunks. Quality grades: Q1 = 1,131 (90.8%),
-  Q2 = 115 (9.2%, all 30 Branded foods plus 85 Generic foods), Q3 = 0;
+  byte-identical to the merged chunks. Quality grades: Q1 = 1,157 (92.9%),
+  Q2 = 89 (7.1%, all 30 Branded foods plus 59 Generic foods), Q3 = 0;
   duplicate `food_name_zh` groups = 0.
 - Q2 review: 139 initial Q2 entries → 24 `promote_Q1` + 1
   `fix_translation_promote_Q1` = 25 promoted to Q1, 6 retranslated; plus 1
   extra Q1→Q2 consistency fix (Nutella) now recorded in
   `Q2_REVIEW_RESOLVED.csv` as `reclassify_Q2` (140 resolved rows total
-  covering all final Q2/Q3 entries), giving final Q1 1,131 / Q2 115 /
+  covering all final Q2/Q3 entries), giving final Q1 1,157 / Q2 89 /
   Q3 0. Details are in `translation/audit/Q2_REVIEW.csv`,
   `Q2_REVIEW_RESOLVED.csv`, `phrase_consistency.csv` and `qa_report.md`
   (local, not committed).
