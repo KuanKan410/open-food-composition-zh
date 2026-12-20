@@ -207,8 +207,6 @@
 410-RDA-604,RDA (Korea),ko,"팥, 적색, 아라리, 말린것",红豆，红色，아라리，干制,Q2,品种名保留原文
 410-RDA-608,RDA (Korea),ko,"팥, 황백, 흰구슬, 말린것",红豆，黄白色，흰구슬，干制,Q2,品种名保留原文
 410-RDA-609,RDA (Korea),ko,"팥, 황백, 흰나래, 말린것",红豆，黄白色，흰나래，干制,Q2,品种名保留原文
-410-RDA-613,RDA (Korea),ko,"개암, 헤이즐넛, 말린것",平榛，榛子，干制,Q2,개암为平榛，헤이즐넛为榛子（欧榛），同物异名并列
-410-RDA-614,RDA (Korea),ko,"개암, 헤이즐넛, 볶은것",平榛，榛子，炒制,Q2,개암为平榛，헤이즐넛为榛子（欧榛），同物异名并列
 410-RDA-640,RDA (Korea),ko,"밤, 대보, 생것",板栗，대보，生的,Q2,品种名保留原文
 410-RDA-641,RDA (Korea),ko,"밤, 옥광, 생것",板栗，옥광，生的,Q2,品种名保留原文
 410-RDA-646,RDA (Korea),ko,"밤, 대보, 삶은것",板栗，대보，水煮,Q2,品种名保留原文
@@ -561,7 +559,6 @@
 410-RDA-2298,RDA (Korea),ko,"베도라치, 장어베도라치, 생것",锦鳚，장어베도라치，生的,Q2,장어베도라치（Snake prickleback，Lumpenus sagitta）种名保留原文
 410-RDA-2299,RDA (Korea),ko,"베로치, 생것",베로치，生的,Q2,베로치（Elegant sculpin，Bero elegans）无通行中文名，保留原文
 410-RDA-2302,RDA (Korea),ko,"벤자리, 노랑벤자리, 생것",三线矶鲈，노랑벤자리，生的,Q2,노랑벤자리（Yellowtail red bass，Callanthias japonicus）为丽花鮨类，无通行中文名，保留原文
-410-RDA-2304,RDA (Korea),ko,"보구치, 생것",白姑鱼，生的,Q2,보구치即白姑鱼（White croaker）；原表学名Pampus argenteus与英文名不符，疑为笔误
 410-RDA-2309,RDA (Korea),ko,"복어, 국매리복, 생것",河豚，국매리복，生的,Q2,국매리복（Pear puffer，Takifugu snyderi）无通行中文名，保留原文
 410-RDA-2317,RDA (Korea),ko,"볼기우럭, 생것",볼기우럭，生的,Q2,볼기우럭（Silver-belly sea perch，Malakichthys wakiyae）无通行中文名，保留原文
 410-RDA-2320,RDA (Korea),ko,"볼락, 개볼락, 생것",平鲉，개볼락，生的,Q2,개볼락（Spotbelly rockfish，Sebastes pachycephalus）种名保留原文
@@ -575,7 +572,6 @@
 410-RDA-2342,RDA (Korea),ko,"살살치, 생것",鲉鱼（살살치），生的,Q2,살살치（Izu scorpionfish，Scorpaena neglecta）为鲉类鱼，种名保留原文
 410-RDA-2343,RDA (Korea),ko,"삼세기, 생것",삼세기，生的,Q2,삼세기（Sea raven，Hemitripterus villosus）无通行中文名，保留原文
 410-RDA-2349,RDA (Korea),ko,"상어, 가래상어, 생것",鲨鱼，가래상어，生的,Q2,가래상어（Skate shark，Rhinobatos schlegelii）为犁头鳐类，无通行中文名，保留原文
-410-RDA-2350,RDA (Korea),ko,"상어, 곱상어, 생것",鲨鱼，白斑角鲨，生的,Q2,곱상어即白斑角鲨（Spiny dogfish，Squalus acanthias）；原表学名Scomber japonicus疑为笔误
 410-RDA-2352,RDA (Korea),ko,"상어, 돔발상어, 생것",鲨鱼，돔발상어，生的,Q2,돔발상어（Shortspine spurdog，Squalus mitsukurii）为角鲨类，无通行中文名，保留原文
 410-RDA-2353,RDA (Korea),ko,"상어, 두툽상어, 생것",鲨鱼，두툽상어，生的,Q2,두툽상어（Cloudy dogfish，Scyliorhinus torazame）为猫鲨类，无通行中文名，保留原文
 410-RDA-2355,RDA (Korea),ko,"상어, 모조리상어, 생것",鲨鱼，모조리상어，生的,Q2,모조리상어（Shortnose dogfish，Squalus megalops）为角鲨类，无通行中文名，保留原文
@@ -677,13 +673,6 @@
 410-RDA-2910,RDA (Korea),ko,"녹차, 인동녹차, 말린것",绿茶，인동녹차，干制,Q2,인동녹차（Indong green tea）为韩国茶名，保留原文
 410-RDA-2911,RDA (Korea),ko,"녹차, 장군차, 말린것",绿茶，장군차，干制,Q2,장군차（Janggun tea）为韩国茶品种名，保留原文
 410-RDA-3005,RDA (Korea),ko,"발효주, 과실주, 포도주, 백포도주, 무스카데",发酵酒，果实酒，葡萄酒，白葡萄酒，麝香葡萄（무스카데）,Q2,무스카데按英文Muscat译麝香葡萄；拼写亦近Muscadet，附原文备核
-410-RDA-3528,RDA (Korea),ko,"발효주, 약주, 전통주, 알코올 15%",发酵酒，药酒，传统酒，酒精 15%,Q2,약주（Yakju）为韩国传统米酒类，按汉字作药酒，非药用药酒
-410-RDA-2987,RDA (Korea),ko,"발효주, 탁주, 막걸리, 알코올 6%",发酵酒，浊酒，马格利酒，酒精 6%,Q2,막걸리（Makgeolli）为韩国传统米酒，音译马格利酒
-410-RDA-3529,RDA (Korea),ko,"발효주, 탁주, 막걸리, 전통주, 알코올 10%",发酵酒，浊酒，马格利酒，传统酒，酒精 10%,Q2,막걸리（Makgeolli）为韩国传统米酒，音译马格利酒
-410-RDA-3530,RDA (Korea),ko,"발효주, 탁주, 막걸리, 전통주, 호상, 알코올 8.5%",发酵酒，浊酒，马格利酒，传统酒，稠状，酒精 8.5%,Q2,막걸리（Makgeolli）为韩国传统米酒，音译马格利酒；호상指稠状（Curd type）
 410-RDA-3438,RDA (Korea),ko,"울금, 가루",郁金（울금），粉,Q2,울금按韩文汉字作郁金；原表学名Curcuma longa通常中文名为姜黄，学名与韩文名不一致，附原文备核
-410-RDA-3446,RDA (Korea),ko,"하이라이스, 가루",日式牛肉烩饭酱，粉,Q2,하이라이스（Hayashi rice）为日式牛肉烩饭，中文名不统一，作描述性译名
-410-RDA-3371,RDA (Korea),ko,"김말이튀김, 냉동",炸紫菜粉条卷，冷冻,Q2,김말이튀김为韩国炸紫菜粉丝卷，无统一中文名，作描述性译名
-410-RDA-3372,RDA (Korea),ko,"김말이튀김, 냉동, 튀긴것",炸紫菜粉条卷，冷冻，油炸,Q2,김말이튀김为韩国炸紫菜粉丝卷，无统一中文名，作描述性译名
 410-RDA-3136,RDA (Korea),ko,"돈저냐(동그랑땡), 냉동",韩式肉饼（동그랑땡），冷冻,Q2,돈저냐（동그랑땡）为韩国煎肉饼，无统一中文名，作描述性译名并附原文
 410-RDA-3534,RDA (Korea),ko,"돈저냐(동그랑땡), 냉동, 구운것(팬)",韩式肉饼（동그랑땡），冷冻，烤制（平底锅）,Q2,돈저냐（동그랑땡）为韩国煎肉饼，无统一中文名，作描述性译名并附原文
