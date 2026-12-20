@@ -37,7 +37,6 @@
 036-AUSNUT-40002607,AUSNUT (Australia),,"Chicken, schnitzel, breadcrumb coating, topped with tomato sauce & cheese (parmigiana)",鸡肉，炸肉排，面包糠裹层，铺番茄酱与奶酪（帕玛森式）,Q2,schnitzel、parmigiana
 036-AUSNUT-40002704,AUSNUT (Australia),,"Chicken, kiev, homemade, cooked",鸡肉，基辅卷（kiev），家庭自制，熟的,Q2,kiev
 036-AUSNUT-40002706,AUSNUT (Australia),,"Chicken, kiev, purchased frozen, cooked",鸡肉，基辅卷（kiev），冷冻购买品，熟的,Q2,kiev
-036-AUSNUT-40002763,AUSNUT (Australia),,"Chicken, schnitzel, breadcrumb coating, deep fried",鸡肉，炸肉排，面包糠裹层，深油炸,Q2,schnitzel
 036-AUSNUT-40002961,AUSNUT (Australia),,"Cider, pear (perry), alcoholic",梨酒（perry），含酒精,Q2,perry
 036-AUSNUT-40002981,AUSNUT (Australia),,"Confectionery, coconut ice, homemade",糖果甜食，椰丝软糖（coconut ice），家庭自制,Q2,coconut ice
 036-AUSNUT-40003101,AUSNUT (Australia),,"Confectionery, chocolate crackle",糖果甜食，巧克力脆米块（chocolate crackle）,Q2,chocolate crackle
@@ -114,16 +113,12 @@
 036-AUSNUT-40007431,AUSNUT (Australia),,"Prawn, endeavour, wild, flesh, raw",虾，奋进虾（endeavour），野生，净肉，生的,Q2,endeavour 为澳洲虾种名
 036-AUSNUT-40007433,AUSNUT (Australia),,"Prawn, king or medium, flesh, raw (green)",虾，大虾或中虾，净肉，生的（绿）,Q2,raw (green) 指未经烹煮的生虾
 036-AUSNUT-40007449,AUSNUT (Australia),,"Prawn, school, flesh, boiled, microwaved, steamed or poached",虾，校虾（school prawn），净肉，水煮、微波、蒸制或水波煮,Q2,school prawn 澳洲小型虾种
-036-AUSNUT-40007456,AUSNUT (Australia),,"Pretzels, salted",椒盐卷饼，加盐,Q2,pretzels 德式椒盐卷饼
 036-AUSNUT-40007502,AUSNUT (Australia),,"Psyllium, husk, dry, uncooked",洋车前子（psyllium），壳，干，未烹制,Q2,psyllium 洋车前子
 036-AUSNUT-40007528,AUSNUT (Australia),,"Pudding, sticky date, commercial",布丁，黏枣（sticky date），市售,Q2,sticky date 黏枣（椰枣）布丁
 036-AUSNUT-40007529,AUSNUT (Australia),,"Pudding, sticky date, homemade",布丁，黏枣（sticky date），家庭自制,Q2,sticky date 黏枣（椰枣）布丁
 036-AUSNUT-40007571,AUSNUT (Australia),,"Quandong, raw",澳洲檀香果（quandong），生的,Q2,quandong 澳洲土著食用果
-036-AUSNUT-40007633,AUSNUT (Australia),,"Rice bran, extruded or low processed, uncooked",米糠，挤压成型或低加工，未烹制,Q2,术语表「米糠油」为油脂条目，此处为米糠本身
-036-AUSNUT-40007637,AUSNUT (Australia),,"Rice crisps or chips, extruded, flavoured",米脆片或米薯片，挤压成型，调味,Q2,rice crisps or chips 米制脆片
 036-AUSNUT-40007677,AUSNUT (Australia),,Pilaf,皮拉夫饭（pilaf）,Q2,pilaf 中亚式焖饭
 036-AUSNUT-40007709,AUSNUT (Australia),,Rockcake,岩皮饼（rock cake）,Q2,rock cake 岩皮饼
-036-AUSNUT-40007737,AUSNUT (Australia),,"Salad, caprese, made with tomato, basil & mozzarella cheese, no added dressing",沙拉，卡普里，用番茄、罗勒与马苏里拉奶酪制作，未添加沙拉酱,Q2,caprese 卡普里（番茄罗勒马苏里拉沙拉）
 036-AUSNUT-40007806,AUSNUT (Australia),,"Salad, tabbouleh (tabouli), commercial, added dressing",沙拉，塔布勒（tabbouleh），市售，添加沙拉酱,Q2,tabbouleh 中东香草蒸粗麦粉沙拉
 036-AUSNUT-40007807,AUSNUT (Australia),,"Salad, tabbouleh, homemade, added dresssing",沙拉，塔布勒（tabbouleh），家庭自制，添加沙拉酱,Q2,源拼写 dresssing（应为 dressing）
 036-AUSNUT-40007883,AUSNUT (Australia),,"Saltbush, ruby, fruit",滨藜（saltbush），红宝石品种，果实,Q2,saltbush 澳洲滨藜属耐盐植物
@@ -146,11 +141,8 @@
 036-AUSNUT-40008456,AUSNUT (Australia),,"Soft drink, Lucozade",软饮料，Lucozade,Q2,Lucozade 按源保留（品牌）
 036-AUSNUT-40008457,AUSNUT (Australia),,"Soft drink, sarsaparilla",软饮料，菝葜（sarsaparilla）,Q2,sarsaparilla 菝葜（澳式根汁汽水风味）
 036-AUSNUT-40008469,AUSNUT (Australia),,Bush tomato,丛林番茄（bush tomato）,Q2,bush tomato 澳洲土著食用果
-036-AUSNUT-40008588,AUSNUT (Australia),,"Soup, laksa, beef, chicken or pork, with noodles, made with coconut milk",汤，叻沙，牛肉、鸡肉或猪肉，配面条，用椰奶制作,Q2,laksa 叻沙（东南亚椰奶汤）
-036-AUSNUT-40008589,AUSNUT (Australia),,"Soup, laksa, prawn or seafood, with noodles, made with coconut milk",汤，叻沙，虾或海鲜，配面条，用椰奶制作,Q2,laksa 叻沙（东南亚椰奶汤）
 036-AUSNUT-40008605,AUSNUT (Australia),,"Soup, minestrone, homemade",汤，意式杂菜（minestrone），家庭自制,Q2,minestrone 意式杂菜汤
 036-AUSNUT-40008606,AUSNUT (Australia),,"Soup, minestrone, commercial",汤，意式杂菜（minestrone），市售,Q2,minestrone 意式杂菜汤
-036-AUSNUT-40008746,AUSNUT (Australia),,"Spices, dried, all types (except chilli & paprika)",香料，干制，所有类型（辣椒与红椒粉除外）,Q2,paprika 红椒粉
 036-AUSNUT-40008747,AUSNUT (Australia),,"Spider, with cola & ice cream",蜘蛛饮（spider），配可乐与冰淇淋,Q2,spider 澳式冰淇淋汽水
 036-AUSNUT-40008762,AUSNUT (Australia),,"Spinach, water, cooked",空心菜（water spinach），熟的,Q2,water spinach 空心菜
 036-AUSNUT-40008763,AUSNUT (Australia),,"Spinach, water, raw",空心菜（water spinach），生的,Q2,water spinach 空心菜
@@ -160,24 +152,11 @@
 036-AUSNUT-40008783,AUSNUT (Australia),,"Spread, yeast, marmite",涂抹酱，酵母，marmite,Q2,marmite 为品牌名，按源保留原拼写（马麦酱）
 036-AUSNUT-40008810,AUSNUT (Australia),,"Squash, button or scallopini, cooked",西葫芦，纽扣型或扇贝型（scallopini），熟的,Q2,button or scallopini 纽扣型或扇贝型嫩瓜
 036-AUSNUT-40008811,AUSNUT (Australia),,"Squash, button or scallopini, raw",西葫芦，纽扣型或扇贝型（scallopini），生的,Q2,button or scallopini 纽扣型或扇贝型嫩瓜
-036-AUSNUT-40008894,AUSNUT (Australia),,"Stir-fry, homemade, crab",炒菜，家庭自制，蟹肉,Q2,Crab 锁定为「蟹」，此处指蟹肉
 036-AUSNUT-40008944,AUSNUT (Australia),,Strasburg,斯特拉斯堡香肠,Q2,Strasburg 澳式熟香肠（德式斯特拉斯堡风味），无术语条目
-036-AUSNUT-40008954,AUSNUT (Australia),,"Strudel, apple",果馅卷，苹果,Q2,strudel 奥地利薄酥皮果馅卷
-036-AUSNUT-40009002,AUSNUT (Australia),,"Sushi, fried bean curd (inari)",寿司，油炸豆腐（稻荷）,Q2,inari 稻荷（油炸豆腐皮寿司）
 036-AUSNUT-40009076,AUSNUT (Australia),,Tahini,芝麻酱（tahini）,Q2,tahini 中东芝麻酱
-036-AUSNUT-40009080,AUSNUT (Australia),,"Tamarillo, peeled, raw",树番茄，去皮，生的,Q2,tamarillo 树番茄
-036-AUSNUT-40009081,AUSNUT (Australia),,"Tamarind, paste or puree, raw",罗望子，酱料或果泥，生的,Q2,tamarind 罗望子
-036-AUSNUT-40009085,AUSNUT (Australia),,Tandoori lamb,坦都里烤羊肉,Q2,tandoori 坦都里（印度泥炉烤制）
-036-AUSNUT-40009086,AUSNUT (Australia),,Tandoori prawn,坦都里烤虾,Q2,tandoori 坦都里（印度泥炉烤制）
-036-AUSNUT-40009087,AUSNUT (Australia),,"Tangelo, peeled, raw",橘柚，去皮，生的,Q2,tangelo 橘柚（橘与柚杂交）
-036-AUSNUT-40009088,AUSNUT (Australia),,"Tangerine or tangor, peeled, raw",蜜橘或橘橙，去皮，生的,Q2,tangerine 蜜橘；tangor 橘橙杂交种
-036-AUSNUT-40009104,AUSNUT (Australia),,"Tart, almond frangipane",挞，杏仁奶油馅,Q2,frangipane 杏仁奶油馅
-036-AUSNUT-40009128,AUSNUT (Australia),,"Tempeh (fermented soy beans), fried",天贝（发酵大豆），油炸,Q2,tempeh 天贝（印尼发酵大豆制品）
-036-AUSNUT-40009132,AUSNUT (Australia),,Periwinkle (sea snail),滨螺（海螺）,Q2,periwinkle 滨螺（海螺）
 036-AUSNUT-40009134,AUSNUT (Australia),,Mangrove worm,红树林蠕虫,Q2,mangrove worm 即船蛆（红树林木材钻孔贝类），澳洲原住民食材
 036-AUSNUT-40009140,AUSNUT (Australia),,Kakadu plum,卡卡杜李,Q2,Kakadu plum 澳洲本土果实
 036-AUSNUT-40009145,AUSNUT (Australia),,"Warrigal greens, raw",沃里加尔菠菜，生的,Q2,warrigal greens 澳洲本土藜科叶菜
-036-AUSNUT-40009147,AUSNUT (Australia),,"Textured vegetable protein/soy granules, unprepared",组织化植物蛋白或大豆粒，未调配,Q2,unprepared 指未经浸泡或烹制
 036-AUSNUT-40009170,AUSNUT (Australia),,"Toddler milk, S26 Gold, made with water",幼儿配方奶，S26 Gold，用水冲调,Q2,S26 Gold 为品牌名，按源保留
 036-AUSNUT-40009257,AUSNUT (Australia),,"Trifle, homemade",分层甜点（trifle），家庭自制,Q2,trifle 英式分层奶油水果甜点
 036-AUSNUT-40009430,AUSNUT (Australia),,"Veal, schnitzel, breadcrumb coating, cooked with tomato sauce & cheese (parmigiana)",小牛肉，炸肉排，面包糠裹层，用番茄酱与奶酪烹制（帕玛森式）,Q2,parmigiana 帕玛森式
@@ -185,23 +164,15 @@
 036-AUSNUT-40009472,AUSNUT (Australia),,"Very low energy diet drink (Optifast), non-coffee flavours, made with water",极低能量减重饮品（Optifast），非咖啡口味，用水冲调,Q2,Optifast 为品牌名
 036-AUSNUT-40009473,AUSNUT (Australia),,"Very low energy diet drink (Optifast), coffee flavour, made with water",极低能量减重饮品（Optifast），咖啡味，用水冲调,Q2,Optifast 为品牌名
 036-AUSNUT-40009474,AUSNUT (Australia),,"Very low energy diet drink (Optifast), coffee flavour, made with cow's milk",极低能量减重饮品（Optifast），咖啡味，用牛奶制作,Q2,Optifast 为品牌名
-036-AUSNUT-40009533,AUSNUT (Australia),,"Wattle seed (acacia), ground",金合欢籽，研磨,Q2,wattle seed (acacia) 金合欢树籽
-036-AUSNUT-40009534,AUSNUT (Australia),,"Wax jambu, raw",莲雾，生的,Q2,wax jambu 莲雾（水蒲桃）
-036-AUSNUT-40009564,AUSNUT (Australia),,"Wine cooler, wine & fruit juice blend, all flavours",葡萄酒冷饮，果汁混合型，所有口味,Q2,wine cooler 葡萄酒与果汁混合饮品
 036-AUSNUT-40009602,AUSNUT (Australia),,"Yabby (yabbie), flesh, cooked, no added fat",淡水螯虾（yabby），净肉，熟的，未添加油脂,Q2,yabby 澳洲淡水螯虾
 036-AUSNUT-40009799,AUSNUT (Australia),,"Meat alternative, mycoprotein/fungus base, mince/pieces/fillets, as purchased",肉类替代品，菌蛋白或真菌基，绞肉、块状或片状，按采购状态（含不可食部分）,Q2,mycoprotein 真菌蛋白
 036-AUSNUT-40009821,AUSNUT (Australia),,"Meat alternative, mycoprotein/fungus base, mince/pieces/fillets, cooked",肉类替代品，菌蛋白或真菌基，绞肉、块状或片状，熟的,Q2,mycoprotein 真菌蛋白
-036-AUSNUT-40009845,AUSNUT (Australia),,"Milk, sheep, fluid, regular fat",羊奶，液态，常规脂肪,Q2,Milk sheep 羊奶；术语「牛奶」专指牛奶
-036-AUSNUT-40009852,AUSNUT (Australia),,"Samphire, raw",海蓬子，生的,Q2,samphire 海蓬子（盐沼植物）
-036-AUSNUT-40009860,AUSNUT (Australia),,"Teff, uncooked",苔麸，未烹制,Q2,teff 苔麸（埃塞俄比亚谷物）
-036-AUSNUT-40009907,AUSNUT (Australia),,"Pasta, gluten free, filled with spinach & ricotta, commercial, cooked without added sauce",意面，无麸质，菠菜与里科塔奶酪馅，市售，烹制时不加酱汁,Q2,ricotta 里科塔奶酪
 036-AUSNUT-40009956,AUSNUT (Australia),,Treacle or molasses,糖蜜（treacle 或 molasses）,Q2,treacle 与 molasses 均为糖蜜
 036-AUSNUT-40009985,AUSNUT (Australia),,"Beverage, chocolate flavour, made with Milo powder & dairy milk alternative",饮料，巧克力味，用Milo粉与乳替代品制作,Q2,Milo 为品牌名，按源保留
 036-AUSNUT-40009986,AUSNUT (Australia),,"Beverage, chocolate flavour, made with Ovaltine powder & dairy milk alternative",饮料，巧克力味，用Ovaltine粉与乳替代品制作,Q2,Ovaltine 为品牌名，按源保留
 036-AUSNUT-40009987,AUSNUT (Australia),,"Beverage base, chocolate flavour, intense sweetened, unfortified (Ovaltine Light Break)",饮料基料，巧克力味，添加高强度甜味剂，未强化（Ovaltine Light Break）,Q2,品牌名按源保留
 036-AUSNUT-40009988,AUSNUT (Australia),,"Beverage base, chocolate flavour, added vitamins & minerals (Milo), reduced sugar",饮料基料，巧克力味，添加维生素和矿物质（Milo），减糖,Q2,品牌名按源保留
 036-AUSNUT-40009989,AUSNUT (Australia),,"Beverage base, chocolate flavour, added vitamins & minerals (Milo plant based)",饮料基料，巧克力味，添加维生素和矿物质（Milo plant based）,Q2,品牌名按源保留
-036-AUSNUT-40010012,AUSNUT (Australia),,"Coconut, milk, condensed, sweetened",加糖炼椰奶,Q2,coconut milk condensed sweetened
 036-AUSNUT-40010016,AUSNUT (Australia),,"Cheese, fetta (feta), lactose free",奶酪，菲达（feta），无乳糖,Q2,feta 菲达奶酪
 036-AUSNUT-40010017,AUSNUT (Australia),,"Cheese, fetta (feta), marinated",奶酪，菲达（feta），腌制,Q2,feta 菲达奶酪
 036-AUSNUT-40010020,AUSNUT (Australia),,"Cheese, haloumi (halloumi), reduced salt",奶酪，哈罗米（halloumi），减盐,Q2,halloumi 哈罗米奶酪
@@ -209,10 +180,6 @@
 036-AUSNUT-40010036,AUSNUT (Australia),,"Cheese, cottage, lactose free",奶酪，农家型（cottage），无乳糖,Q2,cottage 农家型奶酪
 036-AUSNUT-40010095,AUSNUT (Australia),,"Energy drink, added vitamins B2, B3, B5, B6 & B12 (V Blue)",能量饮料，添加维生素B2、B3、B5、B6和B12（V Blue）,Q2,V Blue 为品牌名，按源保留
 036-AUSNUT-40010117,AUSNUT (Australia),,"Beverage, chocolate flavour, Milo ready to drink",饮料，巧克力味，Milo 即饮,Q2,Milo 为品牌名，按源保留
-036-AUSNUT-40010187,AUSNUT (Australia),,"Bean, mexe style, canned, drained",豆类（墨西哥式），罐装，沥干,Q2,mexe style 墨西哥式，mexe 源拼写
 036-AUSNUT-40010218,AUSNUT (Australia),,"Biscuit, savoury, wheat, Salada style, with nuts or seeds",饼干，咸味，小麦，Salada 型，配坚果或籽粒,Q2,Salada 为澳洲饼干款式
-036-AUSNUT-40010225,AUSNUT (Australia),,"Tarte tatin, any type",翻转苹果挞，所有类型,Q2,tarte tatin 翻转苹果挞
 036-AUSNUT-40010629,AUSNUT (Australia),,"Very low energy diet drink (Optifast), coffee flavour, made with dairy milk alternative",极低能量减重饮品（Optifast），咖啡味，用乳替代品制作,Q2,Optifast 为品牌名
 036-AUSNUT-40010630,AUSNUT (Australia),,"Very low energy diet drink (Optifast), non-coffee flavours, made with dairy milk alternative",极低能量减重饮品（Optifast），非咖啡口味，用乳替代品制作,Q2,Optifast 为品牌名
-036-AUSNUT-40010658,AUSNUT (Australia),,"Poke bowl, with fish, vegetables & grains",波奇饭，配鱼、蔬菜与谷物,Q2,poke 波奇饭（夏威夷生鱼饭）
-036-AUSNUT-40010682,AUSNUT (Australia),,"Pork, schnitzel, breadcrumb coating, cooked",猪肉，炸肉排，面包糠裹层，熟的,Q2,schnitzel 炸肉排
