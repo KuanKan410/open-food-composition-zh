@@ -55,6 +55,39 @@ repository is not affiliated with, sponsored by, or endorsed by Health Canada.
 - `nutrient_count` is recomputed from emitted `food_nutrients.csv` rows:
   14–162 (mean 94.34).
 
+### Source food groups (`CNF_Food_Group.csv`)
+
+The 23 CNF source food groups are recorded here because `food_category_id`
+is intentionally left empty (they are not harmonized FIHD category IDs). The
+source `Food_Name.csv` retains each food's group code; group counts are in the
+local `translation/audit/join_stats.json`.
+
+| Code | CNF_Food_Group_Description_EN |
+|---:|---|
+| 1 | Dairy and Egg Products |
+| 2 | Spices and Herbs |
+| 3 | Babyfoods |
+| 4 | Fats and Oils |
+| 5 | Poultry Products |
+| 6 | Soups, Sauces and Gravies |
+| 7 | Sausages and Luncheon meats |
+| 8 | Breakfast cereals |
+| 9 | Fruits and fruit juices |
+| 10 | Pork Products |
+| 11 | Vegetables and Vegetable Products |
+| 12 | Nuts and Seeds |
+| 13 | Beef Products |
+| 14 | Beverages |
+| 15 | Finfish and Shellfish Products |
+| 16 | Legumes and Legume Products |
+| 17 | Lamb, Veal and Game |
+| 18 | Baked Products |
+| 19 | Sweets |
+| 20 | Cereals, Grains and Pasta |
+| 21 | Fast Foods |
+| 22 | Mixed Dishes |
+| 25 | Snacks |
+
 ## Source snapshot and structure
 
 The official archive and extracted files are preserved under `sources/CA/`:
