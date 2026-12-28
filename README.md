@@ -1,6 +1,6 @@
 # 开放食物成分数据集 · 中文版
 
-本仓库汇总了七个公开来源的食物成分参考数据，并将食物名称与营养素词表统一翻译为简体中文。
+本仓库汇总了八个公开来源的食物成分参考数据，并将食物名称与营养素词表统一翻译为简体中文。
 
 - **FIHD v1 四国子集**：取自 *Food Info Harmonized Food Composition Dataset (v1)*
   （DOI: [10.5281/zenodo.21527348](https://doi.org/10.5281/zenodo.21527348)）中的
@@ -11,10 +11,11 @@
 - **韩国国家标准食品成分 DB 10.4**：농촌진흥청（RDA）《국가표준식품성분 DB 10.4》，
   收录 131 个营养列（含食盐当量，排除废弃率）。
 - **瑞士食品成分数据库（Swiss Food Composition Database 7.1）**：瑞士联邦食品安全与兽医局（Federal Food Safety and Veterinary Office, FSVO）发布的 V 7.1（01.07.2026）英文工作簿（官方入口见 [naehrwertdaten.ch](https://naehrwertdaten.ch/en/)），收录 Generic Foods 1,216 条与 Branded foods 30 条（26 条矿泉水、4 条酒精饮料），共 1,246 条食物、45 个营养列。
+- **加拿大营养文件（Canadian Nutrient File 2026）**：加拿大卫生部（Health Canada / Santé Canada）发布的 CNF 2026（官方数据集页见 [open.canada.ca](https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109)），收录 5,993 条食物、565,409 行营养值、172 个 `(nutrient_name, unit)` 组合；Open Government Licence – Canada（OGL-Canada），署名要求见 `CanadianNutrientFile（2026）/LICENSE`。
 
-七个来源统一整理为相同的 `foods.csv` + `food_nutrients.csv` 长表 schema（每 100 g 可食部），
+八个来源统一整理为相同的 `foods.csv` + `food_nutrients.csv` 长表 schema（每 100 g 可食部），
 并在各库 `translation/` 下提供简体中文翻译、`quality_grade` 质量分级与 `note` 复核注释；
-共计 **30,871 条食物名、1,959,710 行营养值**。各库仍保留其原始数据与许可条款，具体来源与署名见
+共计 **36,864 条食物名、2,525,119 行营养值**。各库仍保留其原始数据与许可条款，具体来源与署名见
 各库 `SOURCE.md`、`LICENSE` 及根目录 `NOTICE`。
 
 > **翻译说明：** 本仓库的食物名与营养素中文翻译主要由 AI（大语言模型）生成，并经过脚本校验与人工抽查复核；翻译仍可能存在不准确或待核定之处，使用前请结合原始数据库及 `SOURCE.md` 核对。
@@ -30,14 +31,16 @@
 | 日本食品標準成分表（八訂） | 日本 | 2,538 | 2,538 | Q1=98.5% / Q2=1.5% / Q3=0% | ✅ 完成 |
 | 국가표준식품성분표（10.4） | 韩国 | 3,366 | 3,366 | Q1=79.6% / Q2=20.4% / Q3=0% | ✅ 完成 |
 | SwissFoodCompositionDatabase（7.1） | 瑞士 | 1,246 | 1,246 | Q1=90.8% / Q2=9.2% / Q3=0% | ✅ 完成 |
+| CanadianNutrientFile（2026） | 加拿大 | 5,993 | 5,993 | Q1=91.3% / Q2=8.7% / Q3=0% | ✅ 完成 |
 
-合计已翻译 30,871 条食物名，1,959,710 行营养值。
+合计已翻译 36,864 条食物名，2,525,119 行营养值。
 
 各库 `foods.csv` 的类别、日期与营养计数说明：
 
 - 日本库：`food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（20–151，均值 99.83）。
 - 韩国库：`food_category_id`、`publication_date` 留空；`nutrient_count` 已按 `food_nutrients.csv` 回填（6–131，均值 91.44）。
 - 瑞士库：`food_category_id` 留空，`publication_date` 为 `2026-07-01`；`nutrient_count` 已按 `food_nutrients.csv` 回填（8–45，均值 43.82）。
+- 加拿大库：`food_category_id` 留空，`publication_date` 为 `2026-05-14`（官方 Open Canada 元数据 `date_published`）；`nutrient_count` 已按 `food_nutrients.csv` 回填（14–162，均值 94.34）。
 
 ## 目录结构
 
@@ -111,6 +114,15 @@
 │       ├── foods_zh.csv   中文翻译（1,246 行）
 │       ├── food_nutrients_zh.csv 中文翻译（54,603 行）
 │       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 115 / Q3 0 条）
+├── CanadianNutrientFile（2026）/
+│   ├── LICENSE            Open Government Licence – Canada（OGL-Canada）
+│   ├── SOURCE.md          来源与署名
+│   ├── foods.csv          原始数据（5,993 条）
+│   ├── food_nutrients.csv 原始数据（565,409 行；172 个营养对）
+│   └── translation/
+│       ├── foods_zh.csv   中文翻译（5,993 行）
+│       ├── food_nutrients_zh.csv 中文翻译（565,409 行）
+│       └── Q2_Q3_REVIEW.csv Q2/Q3 复核清单（Q2 523 / Q3 0 条）
 └── GB/                    食品安全国家标准 PDF 参考文档
 ```
 
@@ -119,9 +131,10 @@
 `food_id` 为字符串主键，格式为 `<ISO 3166-1 三位数字码>-<数据集代码>-<源内 ID>`：
 `840-USDA-<源ID>`、`036-AUSNUT-<源ID>`、`250-CIQUAL-<源ID>`、`826-COFID-<源ID>`、
 `392-MEXT-<食品番号>`、`410-RDA-<DB10.4 색인>`；瑞士库为
-`756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded）。数据集代码注册表见
+`756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded）；加拿大库为
+`124-CNF-<Food_Code>`。数据集代码注册表见
 `dataset_registry.csv`；旧整数 `food_id` 到新字符串 `food_id` 的迁移映射见
-`food_id_map.csv`（仅覆盖原先使用旧整数 ID 的六个库 29,625 行，瑞士库自创建起即使用字符串 ID，不在此映射中）。
+`food_id_map.csv`（仅覆盖原先使用旧整数 ID 的六个库 29,625 行，瑞士和加拿大库自创建起即使用字符串 ID，不在此映射中）。
 
 ## 翻译方法
 
@@ -140,12 +153,14 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 
 瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded），`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸（煎制语境译「煎制」）」等状态词，Branded 品牌名保留原文或通行音译并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、初版改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella，台账共 140 条），最终 Q1=1,131 / Q2=115 / Q3=0；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列映射为 45 个 (营养素, 单位) 对（39 个共享四库词、4 个复用 JP-only、2 个 CH-only 新词），共 54,603 行（Generic 53,575 + Branded 1,028）；`tr.` 与 `<x` 记 `0`、`n.d.`/空/`-` 缺失不输出，估算与计算值均保留且按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，`nutrient_count` 已回填（8–45，均值 43.82）、仅 ID 1539 的 `Matrix unit` 为空按 100 g 可食部处理；详见 `SOURCE.md` 与本地 `translation/audit/qa_report.md`。
 
+加拿大营养文件（CNF 2026）沿用同一流程并基于英文 CSV 关系表：5,993 条按 12 块（500×5 + 499×7）翻译后合并；`food_id` 规则为 `124-CNF-<Food_Code>`，`source_database=CNF (Canada)`、`countries=CA`、`name_language=en`、`publication_date=2026-05-14`（官方 Open Canada 元数据 `date_published`）、`food_category_id` 留空；术语锁定「raw→生的、cooked→熟制、roasted→烤制、baked→烘焙、broiled→炙烤、fried→油炸、pan-fried→煎制、braised→炖制、stewed→炖煮、simmered→文火炖煮、boiled→水煮、steamed→蒸制」等状态词，`Indigenous` 统一译「原住民」，品牌/商品名保留原文并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 516 条（Q3 0）中提升 2 条至 Q1（`promote_Q1`）、补录 9 条 Q1→Q2（`reclassify_Q2`，与同库同类条目统一口径），最终 Q1=5,470 / Q2=523 / Q3=0，台账共 525 条；明细见本地审计文件（不入库，`.gitignore`）。营养素表由 `Food_Name.csv` / `Nutrient_Amount.csv` 按 `(Food_Code, Nutrient_Code)` 连接为 565,409 行、172 个 (营养素, 单位) 对（150 个共享既有词表、22 个 CNF-only：3 confirmed / 19 provisional；`Nutrient_Code=329` 源表 0 行不纳入）；每 100 g 可食部原值精确规范为十进制（无浮点舍入/缩放/插值），2026 快照无缺失或非数值单元格，源 `STD_Error`/`Observations`/`Measure_*` 等元数据不进入 FIHD 核心 schema；`nutrient_count` 已回填（14–162，均值 94.34）；详见 `CanadianNutrientFile（2026）/SOURCE.md` 与本地 `translation/audit/qa_report.md`。
+
 ## Q2 / Q3 复核清单
 
 每个库的 `translation/Q2_Q3_REVIEW.csv` 列出该库所有 `Q2` 与 `Q3` 级别的食物名条目，字段为：
 `food_id, source_database, name_language, food_name_original, food_name_zh, quality_grade, note`
 （现行翻译 = `food_name_zh`，原名 = `food_name_original`，注释 = `note`；UTF-8 BOM + CRLF）。
-当前所有库的 Q3 均为 0，因此清单实际只包含 Q2 条目；Q2 合计 3,729 条。
+当前所有库的 Q3 均为 0，因此清单实际只包含 Q2 条目；Q2 合计 4,252 条。
 2026-12-20 完成首轮 Q2 复评：对 USDA、Ciqual、CoFID、AUSNUT、RDA 共 574 条按术语组核证规范中文名后升为 Q1（分别为 329、152、57、33、3 条），其余 Q2 条目仍待逐条复核；各库明细见本地 `translation/audit/Q2_PROMOTIONS_2026-12-20.csv`。
 
 | 数据库 | Q1 | Q2 | Q3 | 清单文件 |
@@ -157,7 +172,8 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 | 日本食品標準成分表（八訂） | 2,500 | 38 | 0 | [日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv](<日本食品標準成分表（八訂）/translation/Q2_Q3_REVIEW.csv>) |
 | 국가표준식품성분표（10.4） | 2,678 | 688 | 0 | [국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv](<국가표준식품성분표（10.4）/translation/Q2_Q3_REVIEW.csv>) |
 | SwissFoodCompositionDatabase（7.1） | 1,131 | 115 | 0 | [SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv](<SwissFoodCompositionDatabase（7.1）/translation/Q2_Q3_REVIEW.csv>) |
-| **合计** | **27,142** | **3,729** | **0** | — |
+| CanadianNutrientFile（2026） | 5,470 | 523 | 0 | [CanadianNutrientFile（2026）/translation/Q2_Q3_REVIEW.csv](<CanadianNutrientFile（2026）/translation/Q2_Q3_REVIEW.csv>) |
+| **合计** | **32,612** | **4,252** | **0** | — |
 
 ## 许可与分发
 
@@ -174,8 +190,9 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 | 日本食品標準成分表（八訂） | 政府標準利用規約（第2.0版，CC BY 4.0 兼容） | **必须**：文部科学省「日本食品標準成分表2020年版（八訂）増補2023年」 |
 | 국가표준식품성분표（10.4） | 공공누리 제1유형（KOGL Type 1，출처표시） | **必须**：농촌진흥청, 2026. 국가표준식품성분 DB 10.4. https://koreanfood.rda.go.kr |
 | SwissFoodCompositionDatabase（7.1） | terms_by（Open use. Must provide the source，须注明来源） | **必须**：Swiss Food Composition Database, Federal Food Safety and Veterinary Office (FSVO), naehrwertdaten.ch, Version 7.1 (01.07.2026) |
+| CanadianNutrientFile（2026） | Open Government Licence – Canada（OGL-Canada） | **必须**：Health Canada, Canadian Nutrient File 2026. Contains information licensed under the Open Government Licence – Canada. |
 
-完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件（已含日本 MEXT、韩国 RDA、瑞士 FSVO 章节）。
+完整法律文本见各库 `LICENSE` 文件，汇总见 `NOTICE` 文件（已含日本 MEXT、韩国 RDA、瑞士 FSVO、加拿大 Health Canada 章节）。
 
 分发时请保留：
 1. 各库 `LICENSE` 和 `SOURCE.md` 文件
@@ -189,3 +206,4 @@ Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、
 3. JP 独有营养素词汇（52 个，其中 30 个 provisional）待上游词汇统一确认；详见 `日本食品標準成分表（八訂）/SOURCE.md`。
 4. KR 独有营养素词汇（10 个，其中 5 个 provisional）待上游词汇统一确认；详见 `국가표준식품성분표（10.4）/SOURCE.md`。
 5. 瑞士独有营养素词汇 2 个：`Chloride||MG`（confirmed）、`Vitamin A, RE||UG`（provisional）待上游词汇统一确认；详见 `SwissFoodCompositionDatabase（7.1）/SOURCE.md`。
+6. 加拿大独有营养素词汇 22 个：3 个 confirmed（`25-hydroxyergocalciferol||UG`、`Aspartame||MG`、`Fructans (inulin)||G`）、19 个 provisional（脂肪酸位置/几何异构体）；待上游词汇统一确认，详见 `CanadianNutrientFile（2026）/SOURCE.md`。

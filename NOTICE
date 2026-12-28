@@ -4,7 +4,8 @@ NOTICE — Legal Attribution and Licence Information
 This repository contains food composition data translated into Simplified
 Chinese from four national reference databases, from the Japanese Standard
 Tables of Food Composition (MEXT), from the Korean Food Composition Database
-10.4 (RDA), and from the Swiss Food Composition Database 7.1 (FSVO). Each
+10.4 (RDA), from the Swiss Food Composition Database 7.1 (FSVO), and from
+the Canadian Nutrient File 2026 (Health Canada). Each
 underlying dataset remains governed by its source database's own licence.
 Users must comply with all applicable licence terms when redistributing or
 reusing this data.
@@ -108,6 +109,28 @@ Attribution (REQUIRED):
 Note: this repository includes both Generic Foods and Branded foods (30
         branded entries: 26 mineral waters and 4 alcoholic beverages).
 Full licence: see SwissFoodCompositionDatabase（7.1）/LICENSE
+
+--------------------------------------------------------------------
+8. Canadian Nutrient File 2026 (Canada)
+--------------------------------------------------------------------
+Source: Canadian Nutrient File (CNF) 2026 (5,993 foods; 565,409 nutrient
+        values; 172 nutrient (name, unit) pairs)
+Publisher: Health Canada / Santé Canada
+Licence: Open Government Licence – Canada (OGL-Canada)
+Official source: https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109
+Product page: https://health-infobase.canada.ca/nutrition/canadian-nutrient-file/
+Open Government Licence – Canada:
+        https://open.canada.ca/en/open-government-licence-canada
+Attribution (REQUIRED):
+  "Health Canada, Canadian Nutrient File 2026. Contains information licensed under the Open Government Licence – Canada."
+Note: OGL-Canada permits copying, modification, publication, translation and
+        commercial use subject to attribution, indication of changes, and not
+        implying official status or endorsement by Health Canada or the
+        Government of Canada. The licence does not cover third party
+        information the Government of Canada is not entitled to license.
+        This repository is not affiliated with or endorsed by Health Canada;
+        brand and product names remain the property of their respective owners.
+Full licence: see CanadianNutrientFile（2026）/LICENSE
 
 --------------------------------------------------------------------
 Compilation and Translation

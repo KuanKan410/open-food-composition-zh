@@ -1,0 +1,114 @@
+# CanadianNutrientFile（2026） — Licence / Terms of Use
+
+## Source
+
+- Dataset: **Canadian Nutrient File (CNF) 2026**
+- Publisher: **Health Canada / Santé Canada**
+- Official dataset page: https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109
+- Product page: https://health-infobase.canada.ca/nutrition/canadian-nutrient-file/
+- Version included here: CNF 2026 (Open Canada metadata `date_published`: 2026-05-14; data archive files dated 2026-05-26)
+- Scope included here: all 5,993 foods in `Food_Name.csv`, their 565,409 nutrient values in `Nutrient_Amount.csv`, and the related nutrient definitions (`Nutrient_Name.csv`), food groups (`CNF_Food_Group.csv`) and food sources (`Food_Source.csv`).
+- Official archive used: `sources/CA/cnf_fcen_all-files-data_2026.zip`
+  (SHA-256 `f5faad8977ee6bbdd9d69c8649077cacd87d8658ad200509a4047db1e29edcdd`); extracted files under `sources/CA/cnf_2026/`
+- Snapshot checksums: `sources/CA/CHECKSUMS.sha256`; saved official pages and metadata: `sources/CA/_open_canada_dataset.json`, `_ogl_canada.html`, `_landing.html`
+
+## Licence
+
+The Canadian Nutrient File 2026 is published by Health Canada under the
+**Open Government Licence – Canada (OGL-Canada)**. The Open Canada metadata
+for this dataset records `license_id=ca-ogl-lgo` and
+`license_title=Open Government Licence - Canada`.
+
+Official licence: https://open.canada.ca/en/open-government-licence-canada
+
+The OGL-Canada permits copying, modifying, publishing, distributing, adapting,
+translating and using the information, including for commercial purposes, free
+of charge, subject to the conditions of the licence. In summary, users must:
+
+- **Acknowledge the source** by including the attribution below and, where
+  possible, a link to the licence;
+- **Indicate if changes were made** to the information and, where possible,
+  describe the changes;
+- **Not imply official status or endorsement** by Health Canada or the
+  Government of Canada;
+- **Not misrepresent** the information or suggest that the licensor endorses
+  the user or the user's use of the information;
+- Respect any **third party rights** — the OGL-Canada does not cover
+  information that the Government of Canada does not have the right to
+  license, including third-party intellectual property, trademarks, official
+  marks, personal information, or material subject to other rights.
+
+This file is a summary, not a substitute for the official licence. The official
+OGL-Canada text prevails: https://open.canada.ca/en/open-government-licence-canada
+
+## Required attribution
+
+**Health Canada, Canadian Nutrient File 2026. Contains information licensed under the Open Government Licence – Canada.**
+
+Attribution does not imply that Health Canada or the Government of Canada
+endorses this repository, its translations, or any product or service using
+the data. This repository is not affiliated with, sponsored by, or endorsed by
+Health Canada / Santé Canada.
+
+## Modifications made in this repository
+
+The source nutrient values are reproduced without changing their numeric
+meaning; the following harmonisation and translation changes were made:
+
+- Source rows are reshaped from CNF relational tables (`Food_Name.csv`,
+  `Nutrient_Amount.csv`, `Nutrient_Name.csv`, and lookup tables) into the
+  two-file FIHD schema (`foods.csv`, `food_nutrients.csv`), keyed by
+  `food_id = 124-CNF-<Food_Code>`.
+- Source amounts (per 100 g edible portion) are canonicalised as plain decimal
+  strings; no numeric value is scaled or imputed. The source `STD_Error`,
+  `Observations`, `Nutrient_Source_Code`, `Nutrient_Last_Updated_Date` and
+  `Measure_*` tables are not included in the harmonized output.
+- Nutrient names/units are mapped to the Food Info harmonized vocabulary in
+  `scripts/ca/maps/ca_nutrients.csv`; 150 `(nutrient_name, unit)` pairs reuse
+  existing vocabulary, and 22 CNF-only pairs are documented in
+  `translation/audit/VOCAB_REVIEW.csv` and `SOURCE.md`.
+- Food descriptions (`Food_Description_EN`) are translated into Simplified
+  Chinese in `translation/foods_zh.csv`; nutrient names and units are
+  translated in `translation/food_nutrients_zh.csv`. Source English food names
+  are retained in `food_name_en`; source French/alternate/scientific names use
+  only as translation context and are not carried into the final CSVs.
+- `food_category_id` and `publication_date` follow the rules documented in
+  `SOURCE.md`; `nutrient_count` is recomputed from emitted nutrient rows.
+- Brand and product names (for example, cereal and confectionery brands) remain
+  the property of their respective owners and are retained in the source
+  script; their presence is not an endorsement.
+
+## Compilation and translation in this repository
+
+The harmonized schema, nutrient mapping, and Chinese translations produced for
+this repository are released under **Creative Commons Attribution 4.0
+International (CC-BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+
+The underlying source data remain governed by the OGL-Canada terms above.
+Nothing in the repository's CC-BY 4.0 licence overrides, relaxes, or replaces
+the source licence or the required attribution; when redistributing the source
+data, comply with both the OGL-Canada attribution and the repository's CC-BY
+4.0 attribution.
+
+## Preserved official snapshots
+
+The official archive, extracted CSV files, metadata and web pages consulted on
+2026-12-27 are preserved locally under `sources/CA/`:
+
+- `cnf_fcen_all-files-data_2026.zip` — official archive
+- `cnf_2026/` — extracted `Food_Name.csv`, `Nutrient_Name.csv`,
+  `Nutrient_Amount.csv`, `CNF_Food_Group.csv`, `Food_Source.csv`,
+  `Nutrient_Source.csv`, `Measure_*.csv` and official PDF guidance
+- `_open_canada_dataset.json` — Open Canada metadata (`license_id=ca-ogl-lgo`,
+  `date_published=2026-05-14`)
+- `_ogl_canada.html` — Open Government Licence – Canada page
+- `_landing.html` — CNF landing page
+- `CHECKSUMS.sha256` — SHA-256 checksums for the archive and official snapshots
+
+## Official terms
+
+- Open Government Licence – Canada: https://open.canada.ca/en/open-government-licence-canada
+- Canadian Nutrient File 2026 (Open Canada):
+  https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109
+- Canadian Nutrient File product page:
+  https://health-infobase.canada.ca/nutrition/canadian-nutrient-file/
