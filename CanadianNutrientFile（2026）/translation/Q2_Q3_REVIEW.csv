@@ -1,0 +1,524 @@
+﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
+124-CNF-19,CNF (Canada),en,"Cheese, brick",奶酪，砖形,Q2,brick 为美国砖形奶酪，无通行中文名，采用描述性译名
+124-CNF-31,CNF (Canada),en,"Cheese, gjetost",奶酪，gjetost,Q2,gjetost 为挪威棕奶酪，无通行中文名，保留原文
+124-CNF-102,CNF (Canada),en,"Cheese, Mexican, queso anejo",奶酪，墨西哥，queso anejo,Q2,queso anejo 为墨西哥陈年奶酪，保留原文
+124-CNF-103,CNF (Canada),en,"Cheese, Mexican, queso asadero",奶酪，墨西哥，queso asadero,Q2,queso asadero 为墨西哥奶酪，无通行中文名，保留原文
+124-CNF-104,CNF (Canada),en,"Cheese, Mexican, queso chihuahua",奶酪，墨西哥，queso chihuahua,Q2,queso chihuahua 为墨西哥奶酪，无通行中文名，保留原文
+124-CNF-123,CNF (Canada),en,"Milk, fluid, whole, producer, 3.7% M.F.",牛奶，液态，全脂，农场原产，3.7% 乳脂,Q2,producer 指农场原产奶，采用描述性译名
+124-CNF-459,CNF (Canada),en,"Fish oil, menhaden",鱼油，menhaden,Q2,menhaden 为油鲱，中文名不通行，保留原文
+124-CNF-460,CNF (Canada),en,"Fish oil, menhaden, fully hydrogenated",鱼油，menhaden，完全氢化,Q2,menhaden 为油鲱，中文名不通行，保留原文
+124-CNF-932,CNF (Canada),en,"Soup, chicken chowder (a la king), ready-to-serve",汤，鸡肉浓汤（帝王式），即食,Q2,chowder 译浓汤，a la king 译帝王式，为描述性译名
+124-CNF-954,CNF (Canada),en,"Soup, scotch broth, canned, condensed",汤，苏格兰浓汤，罐头，浓缩,Q2,Scotch broth 为苏格兰传统汤品，采用描述性译名
+124-CNF-999,CNF (Canada),en,"Gravy, au jus, canned",肉汁，au jus，罐头,Q2,au jus 为法语借词，保留原文
+124-CNF-1000,CNF (Canada),en,"Gravy, au jus, dehydrated",肉汁，au jus，脱水,Q2,au jus 为法语借词，保留原文
+124-CNF-1030,CNF (Canada),en,"Sauce, pepper, Tabasco, ready-to-serve",酱汁，辣椒，Tabasco，即食,Q2,品牌名 Tabasco 保留原文
+124-CNF-1068,CNF (Canada),en,"Soup, scotch broth, canned, condensed, water added",汤，苏格兰浓汤，罐头，浓缩，加水,Q2,Scotch broth 为苏格兰传统汤品，采用描述性译名
+124-CNF-1139,CNF (Canada),en,"Sausage, Beerwurst, beer salami, pork",香肠，啤酒香肠，啤酒萨拉米，猪肉,Q2,Beerwurst 为德语香肠名，按语义译啤酒香肠
+124-CNF-1140,CNF (Canada),en,"Sausage, Bockwurst, pork/veal, with milk and eggs, raw",香肠，博克香肠，猪肉/犊牛肉，含牛奶和鸡蛋，生的,Q2,Bockwurst 为德国香肠名，音译博克香肠
+124-CNF-1142,CNF (Canada),en,"Sausage, Brotwurst, pork, beef, with skimmed dry milk",香肠，布罗特香肠，猪肉，牛肉，含脱脂奶粉,Q2,Brotwurst 为德国香肠名，音译布罗特香肠（法文名作 Bratwurst）
+124-CNF-1143,CNF (Canada),en,"Wiener (cheesefurter), cheddar smokie",维也纳香肠（奶酪香肠），切达奶酪熏肠,Q2,cheesefurter 译奶酪香肠，cheddar smokie 译切达奶酪熏肠，为描述性译名
+124-CNF-1153,CNF (Canada),en,"Sausage, Knackwurst (knockwurst), raw",香肠，克纳克香肠（knockwurst），生的,Q2,Knackwurst 为德国香肠名，音译克纳克香肠
+124-CNF-1171,CNF (Canada),en,"Deli-meat, thuringer, cervelat, beef and pork",熟食肉，图林根香肠，塞尔维拉特香肠，牛肉和猪肉,Q2,thuringer 音译图林根香肠，cervelat 音译塞尔维拉特香肠
+124-CNF-1183,CNF (Canada),en,"Sausage, Braunschweiger (liver sausage with bacon), pork",香肠，布劳恩施韦格香肠（培根肝香肠），猪肉,Q2,Braunschweiger 为德国肝香肠名，音译布劳恩施韦格
+124-CNF-1230,CNF (Canada),en,"Cereal, ready to eat, Alpen (muesli), Weetabix",即食谷物，Alpen（木斯里），Weetabix,Q2,品牌名 Alpen、Weetabix 保留原文
+124-CNF-1231,CNF (Canada),en,"Cereal, ready to eat, Alpha-bits, Post",即食谷物，Alpha-bits，Post,Q2,品牌名 Alpha-bits、Post 保留原文
+124-CNF-1232,CNF (Canada),en,"Cereal, ready to eat, 'All Bran' Bran Flakes, Kellogg's",即食谷物，All Bran 麸皮片，Kellogg's,Q2,品牌名 All Bran、Kellogg's 保留原文
+124-CNF-1235,CNF (Canada),en,"Cereal, ready to eat, Count Chocula, General Mills",即食谷物，Count Chocula，General Mills,Q2,品牌名 Count Chocula、General Mills 保留原文
+124-CNF-1236,CNF (Canada),en,"Cereal, ready to eat, Crispix, Kellogg's",即食谷物，Crispix，Kellogg's,Q2,品牌名 Crispix、Kellogg's 保留原文
+124-CNF-1238,CNF (Canada),en,"Cereal, ready to eat, Selects: Blueberry Almond Crunch, Post",即食谷物，Selects：蓝莓杏仁脆，Post,Q2,品牌名 Selects、Post 保留原文
+124-CNF-1239,CNF (Canada),en,"Cereal, ready to eat, Selects: Date and Raisin Pecan Crunch, Post",即食谷物，Selects：椰枣葡萄干碧根果脆，Post,Q2,品牌名 Selects、Post 保留原文
+124-CNF-1240,CNF (Canada),en,"Cereal, ready to eat, Harvest Crunch: original, Quaker",即食谷物，Harvest Crunch：原味，Quaker,Q2,品牌名 Harvest Crunch、Quaker 保留原文
+124-CNF-1242,CNF (Canada),en,"Cereal, ready to eat, Corn Flakes, Kellogg's",即食谷物，玉米片，Kellogg's,Q2,品牌名 Kellogg's 保留原文
+124-CNF-1244,CNF (Canada),en,"Cereal, ready to eat, Muffets, Quaker",即食谷物，Muffets，Quaker,Q2,品牌/产品名 Muffets、Quaker 保留原文
+124-CNF-1247,CNF (Canada),en,"Cereal, ready to eat, Shreddies, Post",即食谷物，Shreddies，Post,Q2,品牌名 Shreddies、Post 保留原文
+124-CNF-1248,CNF (Canada),en,"Cereal, ready to eat, Froot Loops, Kellogg's",即食谷物，Froot Loops，Kellogg's,Q2,品牌名 Froot Loops、Kellogg's 保留原文
+124-CNF-1249,CNF (Canada),en,"Cereal, ready to eat, Weetabix, Weetabix",即食谷物，Weetabix，Weetabix,Q2,品牌名 Weetabix 保留原文
+124-CNF-1251,CNF (Canada),en,"Cereal, ready to eat, Golden Grahams, General Mills",即食谷物，Golden Grahams，General Mills,Q2,品牌名 Golden Grahams、General Mills 保留原文
+124-CNF-1253,CNF (Canada),en,"Cereal, ready to eat, Grape-nuts, Post",即食谷物，Grape-nuts，Post,Q2,品牌名 Grape-nuts、Post 保留原文
+124-CNF-1256,CNF (Canada),en,"Cereal, ready to eat, Cheerios: honey nut, General Mills",即食谷物，Cheerios：蜂蜜坚果，General Mills,Q2,品牌名 Cheerios、General Mills 保留原文
+124-CNF-1257,CNF (Canada),en,"Cereal, ready to eat, Honeycomb, Post",即食谷物，Honeycomb，Post,Q2,品牌名 Honeycomb、Post 保留原文
+124-CNF-1258,CNF (Canada),en,"Cereal, ready to eat, Life, Quaker",即食谷物，Life，Quaker,Q2,品牌名 Life、Quaker 保留原文
+124-CNF-1259,CNF (Canada),en,"Cereal, ready to eat, Lucky Charms, General Mills",即食谷物，Lucky Charms，General Mills,Q2,品牌名 Lucky Charms、General Mills 保留原文
+124-CNF-1260,CNF (Canada),en,"Cereal, ready to eat, 100% Bran, Post",即食谷物，100% 麸皮，Post,Q2,品牌名 Post 保留原文
+124-CNF-1262,CNF (Canada),en,"Cereal, ready to eat, Cinnamon Toast Crunch, General Mills",即食谷物，Cinnamon Toast Crunch，General Mills,Q2,品牌名 Cinnamon Toast Crunch、General Mills 保留原文
+124-CNF-1263,CNF (Canada),en,"Cereal, ready to eat, Fibre 1, General Mills",即食谷物，Fibre 1，General Mills,Q2,品牌名 Fibre 1、General Mills 保留原文
+124-CNF-1264,CNF (Canada),en,"Cereal, ready to eat, Just Right, Kellogg's",即食谷物，Just Right，Kellogg's,Q2,品牌名 Just Right、Kellogg's 保留原文
+124-CNF-1265,CNF (Canada),en,"Cereal, ready to eat, Rice Krispies, Kellogg's",即食谷物，Rice Krispies，Kellogg's,Q2,品牌名 Rice Krispies、Kellogg's 保留原文
+124-CNF-1267,CNF (Canada),en,"Cereal, ready to eat, Special K, Kellogg's",即食谷物，Special K，Kellogg's,Q2,品牌名 Special K、Kellogg's 保留原文
+124-CNF-1268,CNF (Canada),en,"Cereal, ready to eat, Corn Pops, Kellogg's",即食谷物，Corn Pops，Kellogg's,Q2,品牌名 Corn Pops、Kellogg's 保留原文
+124-CNF-1269,CNF (Canada),en,"Cereal, ready to eat, Frosted Flakes, Kellogg's",即食谷物，Frosted Flakes，Kellogg's,Q2,品牌名 Frosted Flakes、Kellogg's 保留原文
+124-CNF-1270,CNF (Canada),en,"Cereal, ready to eat, Sugar Crisp, Post",即食谷物，Sugar Crisp，Post,Q2,品牌名 Sugar Crisp、Post 保留原文
+124-CNF-1271,CNF (Canada),en,"Cereal, ready to eat, Life Multigrains, Quaker",即食谷物，Life Multigrains，Quaker,Q2,品牌名 Life Multigrains、Quaker 保留原文
+124-CNF-1275,CNF (Canada),en,"Cereal, ready to eat, Oatmeal Squares, Quaker",即食谷物，燕麦方块，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1276,CNF (Canada),en,"Cereal, ready to eat, Shredded Wheat'n Bran: spoon size, Post",即食谷物，碎小麦麸皮：勺子大小，Post,Q2,品牌名 Post 保留原文
+124-CNF-1278,CNF (Canada),en,"Cereal, ready to eat, Puffed Wheat, Quaker",即食谷物，膨化小麦，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1279,CNF (Canada),en,"Cereal, ready to eat, Shredded Wheat, Post",即食谷物，碎小麦，Post,Q2,品牌名 Post 保留原文
+124-CNF-1280,CNF (Canada),en,"Cereal, ready to eat, Shredded Wheat: spoon size, Post",即食谷物，碎小麦：勺子大小，Post,Q2,品牌名 Post 保留原文
+124-CNF-1291,CNF (Canada),en,"Cereal, ready to eat, Breakfast O's, Barbara's Bakery",即食谷物，Breakfast O's，Barbara's Bakery,Q2,品牌名 Breakfast O's、Barbara's Bakery 保留原文
+124-CNF-1292,CNF (Canada),en,"Cereal, ready to eat, Brown Rice Crisps, Barbara's Bakery",即食谷物，糙米脆片，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 保留原文
+124-CNF-1293,CNF (Canada),en,"Cereal, ready to eat, Cheerios: Apple Cinnamon, General Mills",即食谷物，Cheerios：苹果肉桂，General Mills,Q2,品牌名 Cheerios、General Mills 保留原文
+124-CNF-1295,CNF (Canada),en,"Cereal, ready to eat, Cheerios: multigrain, General Mills",即食谷物，Cheerios：多谷物，General Mills,Q2,品牌名 Cheerios、General Mills 保留原文
+124-CNF-1300,CNF (Canada),en,"Cereal, ready to eat, corn flakes, Barbara's Bakery",即食谷物，玉米片，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 保留原文
+124-CNF-1301,CNF (Canada),en,"Cereal, ready to eat, Corn Flakes, President's Choice",即食谷物，玉米片，President's Choice,Q2,品牌名 President's Choice 保留原文
+124-CNF-1303,CNF (Canada),en,"Cereal, ready to eat, fruit juice sweetened corn flakes, Nature's Path",即食谷物，果汁增甜玉米片，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-1305,CNF (Canada),en,"Cereal, ready to eat, Corn flakes, Honey'd, Nature's Path",即食谷物，蜂蜜玉米片，Nature's Path,Q2,品牌名 Nature's Path 保留原文；Honey'd 为蜂蜜风味标识
+124-CNF-1314,CNF (Canada),en,"Cereal, ready to eat, Honey Bunches of Oats (Honey Roasted), Post",即食谷物，Honey Bunches of Oats（蜂蜜烤制），Post,Q2,品牌名 Honey Bunches of Oats、Post 保留原文
+124-CNF-1317,CNF (Canada),en,"Cereal, ready to eat, Fibre First Multibran, Blue Menu, President's Choice",即食谷物，Fibre First Multibran，Blue Menu，President's Choice,Q2,品牌/产品系列名 Fibre First Multibran、Blue Menu、President's Choice 保留原文
+124-CNF-1325,CNF (Canada),en,"Cereal, ready to eat, Flax Plus: Red Berry Crunch, Nature's Path",即食谷物，Flax Plus：红莓脆，Nature's Path,Q2,品牌名 Flax Plus、Nature's Path 保留原文
+124-CNF-1326,CNF (Canada),en,"Cereal, ready to eat, Granola: Blueberry, light, Rogers",即食谷物，格兰诺拉麦片，蓝莓，清淡，Rogers,Q2,品牌名 Rogers 保留原文；light 语境不明，暂译清淡
+124-CNF-1327,CNF (Canada),en,"Cereal, ready to eat, Granola: Maple raisin, light, Rogers",即食谷物，格兰诺拉麦片，枫糖葡萄干，清淡，Rogers,Q2,品牌名 Rogers 保留原文；light 语境不明，暂译清淡
+124-CNF-1328,CNF (Canada),en,"Cereal, ready to eat, Granola: Raspberry almond, light, Rogers",即食谷物，格兰诺拉麦片，覆盆子杏仁，清淡，Rogers,Q2,品牌名 Rogers 保留原文；light 语境不明，暂译清淡
+124-CNF-1331,CNF (Canada),en,"Cereal, ready to eat, Flax Plus: Pumpkin Raisin Crunch, Nature's Path",即食谷物，Flax Plus：南瓜葡萄干脆，Nature's Path,Q2,品牌名 Flax Plus、Nature's Path 保留原文
+124-CNF-1332,CNF (Canada),en,"Cereal, ready to eat, Granola: Apples 'n cinnamon, Rogers",即食谷物，格兰诺拉麦片，苹果肉桂，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1333,CNF (Canada),en,"Cereal, ready to eat, Granola: with raisins, Rogers",即食谷物，格兰诺拉麦片，含葡萄干，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1334,CNF (Canada),en,"Cereal, ready to eat, Granola: with almonds, Rogers",即食谷物，格兰诺拉麦片，含杏仁，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1335,CNF (Canada),en,"Cereal, ready to eat, Harvest Crunch: Honey Nut, Light and Crisp, Quaker",即食谷物，Harvest Crunch：蜂蜜坚果，清淡脆口，Quaker,Q2,品牌名 Harvest Crunch、Quaker 保留原文；Light and Crisp 译清淡脆口
+124-CNF-1336,CNF (Canada),en,"Cereal, ready to eat, Harvest Crunch: Raisins with almonds, low fat, Quaker",即食谷物，Harvest Crunch：葡萄干配杏仁，低脂，Quaker,Q2,品牌名 Harvest Crunch、Quaker 保留原文
+124-CNF-1337,CNF (Canada),en,"Cereal, ready to eat, Harvest Crunch: Raisins and almonds, Quaker",即食谷物，Harvest Crunch：葡萄干和杏仁，Quaker,Q2,品牌名 Harvest Crunch、Quaker 保留原文
+124-CNF-1338,CNF (Canada),en,"Cereal, ready to eat, Heritage Flakes, Nature's Path",即食谷物，Heritage Flakes，Nature's Path,Q2,品牌名 Heritage Flakes、Nature's Path 保留原文
+124-CNF-1339,CNF (Canada),en,"Cereal, ready to eat, Heritage O's, Nature's Path",即食谷物，Heritage O's，Nature's Path,Q2,品牌名 Heritage O's、Nature's Path 保留原文
+124-CNF-1344,CNF (Canada),en,"Cereal, ready to eat, Honey Bunches of Oats with almonds, Post",即食谷物，Honey Bunches of Oats，含杏仁，Post,Q2,品牌名 Honey Bunches of Oats、Post 保留原文
+124-CNF-1348,CNF (Canada),en,"Cereal, ready to eat, Kashi: puffed, Kashi",即食谷物，Kashi：膨化，Kashi,Q2,品牌名 Kashi 保留原文
+124-CNF-1350,CNF (Canada),en,"Cereal, ready to eat, Blueberry Muesli with Almonds, Nature's Path",即食谷物，蓝莓杏仁木斯里，Nature's Path,Q2,品牌名 Nature's Path 保留原文；muesli 音译木斯里
+124-CNF-1353,CNF (Canada),en,"Cereal, ready to eat, Heritage Muesli, Nature's Path",即食谷物，Heritage 木斯里，Nature's Path,Q2,品牌名 Heritage、Nature's Path 保留原文；muesli 音译木斯里
+124-CNF-1360,CNF (Canada),en,"Cereal, ready to eat, Muslix: various flavours, Kellogg's",即食谷物，Muslix：多种口味，Kellogg's,Q2,品牌名 Muslix、Kellogg's 保留原文
+124-CNF-1367,CNF (Canada),en,"Cereal, ready to eat, Oatmeal Crisp. various flavours, (almond, maple nut, raisin, triple berry, vanilla almond), General Mills",即食谷物，Oatmeal Crisp，多种口味（杏仁，枫糖坚果，葡萄干，三重莓果，香草杏仁），General Mills,Q2,品牌名 Oatmeal Crisp、General Mills 保留原文
+124-CNF-1372,CNF (Canada),en,"Cereal, ready to eat, Raisin Bran, Kellogg's",即食谷物，葡萄干麸皮，Kellogg's,Q2,品牌名 Kellogg's 保留原文
+124-CNF-1374,CNF (Canada),en,"Cereal, ready to eat, Raisin Bran: Loads of Raisins, President's Choice",即食谷物，葡萄干麸皮：大量葡萄干，President's Choice,Q2,品牌名 President's Choice 保留原文
+124-CNF-1375,CNF (Canada),en,"Cereal, ready to eat, Flax plus: Raisin Bran, Nature's Path",即食谷物，Flax Plus：葡萄干麸皮，Nature's Path,Q2,品牌名 Flax Plus、Nature's Path 保留原文
+124-CNF-1378,CNF (Canada),en,"Cereal, ready to eat, Reese Puffs (Peanut butter), General Mills",即食谷物，Reese Puffs（花生酱），General Mills,Q2,品牌名 Reese Puffs、General Mills 保留原文；Reese 或指 Reese's
+124-CNF-1380,CNF (Canada),en,"Cereal, ready to eat, Shredded Spoonfuls, Barbara's Bakery",即食谷物，Shredded Spoonfuls，Barbara's Bakery,Q2,品牌名 Shredded Spoonfuls、Barbara's Bakery 保留原文
+124-CNF-1381,CNF (Canada),en,"Cereal, ready to eat, Shredded Wheat, Barbara's Bakery",即食谷物，碎小麦，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 保留原文
+124-CNF-1382,CNF (Canada),en,"Cereal, ready to eat, Shreddies, honey, Post",即食谷物，Shreddies，蜂蜜，Post,Q2,品牌名 Shreddies、Post 保留原文
+124-CNF-1383,CNF (Canada),en,"Cereal, ready to eat, Smart Bran Psyllium, Nature's Path",即食谷物，Smart Bran Psyllium，Nature's Path,Q2,品牌名 Smart Bran Psyllium、Nature's Path 保留原文
+124-CNF-1386,CNF (Canada),en,"Cereal, ready to eat, Toasted O's, President's Choice",即食谷物，Toasted O's，President's Choice,Q2,品牌名 Toasted O's、President's Choice 保留原文
+124-CNF-1387,CNF (Canada),en,"Cereal, ready to eat, Toasted Oat O's, President's Choice",即食谷物，Toasted Oat O's，President's Choice,Q2,品牌名 Toasted Oat O's、President's Choice 保留原文
+124-CNF-1391,CNF (Canada),en,"Cereal, ready to eat, Puffins: original, Barbara's Bakery",即食谷物，Puffins：原味，Barbara's Bakery,Q2,品牌名 Puffins、Barbara's Bakery 保留原文
+124-CNF-1393,CNF (Canada),en,"Cereal, ready to eat, Millet Rice, Nature's Path",即食谷物，Millet Rice，Nature's Path,Q2,品牌名 Millet Rice、Nature's Path 保留原文
+124-CNF-1401,CNF (Canada),en,"Cereal, hot, 9 grain, dry, Rogers",热食谷物，9 种谷物，干，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1402,CNF (Canada),en,"Cereal, hot, 9 grain, prepared, Rogers",热食谷物，9 种谷物，调制，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1415,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: apple and cinnamon, dry, Quaker",热食谷物，燕麦（燕麦片），速溶：苹果肉桂，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1416,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: apple & cinnamon, prepared, Quaker",热食谷物，燕麦（燕麦片），速溶：苹果肉桂，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1419,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: cinnamon and spice, dry, Quaker",热食谷物，燕麦（燕麦片），速溶：肉桂香料，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1420,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: cinnamon and spice, prepared, Quaker",热食谷物，燕麦（燕麦片），速溶：肉桂香料，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1421,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: maple and brown sugar, dry, Quaker",热食谷物，燕麦（燕麦片），速溶：枫糖红糖，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1422,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: maple and brown sugar, prepared, Quaker",热食谷物，燕麦（燕麦片），速溶：枫糖红糖，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1423,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: raisins and spice, dry, Quaker",热食谷物，燕麦（燕麦片），速溶：葡萄干香料，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1424,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: raisins and spice, prepared, Quaker",热食谷物，燕麦（燕麦片），速溶：葡萄干香料，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1431,CNF (Canada),en,"Cereal, hot, oats (oatmeal), porridge, (with added oat bran, wheat bran, and flax seed), dry, Rogers",热食谷物，燕麦（燕麦片），燕麦粥（添加燕麦麸，小麦麸和亚麻籽），干，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1432,CNF (Canada),en,"Cereal, hot, oats (oatmeal), porridge (with added oat bran, wheat bran and flax seed), prepared, Rogers",热食谷物，燕麦（燕麦片），燕麦粥（添加燕麦麸，小麦麸和亚麻籽），调制，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1435,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: peaches 'n cream, dry, Quaker",热食谷物，燕麦（燕麦片），速溶：桃子奶油，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1436,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: peaches 'n cream, prepared, Quaker",热食谷物，燕麦（燕麦片），速溶：桃子奶油，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1437,CNF (Canada),en,"Cereal, hot, oats (oatmeal), one minute, dry, Quaker",热食谷物，燕麦（燕麦片），一分钟，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1438,CNF (Canada),en,"Cereal, hot, oats (oatmeal), one minute, prepared, Quaker",热食谷物，燕麦（燕麦片），一分钟，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1439,CNF (Canada),en,"Cereal, hot, oats (oatmeal), quick, dry, Quaker",热食谷物，燕麦（燕麦片），快熟，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1440,CNF (Canada),en,"Cereal, hot, oats (oatmeal), quick, prepared, Quaker",热食谷物，燕麦（燕麦片），快熟，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1443,CNF (Canada),en,"Cereal, hot, oats (oatmeal), minute, dry, Robin Hood",热食谷物，燕麦（燕麦片），一分钟，干，Robin Hood,Q2,品牌名 Robin Hood 保留原文
+124-CNF-1444,CNF (Canada),en,"Cereal, hot, oats (oatmeal), minute, prepared, Robin Hood",热食谷物，燕麦（燕麦片），一分钟，调制，Robin Hood,Q2,品牌名 Robin Hood 保留原文
+124-CNF-1462,CNF (Canada),en,"Cereal, hot, oats (oatmeal), large flakes, dry, Rogers",热食谷物，燕麦（燕麦片），大片，干，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1463,CNF (Canada),en,"Cereal, hot, oats (oatmeal), large flakes, prepared, Rogers",热食谷物，燕麦（燕麦片），大片，调制，Rogers,Q2,品牌名 Rogers 保留原文
+124-CNF-1464,CNF (Canada),en,"Cereal, hot, oats (oatmeal), large flakes, dry, Quaker",热食谷物，燕麦（燕麦片），大片，干，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1465,CNF (Canada),en,"Cereal, hot, oats (oatmeal), large flakes, prepared, Quaker",热食谷物，燕麦（燕麦片），大片，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1472,CNF (Canada),en,"Cereal, ready to eat, All Bran Original, Kellogg's",即食谷物，All Bran，原味，Kellogg's,Q2,品牌/产品名 All Bran、Kellogg's 保留原文
+124-CNF-1473,CNF (Canada),en,"Cereal, ready to eat, All Bran Buds, Kellogg's",即食谷物，All Bran Buds，Kellogg's,Q2,品牌/产品名 All Bran Buds、Kellogg's 保留原文
+124-CNF-1474,CNF (Canada),en,"Cereal, ready to eat, Cap'n Crunch, Quaker",即食谷物，Cap'n Crunch，Quaker,Q2,品牌名 Cap'n Crunch、Quaker 保留原文
+124-CNF-1475,CNF (Canada),en,"Cereal, ready to eat, Cheerios, General Mills",即食谷物，Cheerios，General Mills,Q2,品牌名 Cheerios、General Mills 保留原文
+124-CNF-1477,CNF (Canada),en,"Cereal, ready to eat, Corn Bran Squares, Quaker",即食谷物，玉米麸皮方块，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-1478,CNF (Canada),en,"Cereal, ready to eat, Frosted Mini-Wheats (original, maple, brown sugar, strawberry), Kellogg's",即食谷物，Frosted Mini-Wheats（原味，枫糖，红糖，草莓），Kellogg's,Q2,品牌名 Frosted Mini-Wheats、Kellogg's 保留原文
+124-CNF-1479,CNF (Canada),en,"Cereal, ready to eat, Raisin Bran, Post",即食谷物，葡萄干麸皮，Post,Q2,品牌名 Post 保留原文
+124-CNF-1524,CNF (Canada),en,"Carissa (natalplum), raw",刺黄果（natalplum），生的,Q2,carissa 中文常称刺黄果，natalplum 保留原文
+124-CNF-1542,CNF (Canada),en,"Currant, zante, dried",桑特无核葡萄干，干制,Q2,zante currant 实为葡萄干（科林斯葡萄），非醋栗
+124-CNF-1612,CNF (Canada),en,"Oheloberry, raw",Oheloberry，生的,Q2,Oheloberry 为夏威夷特有浆果，无通行中文名，保留原文
+124-CNF-1940,CNF (Canada),en,"Pork, cured, ham, shoulder, cottage roll, lean and fat, unheated",猪肉，腌制，火腿，肩肉，肩肉卷（cottage roll），瘦肉和脂肪，未加热,Q2,cottage roll 为加拿大式腌制猪肩肉卷，无通行中文名，保留原名
+124-CNF-1941,CNF (Canada),en,"Pork, cured, ham, shoulder, cottage roll, lean and fat, roasted",猪肉，腌制，火腿，肩肉，肩肉卷（cottage roll），瘦肉和脂肪，烤制,Q2,cottage roll 为加拿大式腌制猪肩肉卷，无通行中文名，保留原名
+124-CNF-2006,CNF (Canada),en,"Beans, lima (fordhook), frozen, unprepared",豆类，利马豆（fordhook），冷冻，未调制,Q2,fordhook 为利马豆品种名，无通行中文名，保留原文
+124-CNF-2007,CNF (Canada),en,"Beans, lima (fordhook), frozen, boiled, drained",豆类，利马豆（fordhook），冷冻，水煮，沥干,Q2,fordhook 为利马豆品种名，无通行中文名，保留原文
+124-CNF-2015,CNF (Canada),en,"Beans, shellie, canned, solids and liquid",豆类，shellie，罐头，固液均含,Q2,shellie 为豆类名，无通行中文名，保留原文
+124-CNF-2063,CNF (Canada),en,"Collards, raw",宽叶甘蓝，生的,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-2064,CNF (Canada),en,"Collards, boiled, drained",宽叶甘蓝，水煮，沥干,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-2065,CNF (Canada),en,"Collards, frozen, unprepared",宽叶甘蓝，冷冻，未调制,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-2066,CNF (Canada),en,"Collards, frozen, boiled, drained",宽叶甘蓝，冷冻，水煮，沥干,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-2164,CNF (Canada),en,Poi,波伊（夏威夷芋泥）,Q2,poi 为夏威夷传统芋泥，音译波伊
+124-CNF-2181,CNF (Canada),en,"Potato, O'brien, frozen, unprepared",马铃薯，O'Brien，冷冻，未调制,Q2,O'Brien 为菜肴名（奥布莱恩式煎土豆丁），保留原文
+124-CNF-2182,CNF (Canada),en,"Potato, O'brien, frozen, prepared",马铃薯，O'Brien，冷冻，调制,Q2,O'Brien 为菜肴名（奥布莱恩式煎土豆丁），保留原文
+124-CNF-2230,CNF (Canada),en,"Succotash, raw",什锦豆玉米（succotash），生的,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2231,CNF (Canada),en,"Succotash, boiled, drained",什锦豆玉米（succotash），水煮，沥干,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2232,CNF (Canada),en,"Succotash, canned with cream style corn",什锦豆玉米（succotash），罐头，含奶油型玉米,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2233,CNF (Canada),en,"Succotash, canned with whole kernel corn, solids and liquid",什锦豆玉米（succotash），罐头，含全粒玉米，固液均含,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2234,CNF (Canada),en,"Succotash, frozen, unprepared",什锦豆玉米（succotash），冷冻，未调制,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2235,CNF (Canada),en,"Succotash, frozen, boiled, drained",什锦豆玉米（succotash），冷冻，水煮，沥干,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-2236,CNF (Canada),en,"Swamp cabbage (skunk cabbage, water convulvolus), raw",空心菜（臭菘，水蕹菜），生的,Q2,原文 convulvolus 疑为 convolvulus 的笔误
+124-CNF-2237,CNF (Canada),en,"Swamp cabbage (skunk cabbage, water convulvolus), boiled, drained",空心菜（臭菘，水蕹菜），水煮，沥干,Q2,原文 convulvolus 疑为 convolvulus 的笔误
+124-CNF-2292,CNF (Canada),en,"Eppaw, raw",eppaw，生的,Q2,eppaw（Oregon yampah）无通行中文名，保留原文
+124-CNF-2301,CNF (Canada),en,"Radish, white icicle, raw",萝卜，white icicle，生的,Q2,white icicle 为萝卜品种名，无通行中文名，保留原文
+124-CNF-2317,CNF (Canada),en,"Tomato, red, ripe, stewed (scalloped with breadcrumbs)",番茄，红色，成熟，炖煮（面包屑焗）,Q2,原文 stewed（scalloped with breadcrumbs）指炖煮并配面包屑焗制，括号按语义译出
+124-CNF-2323,CNF (Canada),en,"Potato, O'brien, homemade",马铃薯，O'Brien，自制,Q2,O'Brien 为菜肴名（奥布莱恩式煎土豆丁），保留原文
+124-CNF-2332,CNF (Canada),en,"Collards, boiled, drained, with salt",宽叶甘蓝，水煮，沥干，加盐,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-2455,CNF (Canada),en,"Squash, winter, hubbard, raw",冬南瓜，哈伯德南瓜，生的,Q2,hubbard 为冬南瓜品种名，音译哈伯德
+124-CNF-2456,CNF (Canada),en,"Squash, winter, hubbard, baked",冬南瓜，哈伯德南瓜，烘焙,Q2,hubbard 为冬南瓜品种名，音译哈伯德
+124-CNF-2457,CNF (Canada),en,"Squash, winter, hubbard, boiled, mashed",冬南瓜，哈伯德南瓜，水煮，捣碎,Q2,hubbard 为冬南瓜品种名，音译哈伯德
+124-CNF-2475,CNF (Canada),en,"Beets, harvard, canned, solids and liquid",甜菜根，哈佛式，罐头，固液均含,Q2,harvard 为甜菜菜肴名（哈佛甜菜，酸甜汁），意译哈佛式
+124-CNF-2509,CNF (Canada),en,"Seeds, breadnuttree seeds, raw",籽粒，面包坚果籽，生的,Q2,原文 breadnuttree 疑为 breadnut tree 的笔误；breadnut 即面包坚果
+124-CNF-2510,CNF (Canada),en,"Seeds, breadnuttree seeds, dried",籽粒，面包坚果籽，干制,Q2,原文 breadnuttree 疑为 breadnut tree 的笔误；breadnut 即面包坚果
+124-CNF-2585,CNF (Canada),en,"Nuts, pilinuts-canarytree, dried",坚果，披利果（canarytree），干制,Q2,pilinut（canarytree）无通行中文名，音译披利果并保留别名
+124-CNF-2859,CNF (Canada),en,"Carbonated drinks, pepper type",碳酸饮料，胡椒型,Q2,pepper type 指胡椒风味汽水，描述性译名
+124-CNF-2882,CNF (Canada),en,"Coffee, instant, with sugar, French flavour, powder",咖啡，速溶，加糖，法式风味，粉,Q2,原文 French flavour 未指明具体风味，直译法式风味
+124-CNF-2919,CNF (Canada),en,"Water, mineral, POLAND SPRINGS, bottled",水，矿泉，POLAND SPRINGS，瓶装,Q2,品牌名 POLAND SPRINGS 保留原文
+124-CNF-2929,CNF (Canada),en,"Coffee, instant, sweetened, French flavour, powder, water added",咖啡，速溶，加糖，法式风味，粉，加水,Q2,原文 French flavour 未指明具体风味，直译法式风味
+124-CNF-2978,CNF (Canada),en,"Alcohol, wine cooler",酒精饮料，葡萄酒冰饮,Q2,wine cooler 为葡萄酒基预调冷饮，采用描述性译名
+124-CNF-2996,CNF (Canada),en,"Fish, cisco (lake herring, tullibee), Indigenous, raw",鱼，白鲑（lake herring，tullibee），原住民，生的,Q2,cisco 中文名不统一，采用白鲑
+124-CNF-2997,CNF (Canada),en,"Fish, cisco (lake herring, tullibee), Indigenous, smoked",鱼，白鲑（lake herring，tullibee），原住民，熏制,Q2,cisco 中文名不统一，采用白鲑
+124-CNF-3008,CNF (Canada),en,"Fish, gefiltefish, commercial, sweet recipe with broth",鱼，犹太鱼丸（gefiltefish），市售，甜味配方，含汤,Q2,gefiltefish 为犹太传统鱼丸，保留原文
+124-CNF-3017,CNF (Canada),en,"Fish, herring, Atlantic, kippered",鱼，鲱鱼，大西洋，腌熏,Q2,kippered 指盐腌后熏制的鲱鱼，译作腌熏
+124-CNF-3019,CNF (Canada),en,"Fish, ling, raw",鱼，ling，生的,Q2,ling 无通行中文名，保留原文
+124-CNF-3020,CNF (Canada),en,"Fish, lingcod, raw",鱼，lingcod，生的,Q2,lingcod 无通行中文名，保留原文
+124-CNF-3031,CNF (Canada),en,"Fish, ocean perch, Atlantic, raw",鱼，海洋鲈鲉，大西洋，生的,Q2,ocean perch 中文名不统一，采用海洋鲈鲉
+124-CNF-3032,CNF (Canada),en,"Fish, ocean perch, Atlantic, baked or broiled",鱼，海洋鲈鲉，大西洋，烘焙或炙烤,Q2,ocean perch 中文名不统一，采用海洋鲈鲉
+124-CNF-3033,CNF (Canada),en,"Fish, pout, ocean, raw",鱼，pout，海洋，生的,Q2,pout 无通行中文名，保留原文
+124-CNF-3043,CNF (Canada),en,"Fish, rockfish, pacific ocean perch, mixed species, raw",鱼，平鲉，太平洋海洋鲈鲉，混合品种，生的,Q2,rockfish（pacific ocean perch）中文名不统一，采用平鲉
+124-CNF-3044,CNF (Canada),en,"Fish, rockfish, pacific ocean perch, mixed species, baked or broiled",鱼，平鲉，太平洋海洋鲈鲉，混合品种，烘焙或炙烤,Q2,rockfish（pacific ocean perch）中文名不统一，采用平鲉
+124-CNF-3046,CNF (Canada),en,"Fish, orange roughy, raw",鱼，橘棘鲷，生的,Q2,orange roughy 即大西洋胸棘鲷，采用橘棘鲷
+124-CNF-3055,CNF (Canada),en,"Fish, scup (porgy), raw",鱼，scup（porgy），生的,Q2,scup 无通行中文名，保留原文
+124-CNF-3058,CNF (Canada),en,"Fish, seatrout (weakfish), mixed species, raw",鱼，海鳟（weakfish），混合品种，生的,Q2,seatrout 中文名不统一，采用海鳟
+124-CNF-3062,CNF (Canada),en,"Fish, sheepshead, raw",鱼，羊头鱼，生的,Q2,sheepshead 中文名不统一，采用羊头鱼
+124-CNF-3063,CNF (Canada),en,"Fish, sheepshead, baked or broiled",鱼，羊头鱼，烘焙或炙烤,Q2,sheepshead 中文名不统一，采用羊头鱼
+124-CNF-3064,CNF (Canada),en,"Fish, smelt, rainbow (american, capelin), raw",鱼，胡瓜鱼，彩虹（american，capelin），生的,Q2,括号内为 rainbow smelt 别名，保留原文
+124-CNF-3065,CNF (Canada),en,"Fish, smelt, rainbow (american, capelin), baked or broiled",鱼，胡瓜鱼，彩虹（american，capelin），烘焙或炙烤,Q2,括号内为 rainbow smelt 别名，保留原文
+124-CNF-3068,CNF (Canada),en,"Fish, spot, raw",鱼，spot，生的,Q2,spot 无通行中文名，保留原文
+124-CNF-3072,CNF (Canada),en,"Fish, mullet (sucker), white, raw",鱼，亚口鱼（sucker），白，生的,Q2,原文 mullet (sucker) 指 white sucker，按亚口鱼译
+124-CNF-3073,CNF (Canada),en,"Fish, sunfish, pumpkin seed, raw",鱼，太阳鱼，南瓜籽，生的,Q2,pumpkin seed 指南瓜籽太阳鱼（pumpkinseed）
+124-CNF-3077,CNF (Canada),en,"Fish, tilefish, raw",鱼，方头鱼，生的,Q2,tilefish 中文名不统一，采用方头鱼
+124-CNF-3078,CNF (Canada),en,"Fish, tilefish, baked or broiled",鱼，方头鱼，烘焙或炙烤,Q2,tilefish 中文名不统一，采用方头鱼
+124-CNF-3091,CNF (Canada),en,"Fish, catfish (wolffish), atlantic, raw",鱼，狼鱼（wolffish），大西洋，生的,Q2,原文 catfish 为 wolffish 的地方名，按学名译狼鱼
+124-CNF-3100,CNF (Canada),en,"Crustaceans, crab, dungeness, raw",甲壳类，邓杰内斯蟹，生的,Q2,dungeness crab 音译邓杰内斯蟹
+124-CNF-3127,CNF (Canada),en,"Mollusks, whelk, unspecified, raw",软体动物，海螺，未指定，生的,Q2,whelk 中文名不统一，采用海螺
+124-CNF-3128,CNF (Canada),en,"Mollusks, whelk, unspecified, boiled or steamed",软体动物，海螺，未指定，水煮或蒸制,Q2,whelk 中文名不统一，采用海螺
+124-CNF-3129,CNF (Canada),en,"Fish, salmon, chinook (spring), smoked, lox",鱼，三文鱼，奇努克（春鲑），熏制，lox,Q2,lox 为冷熏三文鱼片，保留原文
+124-CNF-3140,CNF (Canada),en,"Fish, cusk, baked or broiled",鱼，cusk，烘焙或炙烤,Q2,cusk 无通行中文名，保留原文
+124-CNF-3145,CNF (Canada),en,"Fish, ling, baked or broiled",鱼，ling，烘焙或炙烤,Q2,ling 无通行中文名，保留原文
+124-CNF-3146,CNF (Canada),en,"Fish, lingcod, baked or broiled",鱼，lingcod，烘焙或炙烤,Q2,lingcod 无通行中文名，保留原文
+124-CNF-3150,CNF (Canada),en,"Fish, monkfish (goosefish, anglerfish), baked or broiled",鱼，鮟鱇（goosefish，anglerfish），烘焙或炙烤,Q2,monkfish 译作鮟鱇，名称不统一
+124-CNF-3153,CNF (Canada),en,"Fish, pout, ocean, baked or broiled",鱼，pout，海洋，烘焙或炙烤,Q2,pout 无通行中文名，保留原文
+124-CNF-3160,CNF (Canada),en,"Fish, scup (porgy), baked or broiled",鱼，scup（porgy），烘焙或炙烤,Q2,scup 无通行中文名，保留原文
+124-CNF-3161,CNF (Canada),en,"Fish, seatrout (weakfish), mixed species, baked or broiled",鱼，海鳟（weakfish），混合品种，烘焙或炙烤,Q2,seatrout 中文名不统一，采用海鳟
+124-CNF-3163,CNF (Canada),en,"Fish, spot, baked or broiled",鱼，spot，烘焙或炙烤,Q2,spot 无通行中文名，保留原文
+124-CNF-3164,CNF (Canada),en,"Fish, mullet (sucker), white, baked or broiled",鱼，亚口鱼（sucker），白，烘焙或炙烤,Q2,原文 mullet (sucker) 指 white sucker，按亚口鱼译
+124-CNF-3165,CNF (Canada),en,"Fish, sunfish, pumpkin seed, baked or broiled",鱼，太阳鱼，南瓜籽，烘焙或炙烤,Q2,pumpkin seed 指南瓜籽太阳鱼（pumpkinseed）
+124-CNF-3170,CNF (Canada),en,"Fish, catfish (wolffish), atlantic, baked or broiled",鱼，狼鱼（wolffish），大西洋，烘焙或炙烤,Q2,原文 catfish 为 wolffish 的地方名，按学名译狼鱼
+124-CNF-3172,CNF (Canada),en,"Crustaceans, crab, dungeness, boiled or steamed",甲壳类，邓杰内斯蟹，水煮或蒸制,Q2,dungeness crab 音译邓杰内斯蟹
+124-CNF-3178,CNF (Canada),en,"Fish, orange roughy, baked or broiled",鱼，橘棘鲷，烘焙或炙烤,Q2,orange roughy 即大西洋胸棘鲷，采用橘棘鲷
+124-CNF-3197,CNF (Canada),en,"Fish, cusk, raw",鱼，cusk，生的,Q2,cusk 无通行中文名，保留原文
+124-CNF-3201,CNF (Canada),en,"Fish, monkfish (goosefish, anglerfish), raw",鱼，鮟鱇（goosefish，anglerfish），生的,Q2,monkfish 译作鮟鱇，名称不统一
+124-CNF-3233,CNF (Canada),en,"Fish, goldeye, raw",鱼，goldeye，生的,Q2,goldeye 无通行中文名，保留原文
+124-CNF-3234,CNF (Canada),en,"Fish, inconnu (connie, coney), raw",鱼，inconnu（connie，coney），生的,Q2,inconnu 无通行中文名，保留原文
+124-CNF-3235,CNF (Canada),en,"Fish, sauger (yellow walleye), raw",鱼，sauger（yellow walleye），生的,Q2,sauger 无通行中文名，保留原文
+124-CNF-3237,CNF (Canada),en,"Crustaceans, crab, jonah, steamed",甲壳类，乔纳蟹，蒸制,Q2,jonah crab 无通行中文名，音译乔纳蟹
+124-CNF-3241,CNF (Canada),en,"Fish, eulachon, raw",鱼，eulachon，生的,Q2,eulachon 无通行中文名，保留原文（别名 candlefish）
+124-CNF-3257,CNF (Canada),en,"Beans, french, mature seeds, dry",豆类，法国豆，成熟籽粒，干制,Q2,french bean 中文名不统一，采用法国豆
+124-CNF-3258,CNF (Canada),en,"Beans, french, mature seeds, boiled",豆类，法国豆，成熟籽粒，水煮,Q2,french bean 中文名不统一，采用法国豆
+124-CNF-3259,CNF (Canada),en,"Beans, great northern, mature seeds, dry",豆类，大北方豆，成熟籽粒，干制,Q2,great northern 无通行中文名，暂译大北方豆
+124-CNF-3260,CNF (Canada),en,"Beans, great northern, mature seeds, boiled",豆类，大北方豆，成熟籽粒，水煮,Q2,great northern 无通行中文名，暂译大北方豆
+124-CNF-3261,CNF (Canada),en,"Beans, great northern, canned, solids and liquid",豆类，大北方豆，罐头，固液均含,Q2,great northern 无通行中文名，暂译大北方豆
+124-CNF-3280,CNF (Canada),en,"Black-eyed peas (cowpeas), catjang, mature seeds, dry",黑眼豆（豇豆），catjang，成熟籽粒，干制,Q2,catjang 为豇豆栽培类型，保留原文
+124-CNF-3281,CNF (Canada),en,"Black-eyed peas (cowpeas), catjang, mature seeds, boiled",黑眼豆（豇豆），catjang，成熟籽粒，水煮,Q2,catjang 为豇豆栽培类型，保留原文
+124-CNF-3282,CNF (Canada),en,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, dry",黑眼豆（豇豆，crowder，southern），普通，成熟籽粒，干制,Q2,crowder、southern 为豇豆品种类型，保留原文
+124-CNF-3283,CNF (Canada),en,"Black-eyed peas (cowpeas, crowder, southern)), common, mature seeds, boiled",黑眼豆（豇豆，crowder，southern），普通，成熟籽粒，水煮,Q2,原文多一个右括号；crowder、southern 为豇豆品种类型，保留原文
+124-CNF-3284,CNF (Canada),en,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, canned, plain, solids and liquid",黑眼豆（豇豆，crowder，southern），普通，成熟籽粒，罐头，原味，固液均含,Q2,crowder、southern 为豇豆品种类型，保留原文
+124-CNF-3285,CNF (Canada),en,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, canned with pork",黑眼豆（豇豆，crowder，southern），普通，成熟籽粒，罐头，含猪肉,Q2,crowder、southern 为豇豆品种类型，保留原文
+124-CNF-3295,CNF (Canada),en,"Moth beans, mature seeds, dry",蛾豆，成熟籽粒，干制,Q2,moth bean 中文名不常见，采用蛾豆
+124-CNF-3296,CNF (Canada),en,"Moth beans, mature seeds, boiled",蛾豆，成熟籽粒，水煮,Q2,moth bean 中文名不常见，采用蛾豆
+124-CNF-3329,CNF (Canada),en,"Soy sauce (made from soy), tamari",酱油（由大豆制成），tamari,Q2,tamari 为日式酱油，保留原文
+124-CNF-3331,CNF (Canada),en,"Tofu, koyadofu, dried-frozen",豆腐，高野豆腐（koyadofu），冻干,Q2,koyadofu 即高野豆腐，保留原文
+124-CNF-3333,CNF (Canada),en,"Tofu, fuyu, salted and fermented (prepared with magnesium chloride)",豆腐，腐乳（fuyu），盐渍发酵（以氯化镁调制）,Q2,fuyu 即腐乳，保留原文
+124-CNF-3344,CNF (Canada),en,"Beans, french, mature seeds, boiled, salt added",豆类，法国豆，成熟籽粒，水煮，加盐,Q2,french bean 中文名不统一，采用法国豆
+124-CNF-3345,CNF (Canada),en,"Beans, great northern, mature seeds, boiled, salt added",豆类，大北方豆，成熟籽粒，水煮，加盐,Q2,great northern 无通行中文名，暂译大北方豆
+124-CNF-3353,CNF (Canada),en,"Black-eyed peas (cowpeas), catjang, mature seeds, boiled, salt added",黑眼豆（豇豆），catjang，成熟籽粒，水煮，加盐,Q2,catjang 为豇豆栽培类型，保留原文
+124-CNF-3354,CNF (Canada),en,"Black-eyed peas (cowpeas, crowder, southern), common, mature seeds, boiled, salt added",黑眼豆（豇豆，crowder，southern），普通，成熟籽粒，水煮，加盐,Q2,crowder、southern 为豇豆品种类型，保留原文
+124-CNF-3359,CNF (Canada),en,"Moth beans, mature seeds, boiled, salt added",蛾豆，成熟籽粒，水煮，加盐,Q2,moth bean 中文名不常见，采用蛾豆
+124-CNF-3370,CNF (Canada),en,"Tofu, koyadofu, dried-frozen (prepared with calcium sulphate)",豆腐，高野豆腐（koyadofu），冻干（以硫酸钙调制）,Q2,koyadofu 即高野豆腐，保留原文
+124-CNF-3371,CNF (Canada),en,"Tofu, fuyu, salted and fermented (with calcium sulphate)",豆腐，腐乳（fuyu），盐渍发酵（以硫酸钙调制）,Q2,fuyu 即腐乳，保留原文
+124-CNF-3403,CNF (Canada),en,"Soy sauce (made with soy and wheat), shoyu, regular",酱油（以大豆和小麦制成），shoyu，常规,Q2,shoyu 为日式酱油，保留原文
+124-CNF-3416,CNF (Canada),en,"Soy sauce (made with soy and wheat), shoyu, sodium reduced",酱油（以大豆和小麦制成），shoyu，减钠,Q2,shoyu 为日式酱油，保留原文
+124-CNF-3569,CNF (Canada),en,"Game meat, beefalo, composite cuts, raw",野味，皮弗娄牛，复合部位，生的,Q2,beefalo 为野牛与家牛杂交品种，中文名未统一，采用音译皮弗娄牛
+124-CNF-3570,CNF (Canada),en,"Game meat, beefalo, composite cuts, roasted",野味，皮弗娄牛，复合部位，烤制,Q2,beefalo 为野牛与家牛杂交品种，中文名未统一，采用音译皮弗娄牛
+124-CNF-3651,CNF (Canada),en,"Veal, grain-fed, cutlets (inside rop round), pan-fried",犊牛肉，谷饲，肉排（上后腿内侧），煎制,Q2,原文 rop 疑为 top 的笔误
+124-CNF-3895,CNF (Canada),en,"Doughnut (donut), French cruller, glazed",甜甜圈，法式扭结，糖衣,Q2,French cruller 无通行中文名，采用描述性译名法式扭结
+124-CNF-3912,CNF (Canada),en,"Hush puppy, homemade",玉米面炸丸子，自制,Q2,hush puppy 为美国南部玉米面油炸食品，采用描述性译名玉米面炸丸子
+124-CNF-3974,CNF (Canada),en,Phyllo dough,菲洛面皮,Q2,phyllo 无通行中文名，采用音译菲洛面皮
+124-CNF-3975,CNF (Canada),en,"Popover, dry mix, unprepared",膨松面包，干粉混合物，未调制,Q2,popover 无通行中文名，采用描述性译名膨松面包
+124-CNF-4041,CNF (Canada),en,"Cracker, wheat, standard snack type (Ritz type), sodium reduced, plain",饼干，小麦，标准零食型（Ritz 型），减钠，原味,Q2,原文含品牌参照 Ritz，保留原文
+124-CNF-4072,CNF (Canada),en,"Cracker, wheat, standard snack type (Ritz type), plain",饼干，小麦，标准零食型（Ritz 型），原味,Q2,原文含品牌参照 Ritz，保留原文
+124-CNF-4080,CNF (Canada),en,"Pie, tourtiere, commercial",派，Tourtière，市售,Q2,Tourtière 为魁北克传统肉派，保留原文
+124-CNF-4081,CNF (Canada),en,"Cake, date square (matrimonial cake), homemade",蛋糕，椰枣方块（matrimonial cake），自制,Q2,matrimonial cake 为椰枣方块的地方别名，保留原文
+124-CNF-4082,CNF (Canada),en,"Bread, bannock",面包，班诺克,Q2,bannock 为传统面饼，采用音译班诺克
+124-CNF-4083,CNF (Canada),en,"Cracker, barge pilot biscuit",饼干，驳船领航员饼干,Q2,barge pilot biscuit 为地方传统饼干，描述性译名
+124-CNF-4085,CNF (Canada),en,"Shake and bake, dry",Shake and bake，干制,Q2,Shake and bake 为产品名，保留原文
+124-CNF-4096,CNF (Canada),en,"Snacks, fruit leather, pieces",零食，果丹皮，块,Q2,fruit leather 无统一通行名，暂译果丹皮
+124-CNF-4097,CNF (Canada),en,"Snacks, fruit leather, roll",零食，果丹皮，卷,Q2,fruit leather 无统一通行名，暂译果丹皮
+124-CNF-4137,CNF (Canada),en,"Candies, bars, Bit-O-Honey candy chews",糖果，条状，Bit-O-Honey 咀嚼糖,Q2,品牌名 Bit-O-Honey 保留原文
+124-CNF-4138,CNF (Canada),en,"Candies, bars, Butterfinger",糖果，条状，Butterfinger,Q2,品牌名 Butterfinger 保留原文
+124-CNF-4173,CNF (Canada),en,"Candies, goobers, chocolate covered peanuts",糖果，Goobers，巧克力包裹花生,Q2,品牌名 Goobers 保留原文
+124-CNF-4174,CNF (Canada),en,"Candies, gumdrops (jujubes)",糖果，软糖块（jujube 软糖）,Q2,jujubes 为软糖别称，保留原文并补充软糖
+124-CNF-4177,CNF (Canada),en,"Candies, bars, Kit Kat wafer bar",糖果，条状，Kit Kat 威化棒,Q2,品牌名 Kit Kat 保留原文
+124-CNF-4179,CNF (Canada),en,"Candies, bars, Baby Ruth",糖果，条状，Baby Ruth,Q2,品牌名 Baby Ruth 保留原文
+124-CNF-4184,CNF (Canada),en,"Candies, bars, Oh Henry!",糖果，条状，Oh Henry!,Q2,品牌名 Oh Henry! 保留原文
+124-CNF-4185,CNF (Canada),en,"Candies, bars, Chunky",糖果，条状，Chunky,Q2,品牌名 Chunky 保留原文
+124-CNF-4195,CNF (Canada),en,"Candies, bars, Hershey's Milk Chocolate with almonds",糖果，条状，Hershey's 牛奶巧克力含杏仁,Q2,品牌名 Hershey's 保留原文
+124-CNF-4197,CNF (Canada),en,"Candies, bars, Mars",糖果，条状，Mars,Q2,品牌名 Mars 保留原文
+124-CNF-4198,CNF (Canada),en,"Candies, bars, Skor",糖果，条状，Skor,Q2,品牌名 Skor 保留原文
+124-CNF-4201,CNF (Canada),en,"Candies, M&M's peanut chocolate candies",糖果，M&M's 花生巧克力糖,Q2,品牌名 M&M's 保留原文
+124-CNF-4202,CNF (Canada),en,"Candies, M&M's, plain chocolate candies",糖果，M&M's，原味巧克力糖,Q2,品牌名 M&M's 保留原文
+124-CNF-4205,CNF (Canada),en,"Candies, bars, 100 Grand",糖果，条状，100 Grand,Q2,产品名 100 Grand 保留原文
+124-CNF-4206,CNF (Canada),en,"Candies, bars, Nestle Crunch",糖果，条状，Nestle Crunch,Q2,品牌名 Nestle Crunch 保留原文
+124-CNF-4209,CNF (Canada),en,"Candies, Reese's peanut butter cups",糖果，Reese's 花生酱杯,Q2,品牌名 Reese's 保留原文
+124-CNF-4210,CNF (Canada),en,"Candies, Reese's Pieces",糖果，Reese's Pieces,Q2,品牌名 Reese's Pieces 保留原文
+124-CNF-4211,CNF (Canada),en,"Candies, Rolo Caramels in milk chocolate",糖果，Rolo 焦糖，裹牛奶巧克力,Q2,品牌名 Rolo 保留原文
+124-CNF-4212,CNF (Canada),en,"Candies, After Eight, chocolate mints",糖果，After Eight，巧克力薄荷糖,Q2,品牌名 After Eight 保留原文
+124-CNF-4214,CNF (Canada),en,"Candies, bars, Snickers",糖果，条状，Snickers,Q2,品牌名 Snickers 保留原文
+124-CNF-4215,CNF (Canada),en,"Candies, Starburst fruit chews",糖果，Starburst 水果咀嚼糖,Q2,品牌名 Starburst 保留原文
+124-CNF-4217,CNF (Canada),en,"Candies, bars, 3 Musketeers",糖果，条状，3 Musketeers,Q2,品牌名 3 Musketeers 保留原文
+124-CNF-4218,CNF (Canada),en,"Candies, bars, Twix, caramel cookie",糖果，条状，Twix，焦糖曲奇,Q2,品牌名 Twix 保留原文
+124-CNF-4219,CNF (Canada),en,"Candies, bars, Twix peanut butter cookie",糖果，条状，Twix，花生酱曲奇,Q2,品牌名 Twix 保留原文
+124-CNF-4220,CNF (Canada),en,"Candies, bars, Whatchamacallit",糖果，条状，Whatchamacallit,Q2,品牌名 Whatchamacallit 保留原文
+124-CNF-4222,CNF (Canada),en,"Candies, bars, Special Dark",糖果，条状，Special Dark,Q2,产品名 Special Dark 保留原文
+124-CNF-4335,CNF (Canada),en,"Candies, Skittles",糖果，Skittles,Q2,品牌名 Skittles 保留原文
+124-CNF-4655,CNF (Canada),en,"Fast foods, side dish, hush puppies",快餐，配菜，炸玉米球,Q2,hush puppies 为美式炸玉米球，描述性译名
+124-CNF-4829,CNF (Canada),en,"Candies, halavah (halvah), plain",糖果，哈尔瓦，原味,Q2,halavah（halvah）无通行中文名，音译哈尔瓦
+124-CNF-4830,CNF (Canada),en,"Sweets, baking chocolate, M&M's Semisweet Chocolate Mini Baking Bits",甜食，烘焙巧克力，M&M's 半甜巧克力迷你烘焙粒,Q2,品牌名 M&M's 保留原文
+124-CNF-4832,CNF (Canada),en,"Candies, M&M's, mini milk chocolate",糖果，M&M's，迷你牛奶巧克力,Q2,品牌名 M&M's 保留原文
+124-CNF-4885,CNF (Canada),en,"Yautia (tannier), raw",黄肉芋（tannier），生的,Q2,yautia 为天南星科块茎，译作黄肉芋；tannier 为别名保留原文
+124-CNF-4886,CNF (Canada),en,Chickpea flour (besan),鹰嘴豆粉（besan）,Q2,besan 为鹰嘴豆粉的南亚名称，保留原文
+124-CNF-4887,CNF (Canada),en,"Snacks, Rice Krispies squares",零食，Rice Krispies 方块,Q2,Rice Krispies 为品牌产品名，保留原文
+124-CNF-4903,CNF (Canada),en,"Soup, Nissin, Oodles of Noodles Top Ramen, ramen noodles, oriental flavour, dry",汤，Nissin，Oodles of Noodles Top Ramen，拉面，东方风味，干,Q2,品牌名 Nissin 及产品名 Oodles of Noodles Top Ramen 保留原文
+124-CNF-4904,CNF (Canada),en,"Soup, Nissin, Cup Noodles, ramen noodle, chicken flavour, dry",汤，Nissin，Cup Noodles，拉面，鸡肉风味，干,Q2,品牌名 Nissin 及产品名 Cup Noodles 保留原文
+124-CNF-5067,CNF (Canada),en,"Cereal, ready to eat, Chex: honey nut, General Mills",即食谷物，Chex：蜂蜜坚果，General Mills,Q2,品牌名 Chex、General Mills 保留原文
+124-CNF-5069,CNF (Canada),en,"Cereal, ready to eat, Nesquik, General Mills",即食谷物，Nesquik，General Mills,Q2,品牌名 Nesquik、General Mills 保留原文
+124-CNF-5081,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: dinosaur eggs, dry, Quaker",热食谷物，燕麦（燕麦片），即食：恐龙蛋，干，Quaker,Q2,品牌名 Quaker 保留原文；dinosaur eggs 为产品风味名
+124-CNF-5082,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: cookies and cream, dry, Quaker",热食谷物，燕麦（燕麦片），即食：饼干奶油，干，Quaker,Q2,品牌名 Quaker 保留原文；cookies and cream 为产品风味名
+124-CNF-5084,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: golden honey with bran, dry, Quaker",热食谷物，燕麦（燕麦片），即食：金黄蜂蜜配麦麸，干，Quaker,Q2,品牌名 Quaker 保留原文；golden honey with bran 为产品风味名
+124-CNF-5088,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Wild Berry Medley, dry, Quaker",热食谷物，燕麦（燕麦片），即食：野生浆果混合，干，Quaker,Q2,品牌名 Quaker 保留原文；Wild Berry Medley 为产品风味名
+124-CNF-5112,CNF (Canada),en,"Cereal, ready to eat, Alpen: low fat, unsalted, without sugar, Weetabix",即食谷物，Alpen：低脂，无盐添加，无糖，Weetabix,Q2,品牌名 Alpen、Weetabix 保留原文
+124-CNF-5113,CNF (Canada),en,"Cereal, ready to eat, Grainshop, Weetabix",即食谷物，Grainshop，Weetabix,Q2,品牌名 Grainshop、Weetabix 保留原文
+124-CNF-5114,CNF (Canada),en,"Cereal, ready to eat, Kashi: honey puffed, Kashi",即食谷物，Kashi：蜂蜜膨化，Kashi,Q2,品牌名 Kashi 保留原文
+124-CNF-5124,CNF (Canada),en,"Cereal, ready to eat, Kashi: high fibre flakes and granola, Kashi",即食谷物，Kashi：高纤维薄片和格兰诺拉麦片，Kashi,Q2,品牌名 Kashi 保留原文
+124-CNF-5132,CNF (Canada),en,"Cereal, ready to eat, Morning Crisp: strawberry, Jordans",即食谷物，Morning Crisp：草莓，Jordans,Q2,品牌名 Morning Crisp、Jordans 保留原文
+124-CNF-5133,CNF (Canada),en,"Cereal, ready to eat, Morning Crisp: chocolate, Jordans",即食谷物，Morning Crisp：巧克力，Jordans,Q2,品牌名 Morning Crisp、Jordans 保留原文
+124-CNF-5134,CNF (Canada),en,"Cereal, ready to eat, Morning Crisp: four nut, Jordans",即食谷物，Morning Crisp：四种坚果，Jordans,Q2,品牌名 Morning Crisp、Jordans 保留原文
+124-CNF-5135,CNF (Canada),en,"Cereal, ready to eat, Muesli: organic, Jordans",即食谷物，混合麦片：有机，Jordans,Q2,品牌名 Jordans 保留原文
+124-CNF-5136,CNF (Canada),en,"Cereal, ready to eat, Muesli: supreme, Jordans",即食谷物，混合麦片：至尊，Jordans,Q2,品牌名 Jordans 保留原文
+124-CNF-5137,CNF (Canada),en,"Cereal, ready to eat, Shredded Wheat: honey nut, Post",即食谷物，Shredded Wheat：蜂蜜坚果，Post,Q2,品牌名 Post 及产品名 Shredded Wheat 保留原文
+124-CNF-5139,CNF (Canada),en,"Cereal, ready to eat, Selects, Cranberry Almond Crunch, Post",即食谷物，Selects，蔓越莓杏仁脆，Post,Q2,品牌名 Post 及产品系列名 Selects 保留原文
+124-CNF-5143,CNF (Canada),en,"Cereal, hot, oats (oatmeal), Quick: Robin Hood, dry, Robin Hood",热食谷物，燕麦（燕麦片），快熟：Robin Hood，干，Robin Hood,Q2,品牌名 Robin Hood 保留原文；Quick 指快熟型
+124-CNF-5144,CNF (Canada),en,"Cereal, ready to eat, Apple Cinnamon Hoops, Barbara's Bakery",即食谷物，苹果肉桂圈，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 保留原文
+124-CNF-5145,CNF (Canada),en,"Cereal, ready to eat, Puffins: cinnamon, Barbara's Bakery",即食谷物，Puffins：肉桂，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 及产品名 Puffins 保留原文
+124-CNF-5148,CNF (Canada),en,"Cereal, ready to eat, Hole n' Oats, Honey Nut, Barbara's Bakery",即食谷物，Hole n' Oats，蜂蜜坚果，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 及产品名 Hole n' Oats 保留原文
+124-CNF-5153,CNF (Canada),en,"Cereal, ready to eat, Corn Dunks, President's Choice",即食谷物，Corn Dunks，President's Choice,Q2,品牌名 President's Choice 及产品名 Corn Dunks 保留原文
+124-CNF-5155,CNF (Canada),en,"Cereal, ready to eat, Granola: with raisins and almonds, Blue Menu, President's Choice",即食谷物，格兰诺拉麦片：含葡萄干和杏仁，Blue Menu，President's Choice,Q2,品牌名 President's Choice 及产品线 Blue Menu 保留原文
+124-CNF-5158,CNF (Canada),en,"Cereal, ready to eat, Granola:with honey and almonds, Organics, President's Choice",即食谷物，格兰诺拉麦片：含蜂蜜和杏仁，Organics，President's Choice,Q2,品牌名 President's Choice 及产品线 Organics 保留原文
+124-CNF-5161,CNF (Canada),en,"Cereal, ready to eat, Frosted Flakes: lightly toasted, President' Choice",即食谷物，糖霜薄片：轻度烤制，President's Choice,Q2,原文 President' Choice 疑为 President's Choice 的笔误，品牌名保留原文；Frosted Flakes 为产品名
+124-CNF-5168,CNF (Canada),en,"Cereal, ready to eat, Bran Flakes, too good to be true, President's Choice",即食谷物，麸皮薄片，too good to be true，President's Choice,Q2,品牌名 President's Choice 及产品名 too good to be true 保留原文
+124-CNF-5193,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: dinosaur eggs, prepared, Quaker",热食谷物，燕麦（燕麦片），即食：恐龙蛋，调制，Quaker,Q2,品牌名 Quaker 保留原文；dinosaur eggs 为产品风味名
+124-CNF-5195,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: cookies and cream, prepared, Quaker",热食谷物，燕麦（燕麦片），即食：饼干奶油，调制，Quaker,Q2,品牌名 Quaker 保留原文；cookies and cream 为产品风味名
+124-CNF-5196,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: golden honey with bran, prepared, Quaker",热食谷物，燕麦（燕麦片），即食：金黄蜂蜜配麦麸，调制，Quaker,Q2,品牌名 Quaker 保留原文；golden honey with bran 为产品风味名
+124-CNF-5199,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Wild Berry Medley, prepared, Quaker",热食谷物，燕麦（燕麦片），即食：野生浆果混合，调制，Quaker,Q2,品牌名 Quaker 保留原文；Wild Berry Medley 为产品风味名
+124-CNF-5208,CNF (Canada),en,"Cereal, ready to eat, Honest O's, Barbara's Bakery",即食谷物，Honest O's，Barbara's Bakery,Q2,品牌名 Barbara's Bakery 及产品名 Honest O's 保留原文
+124-CNF-5231,CNF (Canada),en,"Cereal, hot, cream of wheat, Red River, dry Robin Hood",热食谷物，小麦糊，Red River，干，Robin Hood,Q2,品牌名 Red River、Robin Hood 保留原文
+124-CNF-5232,CNF (Canada),en,"Cereal, hot, cream of wheat, Red River, prepared, Robin Hood",热食谷物，小麦糊，Red River，调制，Robin Hood,Q2,品牌名 Red River、Robin Hood 保留原文
+124-CNF-5253,CNF (Canada),en,"Soup, Nissin, Oodles of Noodles Top Ramen, ramen noodles, oriental flavour, dry, water added",汤，Nissin，Oodles of Noodles Top Ramen，拉面，东方风味，干，加水,Q2,品牌名 Nissin 及产品名 Oodles of Noodles Top Ramen 保留原文
+124-CNF-5254,CNF (Canada),en,"Soup, Nissin, Cup Noodles, ramen noodles, chicken flavour, dry, water added",汤，Nissin，Cup Noodles，拉面，鸡肉风味，干，加水,Q2,品牌名 Nissin 及产品名 Cup Noodles 保留原文
+124-CNF-5282,CNF (Canada),en,"Abiyuch, raw",Abiyuch，生的,Q2,Abiyuch 无通行中文名，保留原文
+124-CNF-5283,CNF (Canada),en,"Rowal, raw",Rowal，生的,Q2,Rowal 无通行中文名，保留原文
+124-CNF-5305,CNF (Canada),en,"Dessert topping (non dairy), fat free, Reddi Wip",甜点顶料（非乳制），无脂，Reddi Wip,Q2,品牌名 Reddi Wip 保留原文
+124-CNF-5371,CNF (Canada),en,"Sauce, adobo fresco",酱汁，adobo fresco,Q2,adobo fresco 无通行中文名，保留原文
+124-CNF-5401,CNF (Canada),en,"Date, medjool",椰枣，麦德居,Q2,Medjool 为椰枣品种，音译麦德居
+124-CNF-5419,CNF (Canada),en,"Pickles, chowchow, with cauliflower onion mustard, sweet",腌菜，chowchow，含花椰菜洋葱芥末，甜,Q2,chowchow 为北美什锦腌菜，保留原文
+124-CNF-5434,CNF (Canada),en,"Candies, bars, Kit Kat Big Kat",糖果，棒状，Kit Kat Big Kat,Q2,品牌名 Kit Kat Big Kat 保留原文
+124-CNF-5435,CNF (Canada),en,"Candies, Reese's, Fast Break, milk chocolate peanut butter and soft nougat",糖果，Reese's，Fast Break，牛奶巧克力花生酱和软牛轧糖,Q2,品牌名 Reese's 及产品名 Fast Break 保留原文
+124-CNF-5471,CNF (Canada),en,"Candies, M&M's peanut butter chocolate candies",糖果，M&M's 花生酱巧克力糖,Q2,品牌名 M&M's 保留原文
+124-CNF-5491,CNF (Canada),en,"Candies, bars, Milky Way, Dark Bar",糖果，棒状，Milky Way Dark Bar,Q2,品牌及产品名 Milky Way Dark Bar 保留原文
+124-CNF-5492,CNF (Canada),en,"Indian, papad (papadum)",印度，帕帕丹薄脆饼（Papadum）,Q2,papad（papadum）为印度豆粉薄脆饼，音译帕帕丹
+124-CNF-5495,CNF (Canada),en,"Candies, M&M's Almond Chocolate Candies",糖果，M&M's 杏仁巧克力糖,Q2,品牌名 M&M's 保留原文
+124-CNF-5517,CNF (Canada),en,"Salad dressing, green goddess, regular",沙拉调味汁，绿女神酱，常规,Q2,green goddess 为调味汁名，译作绿女神酱
+124-CNF-5522,CNF (Canada),en,"Sweets, syrup, dietetic",甜食，糖浆，低糖型,Q2,dietetic 为低糖/保健食品语境，译作低糖型
+124-CNF-5523,CNF (Canada),en,"Sweets, jams and preserves, dietetic (with saccharin), any flavour",甜食，果酱和蜜饯，低糖型（含糖精），任意口味,Q2,dietetic 为低糖/保健食品语境，译作低糖型
+124-CNF-5543,CNF (Canada),en,"Meatless, fillets",素食，素肉排,Q2,fillets 指素食肉排片，采用描述性译名
+124-CNF-5552,CNF (Canada),en,"Alcohol, table wine, light",酒精饮料，佐餐葡萄酒，低度,Q2,light 指低酒精度型，译作低度
+124-CNF-5560,CNF (Canada),en,"Cream, whipping, substitute, dietetic, powder, prepared",奶油，搅打，替代品，低糖型，粉，调制,Q2,dietetic 为低糖/保健食品语境，译作低糖型
+124-CNF-5572,CNF (Canada),en,"Soybean, curd cheese",大豆，凝乳奶酪,Q2,curd cheese 指大豆凝乳制品，按字面译作凝乳奶酪
+124-CNF-5678,CNF (Canada),en,"Sausage. Swisswurst, pork and beef, with swiss cheese, smoked",香肠，Swisswurst，猪肉和牛肉，含瑞士奶酪，熏制,Q2,Swisswurst 为香肠品种名，保留原文；原文 Sausage. 疑为逗号笔误
+124-CNF-5689,CNF (Canada),en,"Deli-meat, Beerwurst, (Beer salami, Bierwurst), pork and beef",熟食肉，啤酒香肠（啤酒萨拉米，Bierwurst），猪肉和牛肉,Q2,Beerwurst 为德语香肠名，按语义译啤酒香肠；Bierwurst 保留原文
+124-CNF-5737,CNF (Canada),en,"Candies, York Bites",糖果，York Bites,Q2,产品名 York Bites 保留原文
+124-CNF-5745,CNF (Canada),en,"Candies, Reese's Bites",糖果，Reese's Bites,Q2,品牌产品名 Reese's Bites 保留原文
+124-CNF-5755,CNF (Canada),en,"Cereal, hot, oats (oatmeal), Quick: Robin Hood, prepared, Robin Hood",谷物，热食，燕麦（燕麦片），快熟：Robin Hood，调制，Robin Hood,Q2,品牌名 Robin Hood 保留原文
+124-CNF-5766,CNF (Canada),en,"Game meat, Indigenous, beluga, muktuk, raw",野味，原住民，白鲸，muktuk，生的,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5767,CNF (Canada),en,"Game meat, Indigenous, beluga, muktuk, boiled",野味，原住民，白鲸，muktuk，水煮,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5775,CNF (Canada),en,"Game meat, Indigenous, narwhal, skin (muktuk), raw",野味，原住民，一角鲸，皮（muktuk），生的,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5776,CNF (Canada),en,"Game meat, Indigenous, narwhal, skin (muktuk), boiled",野味，原住民，一角鲸，皮（muktuk），水煮,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5777,CNF (Canada),en,"Game meat, Indigenous, narwhal, skin (muktuk), aged",野味，原住民，一角鲸，皮（muktuk），熟成,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5796,CNF (Canada),en,"Game meat, Indigenous, walrus, skin (muktuk), raw",野味，原住民，海象，皮（muktuk），生的,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5797,CNF (Canada),en,"Game meat, Indigenous, walrus, skin (muktuk), aged",野味，原住民，海象，皮（muktuk），熟成,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5798,CNF (Canada),en,"Game meat, Indigenous, walrus, flippers, mattak, aged",野味，原住民，海象，鳍肢，mattak，熟成,Q2,mattak 为传统名称，指鲸或海兽皮及皮下脂肪，保留原文
+124-CNF-5799,CNF (Canada),en,"Game meat, Indigenous, ringed seal, flippers, mattak, aged",野味，原住民，环斑海豹，鳍肢，mattak，熟成,Q2,mattak 为传统名称，指鲸或海兽皮及皮下脂肪，保留原文
+124-CNF-5845,CNF (Canada),en,"Fish, inconnu, Indigenous, raw",鱼，inconnu，原住民，生的,Q2,inconnu 无通行中文名，保留原文
+124-CNF-5846,CNF (Canada),en,"Fish, inconnu, Indigenous, cooked",鱼，inconnu，原住民，熟制,Q2,inconnu 无通行中文名，保留原文
+124-CNF-5847,CNF (Canada),en,"Fish, inconnu, Indigenous, smoked, baked",鱼，inconnu，原住民，熏制，烘焙,Q2,inconnu 无通行中文名，保留原文
+124-CNF-5848,CNF (Canada),en,"Fish, inconnu, Indigenous, smoked, dried",鱼，inconnu，原住民，熏制，干制,Q2,inconnu 无通行中文名，保留原文
+124-CNF-5851,CNF (Canada),en,"Cereal, ready to eat, Morning Crisp Wild Berries, Jordans",即食谷物，Morning Crisp Wild Berries，Jordans,Q2,品牌及产品名 Jordans、Morning Crisp Wild Berries 保留原文
+124-CNF-5857,CNF (Canada),en,"Dessert, frozen, Fudgesicle bar, low fat",甜点，冷冻，Fudgesicle 冰棒，低脂,Q2,Fudgesicle 为品牌产品名，保留原文
+124-CNF-5858,CNF (Canada),en,"Dessert, frozen, Popsicle pop (orange, cherry, grape), sugar free",甜点，冷冻，Popsicle 冰棒（橙，樱桃，葡萄），无糖,Q2,Popsicle 为品牌名，保留原文
+124-CNF-5871,CNF (Canada),en,"Agutuk, Indigenous, fish/berry with seal oil (Alaskan ice cream)",Agutuk，原住民，鱼/浆果配海豹油（阿拉斯加冰淇淋）,Q2,Agutuk 为因纽特传统食物（阿拉斯加冰淇淋），保留原文
+124-CNF-5872,CNF (Canada),en,"Agutuk, Indigenous, fish with shortening (Alaskan ice cream)",Agutuk，原住民，鱼配起酥油（阿拉斯加冰淇淋）,Q2,Agutuk 为因纽特传统食物（阿拉斯加冰淇淋），保留原文
+124-CNF-5873,CNF (Canada),en,"Game meat, Indigenous, agutuk, meat-caribou (Alaskan ice cream)",野味，原住民，Agutuk，驯鹿肉（阿拉斯加冰淇淋）,Q2,Agutuk 为因纽特传统食物（阿拉斯加冰淇淋），保留原文
+124-CNF-5874,CNF (Canada),en,"Ascidians, Indigenous (tunughnak)",被囊动物，原住民（tunughnak）,Q2,tunughnak 为传统名称，指被囊动物，保留原文
+124-CNF-5881,CNF (Canada),en,"Mollusks, chiton, leathery, gumboots, Indigenous",软体动物，石鳖，革质，gumboots，原住民,Q2,gumboots 为俗称，保留原文
+124-CNF-5882,CNF (Canada),en,"Fish, devilfish, Indigenous, meat",鱼，devilfish，原住民，肉,Q2,devilfish 指杜父鱼属（Myoxocephalus）鱼类，保留原文
+124-CNF-5888,CNF (Canada),en,"Fish, lingcod, Indigenous, liver",鱼，lingcod，原住民，肝,Q2,lingcod 无通行中文名，保留原文
+124-CNF-5889,CNF (Canada),en,"Mashu roots, (sweetvetch) Indigenous, raw",Mashu 根（sweetvetch），原住民，生的,Q2,Mashu 根为原住民传统食物（Hedysarum alpinum）；sweetvetch 保留原文
+124-CNF-5890,CNF (Canada),en,"Game meat, Indigenous, bearded seal, (oogruk), air-dried",野味，原住民，髯海豹（oogruk），风干,Q2,oogruk 为髯海豹的传统名称，保留原文
+124-CNF-5891,CNF (Canada),en,"Animal fat, Indigenous, bearded seal, oil (oogruk oil)",动物脂肪，原住民，髯海豹，油（oogruk oil）,Q2,oogruk 为髯海豹的传统名称，保留原文
+124-CNF-5892,CNF (Canada),en,"Fish, oopah (tunicata), Indigenous, whole animal",鱼，oopah（被囊动物），原住民，整只动物,Q2,oopah 为传统名称，指被囊动物，保留原文
+124-CNF-5895,CNF (Canada),en,"Fish, salmon, Indigenous, tipnuk, fermented",鱼，三文鱼，原住民，tipnuk，发酵,Q2,tipnuk 为原住民传统发酵三文鱼制品名称，保留原文
+124-CNF-5900,CNF (Canada),en,"Sourdock (sorrel), Indigenous, young leaves",Sourdock（酸模），原住民，嫩叶,Q2,Sourdock（Rumex arcticus）为原住民传统食用植物，保留原文
+124-CNF-5906,CNF (Canada),en,"Game meat, Indigenous, bowhead, muktuk",野味，原住民，弓头鲸，muktuk,Q2,muktuk 为传统名称，指鲸皮及皮下脂肪，保留原文
+124-CNF-5921,CNF (Canada),en,"Fish, cisco (lake herring, tullibee), Indigenous, smoked, dried",鱼，白鲑（lake herring，tullibee），原住民，熏制，干制,Q2,cisco 中文名不统一，采用白鲑
+124-CNF-5922,CNF (Canada),en,"Fish, cisco (lake herring, tullibee), Indigenous, baked",鱼，白鲑（lake herring，tullibee），原住民，烘焙,Q2,cisco 中文名不统一，采用白鲑
+124-CNF-5938,CNF (Canada),en,"Black crowberry (curlewberry), Indigenous",黑岩高兰（curlewberry），原住民,Q2,curlewberry 为别名，保留原文；black crowberry 即岩高兰（Empetrum nigrum）
+124-CNF-5939,CNF (Canada),en,"Cloudberry (bakeapple), Indigenous",云莓（bakeapple），原住民,Q2,bakeapple 为云莓（cloudberry）的地方俗称，保留原文
+124-CNF-5974,CNF (Canada),en,"Sweetener, aspartame, Equal",甜味剂，阿斯巴甜，Equal,Q2,品牌名 Equal 保留原文
+124-CNF-5975,CNF (Canada),en,"Sweetener, sucralose, Splenda",甜味剂，三氯蔗糖，Splenda,Q2,品牌名 Splenda 保留原文
+124-CNF-6178,CNF (Canada),en,"Sweets, maple taffy",甜食，枫糖拉丝糖,Q2,taffy 为拉制软糖，采用描述性译名拉丝糖
+124-CNF-6185,CNF (Canada),en,"Grains, wheat, kamut khorasan, dry",谷物，小麦，Kamut（呼罗珊小麦），干,Q2,Kamut 为注册商品名，保留原文；khorasan 即呼罗珊小麦
+124-CNF-6230,CNF (Canada),en,"Candies, bars, SNICKERS Almond bar",糖果，棒状，SNICKERS 杏仁棒,Q2,品牌名 SNICKERS 保留原文
+124-CNF-6232,CNF (Canada),en,"Candies, taffy, homemade",糖果，拉丝糖，自制,Q2,taffy 为拉制软糖，采用描述性译名拉丝糖
+124-CNF-6234,CNF (Canada),en,"Candies, divinity, homemade",糖果，蛋白软糖，自制,Q2,divinity 为美式蛋白软糖（divinity candy），描述性译名
+124-CNF-6259,CNF (Canada),en,"Salmonberry, raw",美洲大树莓，生的,Q2,salmonberry（Rubus spectabilis）无通行中文名，采用描述性译名美洲大树莓
+124-CNF-6260,CNF (Canada),en,"Chokecherry, raw, pitted",野樱桃，生的，去核,Q2,chokecherry（Prunus virginiana）无统一规范中文名，采用惯用译名野樱桃
+124-CNF-6276,CNF (Canada),en,"Cereal, hot, oats (oatmeal), large flakes, whole grain, dry, Cream Hill Estates",谷物，热食，燕麦（燕麦片），大片，全谷物，干，Cream Hill Estates,Q2,品牌名 Cream Hill Estates 保留原文
+124-CNF-6281,CNF (Canada),en,"Sweets, jam type spread, Double Fruit",甜食，果酱类涂抹酱，Double Fruit,Q2,品牌名 Double Fruit 保留原文
+124-CNF-6282,CNF (Canada),en,"Sweets, jam type spread, Double Fruit, apricot",甜食，果酱类涂抹酱，Double Fruit，杏,Q2,品牌名 Double Fruit 保留原文
+124-CNF-6283,CNF (Canada),en,"Sweets, jam type spread, Double Fruit, Light",甜食，果酱类涂抹酱，Double Fruit，Light,Q2,品牌名 Double Fruit 及产品系列名 Light 保留原文
+124-CNF-6284,CNF (Canada),en,"Sweets, jam type spread, Double Fruit, light, apricot",甜食，果酱类涂抹酱，Double Fruit，Light，杏,Q2,品牌名 Double Fruit 及产品系列名 Light 保留原文
+124-CNF-6303,CNF (Canada),en,"Meal replacement (cereal), ready to eat, Vector, Kellogg's",代餐（谷物），即食，Vector，Kellogg's,Q2,品牌及产品名 Kellogg's、Vector 保留原文
+124-CNF-6336,CNF (Canada),en,"Grains, wheat, kamut khorasan, cooked",谷物，小麦，kamut khorasan，熟制,Q2,kamut khorasan 为呼罗珊小麦商品名，保留原文
+124-CNF-6394,CNF (Canada),en,"Candies, bars, Twix, chocolate fudge cookie",糖果，棒状糖，Twix，巧克力软糖曲奇,Q2,品牌名 Twix 保留原文
+124-CNF-6405,CNF (Canada),en,"Collards, frozen, boiled, drained, with salt",宽叶甘蓝，冷冻，水煮，沥干，加盐,Q2,collards 为羽衣甘蓝类叶菜，中文名不统一，暂译宽叶甘蓝
+124-CNF-6455,CNF (Canada),en,"Beans, lima (fordhook), frozen, boiled, drained, with salt",豆类，利马豆（fordhook），冷冻，水煮，沥干，加盐,Q2,fordhook 为利马豆品种名，无通行中文名，保留原文
+124-CNF-6551,CNF (Canada),en,Zwieback,双烤面包干,Q2,Zwieback 为德式双烤面包，无通行中文名，采用描述性译名
+124-CNF-6563,CNF (Canada),en,"Succotash, boiled, drained, with salt",什锦豆玉米（succotash），水煮，沥干，加盐,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-6564,CNF (Canada),en,"Succotash, frozen, boiled, drained, with salt",什锦豆玉米（succotash），冷冻，水煮，沥干，加盐,Q2,succotash 为玉米与利马豆混煮的传统菜肴，无通行中文名，暂译什锦豆玉米并保留原文
+124-CNF-6565,CNF (Canada),en,"Swamp cabbage (skunk cabbage, water convulvolus), boiled, drained, with salt",空心菜（臭菘，水蕹菜），水煮，沥干，加盐,Q2,原文 convulvolus 疑为 convolvulus 的笔误
+124-CNF-6576,CNF (Canada),en,"Tea, tundra, herb and labrador",茶，苔原，草本和拉布拉多,Q2,指拉布拉多茶（Labrador tea）等苔原草本茶，原文未分列，描述性译名
+124-CNF-6593,CNF (Canada),en,"Granola bar, All Bran, bars and snack bites, all flavours, Kellogg's",格兰诺拉麦片棒，All Bran，棒状和零食小食，所有口味，Kellogg's,Q2,品牌名 Kellogg's 及产品名 All Bran 保留原文
+124-CNF-6598,CNF (Canada),en,"Granola bar, cereal bar, Oatmeal to go, all flavours, Quaker",格兰诺拉麦片棒，谷物棒，Oatmeal to go，所有口味，Quaker,Q2,品牌名 Quaker 及产品名 Oatmeal to go 保留原文
+124-CNF-6656,CNF (Canada),en,"Cereal, ready to eat, honey almond flax, Kashi",即食谷物，蜂蜜杏仁亚麻籽，Kashi,Q2,品牌名 Kashi 保留原文
+124-CNF-6677,CNF (Canada),en,"Snacks, Sunchips, French Onion flavour",零食，Sunchips，法式洋葱味,Q2,品牌名 Sunchips 保留原文
+124-CNF-6678,CNF (Canada),en,"Snacks, Sunchips, Harvest Cheddar flavour",零食，Sunchips，田园切达奶酪味,Q2,品牌名 Sunchips 保留原文
+124-CNF-6691,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: reduced sugar, apples and cinnamon, dry, Quaker",谷物，热食，燕麦（燕麦片），速溶：减糖，苹果和肉桂，干粉，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-6692,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: reduced sugar, apples and cinnamon, prepared, Quaker",谷物，热食，燕麦（燕麦片），速溶：减糖，苹果和肉桂，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-6693,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: reduced sugar, brown sugar cinnamon, dry, Quaker",谷物，热食，燕麦（燕麦片），速溶：减糖，红糖肉桂，干粉，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-6694,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: reduced sugar, brown sugar cinnamon, prepared, Quaker",谷物，热食，燕麦（燕麦片），速溶：减糖，红糖肉桂，调制，Quaker,Q2,品牌名 Quaker 保留原文
+124-CNF-6695,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Weight Control, Maple and Brown Sugar, dry, Quaker",谷物，热食，燕麦（燕麦片），速溶：Weight Control，枫糖和红糖，干粉，Quaker,Q2,品牌名 Quaker 及产品系列名 Weight Control 保留原文
+124-CNF-6696,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Weight Control, Maple and Brown Sugar, prepared, Quaker",谷物，热食，燕麦（燕麦片），速溶：Weight Control，枫糖和红糖，调制，Quaker,Q2,品牌名 Quaker 及产品系列名 Weight Control 保留原文
+124-CNF-6697,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Weight Control, Cinnamon, dry, Quaker",谷物，热食，燕麦（燕麦片），速溶：Weight Control，肉桂，干粉，Quaker,Q2,品牌名 Quaker 及产品系列名 Weight Control 保留原文
+124-CNF-6698,CNF (Canada),en,"Cereal, hot, oats (oatmeal), instant: Weight Control, Cinnamon, prepared, Quaker",谷物，热食，燕麦（燕麦片），速溶：Weight Control，肉桂，调制，Quaker,Q2,品牌名 Quaker 及产品系列名 Weight Control 保留原文
+124-CNF-6699,CNF (Canada),en,"Cereal, ready to eat, Oatmeal Squares, Maple & Brown Sugar, Quaker",即食谷物，Oatmeal Squares，枫糖和红糖，Quaker,Q2,品牌名 Quaker 及产品名 Oatmeal Squares 保留原文
+124-CNF-6700,CNF (Canada),en,"Cereal, ready to eat, Life, Toasted Cinnamon, Quaker",即食谷物，Life，烤肉桂，Quaker,Q2,品牌名 Quaker 及产品名 Life 保留原文
+124-CNF-6708,CNF (Canada),en,Cretons,Cretons,Q2,Cretons 为魁北克猪肉抹酱，无通行中文名，保留原文
+124-CNF-6723,CNF (Canada),en,"Cereal, ready to eat, Morning Crisp: maple & pecan, Jordans",即食谷物，Morning Crisp：枫糖和碧根果，Jordans,Q2,品牌名 Jordans 及产品名 Morning Crisp 保留原文
+124-CNF-6725,CNF (Canada),en,"Cereal, ready to eat, Organic Crunchy Granola, Jordans",即食谷物，有机酥脆格兰诺拉麦片，Jordans,Q2,品牌名 Jordans 保留原文
+124-CNF-6758,CNF (Canada),en,"Fast foods, sandwiches and burgers, donair or gyro sandwich",快餐，三明治和汉堡，donair 或 gyro 三明治,Q2,donair 为加拿大烤肉卷、gyro 为希腊烤肉卷，专名保留原文
+124-CNF-6772,CNF (Canada),en,Poutine,普丁（肉汁奶酪薯条）,Q2,Poutine 为魁北克地方食品，通行音译普丁，加注成分
+124-CNF-6817,CNF (Canada),en,"Sweets, sugars, turbinado",甜食，糖，turbinado,Q2,turbinado 为部分精制蔗糖，无通行中文名，保留原文
+124-CNF-6832,CNF (Canada),en,"Cereal, ready to eat, Special K: with Red Berries, Kellogg's",即食谷物，Special K：含红莓，Kellogg's,Q2,品牌名 Kellogg's 及产品名 Special K 保留原文
+124-CNF-6833,CNF (Canada),en,"Cereal, ready to eat, Oaty Bites, Nature's Path",即食谷物，Oaty Bites，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Oaty Bites 保留原文
+124-CNF-6834,CNF (Canada),en,"Cereal, ready to eat, Crispy Rice, Nature's Path",即食谷物，脆米，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6836,CNF (Canada),en,"Cereal, ready to eat, Spelt Flakes, Nature's Path",即食谷物，斯佩尔特小麦片，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6837,CNF (Canada),en,"Cereal, ready to eat, Flax Plus: Maple Pecan Crunch, Nature's Path",即食谷物，Flax Plus：枫糖碧根果脆，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Flax Plus 保留原文
+124-CNF-6838,CNF (Canada),en,"Cereal, ready to eat, Mesa Sunrise, Nature's Path",即食谷物，Mesa Sunrise，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Mesa Sunrise 保留原文
+124-CNF-6839,CNF (Canada),en,"Cereal, ready to eat, Whole O's, Nature's Path",即食谷物，Whole O's，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Whole O's 保留原文
+124-CNF-6840,CNF (Canada),en,"Cereal, ready to eat, Hemp Plus Granola, Nature's Path",即食谷物，Hemp Plus 格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Hemp Plus 保留原文
+124-CNF-6843,CNF (Canada),en,"Cereal, ready to eat, Peanut Butter Granola, Nature's Path",即食谷物，花生酱格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6844,CNF (Canada),en,"Cereal, ready to eat, Acai Plus Granola, Nature's Path",即食谷物，Acai Plus 格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Acai Plus 保留原文
+124-CNF-6845,CNF (Canada),en,"Cereal, ready to eat, Pomegran Plus Cherry Granola, Nature's Path",即食谷物，Pomegran Plus 樱桃格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 及产品名 Pomegran Plus 保留原文
+124-CNF-6846,CNF (Canada),en,"Cereal, ready to eat, Vanilla Almond Granola, Nature's Path",即食谷物，香草杏仁格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6847,CNF (Canada),en,"Cereal, ready to eat, Agave Sunflower Seeds Granola, Nature's Path",即食谷物，龙舌兰葵花籽格兰诺拉麦片，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6848,CNF (Canada),en,"Cereal, ready to eat, Multigrain, Nature's Path",即食谷物，多谷物，Nature's Path,Q2,品牌名 Nature's Path 保留原文
+124-CNF-6883,CNF (Canada),en,"Tourtiere, homemade",图尔蒂耶肉派，自制,Q2,Tourtiere 为魁北克传统肉派，音译图尔蒂耶肉派
+124-CNF-6905,CNF (Canada),en,"Cereal, ready to eat, Cheerios: Oat Clusters Crunch, General Mills",即食谷物，Cheerios：燕麦脆簇，General Mills,Q2,品牌名 General Mills 及产品名 Cheerios 保留原文
+124-CNF-6906,CNF (Canada),en,"Cereal, ready to eat, Fibre 1: Honey Clusters, General Mills",即食谷物，Fibre 1：蜂蜜脆簇，General Mills,Q2,品牌名 General Mills 及产品名 Fibre 1 保留原文
+124-CNF-6907,CNF (Canada),en,"Cereal, ready to eat, Fibre 1: Raisin Bran Clusters, General Mills",即食谷物，Fibre 1：葡萄干麦麸脆簇，General Mills,Q2,品牌名 General Mills 及产品名 Fibre 1 保留原文
+124-CNF-6908,CNF (Canada),en,"Cereal, ready to eat, French Toast Crunch, General Mills",即食谷物，French Toast Crunch，General Mills,Q2,品牌及产品名 General Mills、French Toast Crunch 保留原文
+124-CNF-6909,CNF (Canada),en,"Cereal, ready to eat, Kashi: GoLean Crunch, Kashi",即食谷物，Kashi：GoLean Crunch，Kashi,Q2,品牌及产品名 Kashi、GoLean Crunch 保留原文
+124-CNF-6910,CNF (Canada),en,"Cereal, ready to eat, All Bran Strawberry Bites, Kellogg's",即食谷物，All Bran 草莓粒，Kellogg's,Q2,品牌名 Kellogg's 及产品系列名 All Bran 保留原文
+124-CNF-6912,CNF (Canada),en,"Cereal, ready to eat, Special K: Almond Vanilla, Kellogg's",即食谷物，Special K：杏仁香草，Kellogg's,Q2,品牌名 Kellogg's 及产品系列名 Special K 保留原文
+124-CNF-6913,CNF (Canada),en,"Cereal, ready to eat, Special K: Satisfaction, Kellogg's",即食谷物，Special K：Satisfaction，Kellogg's,Q2,品牌名 Kellogg's 及产品系列名 Special K、Satisfaction 保留原文
+124-CNF-6915,CNF (Canada),en,"Cereal, ready to eat, Corn Flakes: Frosted, Compliments",即食谷物，糖霜玉米片，Compliments,Q2,品牌名 Compliments 保留原文
+124-CNF-6916,CNF (Canada),en,"Cereal, ready to eat, Crispy Rice, Compliments",即食谷物，脆米，Compliments,Q2,品牌名 Compliments 保留原文
+124-CNF-6917,CNF (Canada),en,"Cereal, ready to eat, Maximum Raisin Bran Flakes, Compliments",即食谷物，Maximum 葡萄干麸皮片，Compliments,Q2,品牌名 Compliments 及产品系列名 Maximum 保留原文
+124-CNF-6918,CNF (Canada),en,"Meal replacement (cereal), ready to eat, Force Active, President's Choice",代餐（谷物），即食，Force Active，President's Choice,Q2,品牌及产品名 President's Choice、Force Active 保留原文
+124-CNF-6919,CNF (Canada),en,"Cereal, ready to eat, On Track, President's Choice",即食谷物，On Track，President's Choice,Q2,品牌名 President's Choice 及产品名 On Track 保留原文
+124-CNF-6920,CNF (Canada),en,"Cereal, ready to eat, Wheat Squares, Organics, President's Choice",即食谷物，小麦方块，有机，President's Choice,Q2,品牌名 President's Choice 保留原文
+124-CNF-6921,CNF (Canada),en,"Cereal, ready to eat, Puffed Wheat, Safeway",即食谷物，膨化小麦，Safeway,Q2,品牌名 Safeway 保留原文
+124-CNF-6922,CNF (Canada),en,"Cereal, ready to eat, Honey Nut O's, Selection",即食谷物，蜂蜜坚果 O 形麦片，Selection,Q2,品牌名 Selection 保留原文
+124-CNF-6923,CNF (Canada),en,"Cereal, ready to eat, Corn Flakes, Selection",即食谷物，玉米片，Selection,Q2,品牌名 Selection 保留原文
+124-CNF-6924,CNF (Canada),en,"Cereal, ready to eat, Toasted Oats, Selection",即食谷物，烤制燕麦，Selection,Q2,品牌名 Selection 保留原文
+124-CNF-6925,CNF (Canada),en,"Cereal, ready to eat, Muslix: Almond Raisin, Kellogg's",即食谷物，Muslix：杏仁葡萄干，Kellogg's,Q2,品牌名 Kellogg's 及产品名 Muslix 保留原文
+124-CNF-6934,CNF (Canada),en,"Turnip, Prairie, Indigenous, raw",草原芜菁，原住民，生的,Q2,Prairie turnip 为原住民传统食材，无通行中文名，译作草原芜菁
+124-CNF-6935,CNF (Canada),en,"Turnip, Prairie, Indigenous, boiled",草原芜菁，原住民，水煮,Q2,Prairie turnip 为原住民传统食材，无通行中文名，译作草原芜菁
+124-CNF-6953,CNF (Canada),en,"Yogourt (yogurt), fat free, 0-0.5% M.F., fruit flavoued, with added fibre and Vitamin D",酸奶，无脂，0-0.5% 乳脂，水果味，添加纤维和维生素D,Q2,原文 flavoued 疑为 flavoured 的笔误
+124-CNF-7037,CNF (Canada),en,"Snacks, Clif bar, all flavours",零食，Clif bar，所有口味,Q2,品牌名 Clif bar 保留原文
+124-CNF-7069,CNF (Canada),en,"Snacks, fruit leather, pieces, vitamin C added",零食，果丹皮，小块，添加维生素C,Q2,fruit leather 无统一通行名，暂译果丹皮
+124-CNF-7134,CNF (Canada),en,"Seaweed, Canadian cultivated Emi-Tsunomata, dried",海藻，加拿大养殖，Emi-Tsunomata，干制,Q2,Emi-Tsunomata 为品种名称，无通行中文名，保留原文
+124-CNF-7135,CNF (Canada),en,"Seaweed, Canadian cultivated Emi-Tsunomata, rehydrated",海藻，加拿大养殖，Emi-Tsunomata，复水,Q2,Emi-Tsunomata 为品种名称，无通行中文名，保留原文
+124-CNF-7157,CNF (Canada),en,"Deli-meat, capicollo (cappocollo)",熟食肉，capicollo（cappocollo）,Q2,capicollo 无通行中文名，保留原文，括号内为异拼
+124-CNF-7162,CNF (Canada),en,"Deli-meat, summer sausage",熟食肉，夏季香肠,Q2,summer sausage 无通行中文名，按字面译作夏季香肠
+124-CNF-7171,CNF (Canada),en,"Cretons, veal",Cretons，犊牛肉,Q2,Cretons 为加拿大传统肉酱，无通行中文名，保留原文
+124-CNF-7174,CNF (Canada),en,"Energy drink, shot, sugar free",能量饮料，shot，无糖,Q2,shot 指小瓶浓缩装，保留原文
+124-CNF-7176,CNF (Canada),en,"Energy drink, coffee flavours, light",能量饮料，咖啡味，低热量,Q2,light 可能指低热量配方，原文未明示
+124-CNF-7201,CNF (Canada),en,"Dessert, frozen, ice cream, soft serve, chocolate, light",甜点，冷冻，冰淇淋，软冰淇淋，巧克力，低脂,Q2,light 可能指低脂或低热量，按低脂译
+124-CNF-7207,CNF (Canada),en,"Cereal, ready-to-eat, Krave, Kellogg's",即食谷物，Krave，Kellogg's,Q2,品牌名 Krave、Kellogg's 保留原文
+124-CNF-7211,CNF (Canada),en,"Pear, red anjou, raw",梨，红安茹，生的,Q2,品种名 red anjou 音译为红安茹
+124-CNF-7212,CNF (Canada),en,"Pear, bosc, raw",梨，博斯克，生的,Q2,品种名 Bosc 音译为博斯克
+124-CNF-7213,CNF (Canada),en,"Pear, green anjou, raw",梨，青安茹，生的,Q2,品种名 green anjou 音译为青安茹
+124-CNF-7215,CNF (Canada),en,"Apple, Granny Smith, raw, with skin",苹果，Granny Smith，生的，带皮,Q2,品种名 Granny Smith 保留原文
+124-CNF-7228,CNF (Canada),en,"Beverage, protein drink, ready-to-drink, Muscle MLK, chocolate",饮料，蛋白饮品，即饮，Muscle MLK，巧克力,Q2,产品名 Muscle MLK 保留原文
+124-CNF-7236,CNF (Canada),en,"Beans, great northern, canned, solids and liquid, reduced sodium",豆类，大北方豆，罐头，固液均含，减钠,Q2,great northern 无通行中文名，暂译大北方豆
+124-CNF-7269,CNF (Canada),en,"Taquito, chicken and cheese, frozen, heated in oven",墨西哥炸卷饼，鸡肉和奶酪，冷冻，烤箱加热,Q2,Taquito 无通行中文名，暂译墨西哥炸卷饼
+124-CNF-7270,CNF (Canada),en,"Taquito, beef and cheese, frozen, heated in oven",墨西哥炸卷饼，牛肉和奶酪，冷冻，烤箱加热,Q2,Taquito 无通行中文名，暂译墨西哥炸卷饼
+124-CNF-7277,CNF (Canada),en,"Chinese dish, chow mein, vegetable, without meat or noodles, restaurant prepared",中式菜肴，炒面，蔬菜，无肉无面条，餐厅制作,Q2,原文炒面与无面条表述矛盾，按原文直译
+124-CNF-7294,CNF (Canada),en,"Dessert, frozen, Fudgesicle bar, no sugar added, with artificial sweetener",甜点，冷冻，Fudgesicle 冰棒，无添加糖，含人工甜味剂,Q2,产品名 Fudgesicle 保留原文
+124-CNF-7326,CNF (Canada),en,"Sausage, Oktoberfest, raw",香肠，Oktoberfest，生的,Q2,香肠名 Oktoberfest 保留原文
+124-CNF-7327,CNF (Canada),en,"Sausage, Oktoberfest, cooked",香肠，Oktoberfest，熟制,Q2,香肠名 Oktoberfest 保留原文
+124-CNF-7342,CNF (Canada),en,"Sausage, Merguez, lamb, raw",香肠，Merguez，羊肉，生的,Q2,香肠名 Merguez 保留原文
+124-CNF-7343,CNF (Canada),en,"Sausage, Merguez, lamb, cooked",香肠，Merguez，羊肉，熟制,Q2,香肠名 Merguez 保留原文
+124-CNF-7344,CNF (Canada),en,"Sausage, Knackwurst (Knockwurst), cooked",香肠，Knackwurst（Knockwurst），熟制,Q2,香肠名 Knackwurst（Knockwurst）保留原文
+124-CNF-7436,CNF (Canada),en,"Veal, foreshank, osso buco, lean, braised",犊牛肉，前腱，osso buco，瘦，炖制,Q2,osso buco 为意式带骨小牛腱切块，无通行中文名，保留原文
+124-CNF-7437,CNF (Canada),en,"Veal, foreshank, osso buco, lean and fat, braised",犊牛肉，前腱，osso buco，瘦肉和脂肪，炖制,Q2,osso buco 为意式带骨小牛腱切块，无通行中文名，保留原文
+124-CNF-7588,CNF (Canada),en,"Dessert, frozen, ice cream, light, Creamsicle",甜点，冷冻，冰淇淋，低脂，Creamsicle,Q2,品牌名 Creamsicle 保留原文；light 按低脂译
+124-CNF-7595,CNF (Canada),en,"Cereal, ready-to-eat, Flax Plus: Pumpkin Granola, Nature's Path",即食谷物，Flax Plus：南瓜格兰诺拉麦片，Nature's Path,Q2,品牌 Nature's Path 与产品系列 Flax Plus 保留原文
+124-CNF-7633,CNF (Canada),en,"Fast foods, submarine sandwich on white bread, sweet onion chicken teriyaki, sweet onion sauce with lettuce, tomato and",快餐，潜艇三明治，白面包，甜洋葱照烧鸡，甜洋葱酱配生菜和番茄,Q2,原文末尾在 and 处截断，缺失成分未译
+124-CNF-7721,CNF (Canada),en,"Milk, fluid, flavours not chocolate or strawberry, 1% M.G.",牛奶，液态，非巧克力或草莓口味，1% 乳脂,Q2,原文 1% M.G. 疑为 1% M.F. 的笔误
+124-CNF-7730,CNF (Canada),en,"Cottage pudding cake with caramel sauce (poor man's, chômeur)",农家布丁蛋糕配焦糖酱（穷人布丁，chômeur）,Q2,chômeur 为魁北克传统甜点 pouding chômeur 的法文名，保留原名
+124-CNF-7732,CNF (Canada),en,"Cheese, asiago",奶酪，阿夏戈（asiago）,Q2,asiago 音译阿夏戈，保留原文
+124-CNF-7733,CNF (Canada),en,"Cheese, Boursin, all flavours",奶酪，Boursin，所有口味,Q2,品牌名 Boursin 保留原文
+124-CNF-7743,CNF (Canada),en,"Cheese, bocconcini",奶酪，博康奇尼（bocconcini）,Q2,bocconcini 音译博康奇尼，保留原文
+124-CNF-7744,CNF (Canada),en,"Cheese, bocconcini, light",奶酪，博康奇尼（bocconcini），低脂,Q2,bocconcini 音译博康奇尼，保留原文；light 按低脂译
+124-CNF-7755,CNF (Canada),en,"Cheese, friulano",奶酪，弗留利（friulano）,Q2,friulano 音译弗留利，保留原文
+124-CNF-7757,CNF (Canada),en,"Cheese, havarti",奶酪，哈瓦蒂（havarti）,Q2,havarti 音译哈瓦蒂，保留原文
+124-CNF-7758,CNF (Canada),en,"Cheese, havarti, light",奶酪，哈瓦蒂（havarti），低脂,Q2,havarti 音译哈瓦蒂，保留原文；light 按低脂译
+124-CNF-7762,CNF (Canada),en,"Cheese, oka, with rind",奶酪，奥卡（Oka），带外皮,Q2,Oka 为魁北克传统奶酪名，音译奥卡并保留原文
+124-CNF-7763,CNF (Canada),en,"Cheese, oka, spread",奶酪，奥卡（Oka），涂抹型,Q2,Oka 为魁北克传统奶酪名，音译奥卡并保留原文
+124-CNF-7766,CNF (Canada),en,"Cheese, swiss, light",奶酪，瑞士，低脂（light）,Q2,原文 light 与同库 low fat 区分，保留原文 light
+124-CNF-7778,CNF (Canada),en,"Candies, bars, Symphony",糖果，巧克力棒，Symphony,Q2,品牌名 Symphony 保留原文
+124-CNF-7784,CNF (Canada),en,"Candies, Reesesticks, crispy wafers, peanut butter, milk chocolate",糖果，Reesesticks，脆威化，花生酱，牛奶巧克力,Q2,品牌名 Reesesticks（Reese's）保留原文
+124-CNF-7833,CNF (Canada),en,"Cookie, butter, Petit Beurre, commercial",曲奇，黄油，Petit Beurre，市售,Q2,Petit Beurre 为法式黄油饼干名称，保留原文
+124-CNF-7850,CNF (Canada),en,"Cookie, Ovaltine, commercial",曲奇，Ovaltine，市售,Q2,品牌名 Ovaltine（阿华田）保留原文
+124-CNF-7865,CNF (Canada),en,"Cookie, tea biscuit, wheat, Indian style (includes Punjabi, Gur/Jaggery), commercial",曲奇，茶饼干，小麦，印度式（含旁遮普、Gur/Jaggery），市售,Q2,Gur/Jaggery 为印度传统粗糖，保留原文
+124-CNF-7871,CNF (Canada),en,"Cookie, waffle crips, plain, commercial",曲奇，华夫脆饼，原味，市售,Q2,原文 crips 疑为 crisps 的笔误
+124-CNF-7888,CNF (Canada),en,"Cracker, wheat, crips, thin, all flavours",饼干，小麦，脆片，薄型，所有口味,Q2,原文 crips 疑为 crisps 的笔误
+124-CNF-7891,CNF (Canada),en,"Cracker, wheat, standard snack-type, sandwich, chocolate and marshmallow (Smores) filling",饼干，小麦，标准零食型，夹心，巧克力和棉花糖（Smores）馅,Q2,Smores 为北美棉花糖巧克力夹心饼干名，保留原文
+124-CNF-7900,CNF (Canada),en,"Cracker, wheat and potato (Crispers), all flavours",饼干，小麦和马铃薯（Crispers），所有口味,Q2,Crispers 为产品名，保留原文
+124-CNF-7965,CNF (Canada),en,"Frozen entree, Asian dish, chicken, vegetables and rice, asian sauce (includes sesame, cashew, terriyaki, ginger, thai), heated",冷冻主菜，亚洲菜，鸡肉、蔬菜和米饭，亚洲酱汁（含芝麻、腰果、照烧、姜、泰式），加热,Q2,原文 terriyaki 疑为 teriyaki 的笔误
+124-CNF-8009,CNF (Canada),en,"Babyfood, snack, puffs, all flavours, fortied with calcium, iron, phosphorus and zinc, no salt added",婴儿食品，零食，泡芙，所有口味，强化钙、铁、磷和锌，无盐添加,Q2,原文 fortied 疑为 fortified 的笔误
+124-CNF-8010,CNF (Canada),en,"Babyfood, snack, puffs, all flavours, fortied with calcium and iron",婴儿食品，零食，泡芙，所有口味，强化钙和铁,Q2,原文 fortied 疑为 fortified 的笔误
+124-CNF-8011,CNF (Canada),en,"Energy bar, snack, Clif Kid Zbar, all flavours",能量棒，零食，Clif Kid Zbar，所有口味,Q2,品牌名 Clif Kid Zbar 保留原文
