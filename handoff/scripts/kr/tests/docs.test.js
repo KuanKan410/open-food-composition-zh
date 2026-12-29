@@ -1,0 +1,48 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const fs = require('node:fs')
+const path = require('node:path')
+const ROOT = path.resolve(__dirname, '../../..')
+const KR = path.join(ROOT, 'repo', '국가표준식품성분표（10.4）')
+
+test('KR LICENSE records KOGL Type 1, publisher and attribution', () => {
+  const t = fs.readFileSync(path.join(KR, 'LICENSE'), 'utf8')
+  for (const s of ['공공누리 제1유형', 'KOGL', '농촌진흥청', '국가표준식품성분 DB 10.4', 'https://koreanfood.rda.go.kr'])
+    assert.ok(t.includes(s), `missing ${s}`)
+})
+
+test('KR SOURCE.md has metadata and counts', () => {
+  const t = fs.readFileSync(path.join(KR, 'SOURCE.md'), 'utf8')
+  for (const s of ['RDA (Korea)', 'Korea (KR)', '3,366', '307,785', '131', '410-RDA-'])
+    assert.ok(t.includes(s), `missing ${s}`)
+})
+
+test('NOTICE and README mention Korea', () => {
+  const notice = fs.readFileSync(path.join(ROOT, 'repo', 'NOTICE'), 'utf8')
+  assert.ok(notice.includes('6. ') && notice.includes('Korea'))
+  const readme = fs.readFileSync(path.join(ROOT, 'repo', 'README.md'), 'utf8')
+  assert.ok(readme.includes('국가표준식품성분표（10.4）'))
+})
+
+test('KR audit follow-up docs are consistent and superpowers artifacts ignored', () => {
+  const source = fs.readFileSync(path.join(KR, 'SOURCE.md'), 'utf8')
+  assert.ok(source.includes('410-RDA-3613'))
+  assert.ok(!source.includes('last `410-RDA-3270`'))
+  assert.ok(source.includes('KR-only nutrient names'))
+  const readme = fs.readFileSync(path.join(ROOT, 'repo', 'README.md'), 'utf8')
+  assert.ok(readme.includes('韩国食品标准成分表'))
+  const qa = fs.readFileSync(path.join(KR, 'translation', 'audit', 'qa_report.md'), 'utf8')
+  assert.ok(!qa.includes('不包含其最终计数'))
+  assert.ok(!qa.includes('`nutrient_count` / `publication_date` 留空'))
+  assert.ok(qa.includes('410-RDA-3613'))
+  assert.ok(qa.includes('2400253'))
+  const term = fs.readFileSync(path.join(ROOT, 'sources', 'KR', 'TERMINOLOGY.md'), 'utf8')
+  assert.ok(term.includes('速溶'))
+  assert.ok(term.includes('油浸'))
+  const rootIgnore = fs.readFileSync(path.join(ROOT, '.gitignore'), 'utf8')
+  assert.ok(rootIgnore.includes('docs/superpowers/'))
+  assert.ok(rootIgnore.includes('repo/.superpowers/'))
+  const repoIgnore = fs.readFileSync(path.join(ROOT, 'repo', '.gitignore'), 'utf8')
+  assert.ok(repoIgnore.includes('docs/superpowers/'))
+  assert.ok(repoIgnore.includes('.superpowers/'))
+})

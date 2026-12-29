@@ -1,0 +1,25 @@
+table_id,source_id,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,note
+15_organic_acid,WATER,g/100 g,,,,,skip,already in main (Water||G)
+15_organic_acid,FORAC,g/100 g,Formic acid,MG,甲酸,毫克,g_to_mg,JP-only name
+15_organic_acid,ACEAC,g/100 g,Acetic acid,MG,乙酸,毫克,g_to_mg,JP-only name
+15_organic_acid,GLYCLAC,g/100 g,Glycolic acid,MG,乙醇酸,毫克,g_to_mg,JP-only name
+15_organic_acid,LACAC,g/100 g,Lactic acid,MG,乳酸,毫克,g_to_mg,JP-only name
+15_organic_acid,GLUCAC,g/100 g,Gluconic acid,MG,葡萄糖酸,毫克,g_to_mg,JP-only name
+15_organic_acid,OXALAC,g/100 g,Oxalic acid,MG,草酸,毫克,g_to_mg,
+15_organic_acid,MOLAC,g/100 g,Malonic acid,MG,丙二酸,毫克,g_to_mg,JP-only name
+15_organic_acid,SUCAC,g/100 g,Succinic acid,MG,琥珀酸,毫克,g_to_mg,JP-only name
+15_organic_acid,FUMAC,g/100 g,Fumaric acid,MG,富马酸,毫克,g_to_mg,JP-only name
+15_organic_acid,MALAC,g/100 g,Malic acid,MG,苹果酸,毫克,g_to_mg,
+15_organic_acid,TARAC,g/100 g,Tartaric acid,MG,酒石酸,毫克,g_to_mg,JP-only name
+15_organic_acid,GLUAKAC,g/100 g,alpha-Ketoglutaric acid,MG,α-酮戊二酸,毫克,g_to_mg,JP-only name
+15_organic_acid,CITAC,g/100 g,Citric acid,MG,柠檬酸,毫克,g_to_mg,
+15_organic_acid,SALAC,g/100 g,Salicylic acid,MG,水杨酸,毫克,g_to_mg,JP-only name
+15_organic_acid,PCHOUAC,mg/100 g,p-Coumaric acid,MG,对香豆酸,毫克,identity,JP-only name
+15_organic_acid,CAFFAC,mg/100 g,Caffeic acid,MG,咖啡酸,毫克,identity,JP-only name
+15_organic_acid,FERAC,mg/100 g,Ferulic acid,MG,阿魏酸,毫克,identity,JP-only name
+15_organic_acid,CHLRAC,mg/100 g,Chlorogenic acid,MG,绿原酸,毫克,identity,JP-only name
+15_organic_acid,QUINAC,g/100 g,Quinic acid,MG,奎宁酸,毫克,g_to_mg,
+15_organic_acid,OROTAC,g/100 g,Orotic acid,MG,乳清酸,毫克,g_to_mg,JP-only name
+15_organic_acid,PYROGAC,g/100 g,Pyroglutamic acid,MG,焦谷氨酸,毫克,g_to_mg,JP-only name
+15_organic_acid,PROPAC,g/100 g,Propionic acid,MG,丙酸,毫克,g_to_mg,JP-only name
+15_organic_acid,OA,g/100 g,,,,,skip,already in main (Organic acids||G)

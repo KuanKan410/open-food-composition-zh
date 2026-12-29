@@ -1,0 +1,25 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const { parseAmount, shiftDecimal } = require('../lib.js')
+
+test('parseAmount normalises KR source values', () => {
+  assert.equal(parseAmount('388'), '388')
+  assert.equal(parseAmount('9.8800000000000008'), '9.88')
+  assert.equal(parseAmount('7.6999999999999999E-2'), '0.077')
+  assert.equal(parseAmount('(95.0)'), '95')
+  assert.equal(parseAmount('(0)'), '0')
+  assert.equal(parseAmount('(6,229)'), '6229')
+  assert.equal(parseAmount('(1,100)'), '1100')
+  assert.equal(parseAmount('Tr'), '0')
+  assert.equal(parseAmount('tr'), '0')
+  assert.equal(parseAmount('(Tr)'), '0')
+  assert.equal(parseAmount('-'), null)
+  assert.equal(parseAmount(''), null)
+})
+
+test('shiftDecimal moves the decimal point exactly', () => {
+  assert.equal(shiftDecimal('272', -3), '0.272')
+  assert.equal(shiftDecimal('1349.72', -3), '1.34972')
+  assert.equal(shiftDecimal('0.1', 3), '100')
+  assert.equal(shiftDecimal('0', -3), '0')
+})

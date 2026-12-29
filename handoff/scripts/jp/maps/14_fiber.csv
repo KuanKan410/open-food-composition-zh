@@ -1,0 +1,10 @@
+table_id,source_id,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,note
+14_fiber,WATER,g/100 g,,,,,skip,already in main (Water||G)
+14_fiber,FIBSOL,g/100 g,"Fiber, soluble",G,可溶性膳食纤维,克,identity,
+14_fiber,FIBINS,g/100 g,"Fiber, insoluble",G,不溶性膳食纤维,克,identity,
+14_fiber,FIBTG,g/100 g,,,,,skip,"duplicate of main Fiber, total dietary (main paid)"
+14_fiber,FIB-SDFS,g/100 g,Low Molecular Weight Dietary Fiber (LMWDF),G,低分子量膳食纤维（LMWDF）,克,identity,AOAC 2011.25 low-molecular-weight soluble dietary fibre
+14_fiber,FIB-SDFP,g/100 g,"Fiber, soluble, high molecular weight (AOAC 2011.25)",G,高分子量水溶性膳食纤维（AOAC 2011.25）,克,identity,"AOAC 2011.25 high-molecular-weight soluble fraction; JP-only name"
+14_fiber,FIB-IDF,g/100 g,"Fiber, insoluble (AOAC 2011.25)",G,不溶性膳食纤维（AOAC 2011.25）,克,identity,JP-only name
+14_fiber,STARES,g/100 g,Resistant starch,G,抗性淀粉,克,identity,
+14_fiber,FIB-TDF,g/100 g,Total dietary fiber (AOAC 2011.25),G,总膳食纤维（AOAC 2011.25）,克,identity,

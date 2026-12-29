@@ -1,0 +1,7 @@
+food_id	decision	final_zh	final_grade	reason	source_urls
+410-RDA-741	keep_Q2	抱茎苦荬菜，이고들빼기，生的	Q2	고들빼기即抱茎苦荬菜；이고들빼기（Crepidiastrum denticulatum）无通行中文名，保留原文；复核：维持 Q2（保留韩文原文/描述性译名，未确认更通行的规范中文名）
+410-RDA-163	keep_Q2	炒谷粉（미숫가루），混合谷物	Q2	미숫가루为韩国传统炒谷粉，保留原文；复核：维持 Q2（保留韩文原文/描述性译名，未确认更通行的规范中文名）
+410-RDA-2342	keep_Q2	鲉鱼（살살치），生的	Q2	살살치（Izu scorpionfish，Scorpaena neglecta）为鲉类鱼，种名保留原文；复核：维持 Q2（保留韩文原文/描述性译名，未确认更通行的规范中文名）
+410-RDA-2304	keep_Q2	白姑鱼，生的	Q2	보구치即白姑鱼（White croaker）；原表学名Pampus argenteus与英文名不符，疑为笔误；复核：维持 Q2（已按正确物种名译白姑鱼，保留原表疑点说明）	https://www.gbif.org/species/2400253
+410-RDA-2350	keep_Q2	鲨鱼，白斑角鲨，生的	Q2	곱상어即白斑角鲨（Spiny dogfish，Squalus acanthias）；原表学名Scomber japonicus疑为笔误；复核：维持 Q2（已按正确物种名译白斑角鲨，保留原表疑点说明）	https://www.gbif.org/species/5216368
+410-RDA-3005	keep_Q2	发酵酒，果实酒，葡萄酒，白葡萄酒，麝香葡萄（무스카데）	Q2	무스카데按英文Muscat译麝香葡萄；拼写亦近Muscadet，附原文备核；复核：维持 Q2（Muscat译麝香葡萄，保留原文备核）	https://ko.wikipedia.org/wiki/%EB%A8%B8%EC%8A%A4%EC%BA%A3_(%ED%8F%AC%EB%8F%84); https://www.nics.go.kr/food/kfi/fct/fctIntro/list?menuId=PS03562

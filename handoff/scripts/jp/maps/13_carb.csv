@@ -1,0 +1,14 @@
+table_id,source_id,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,note
+13_carb,WATER,g/100 g,,,,,skip,already in main (Water||G)
+13_carb,CHOAVLM,g/100 g,,,,,skip,"already in main (Carbohydrate, available, monosaccharide equivalents||G)"
+13_carb,STARCH,g/100 g,Starch,G,淀粉,克,identity,
+13_carb,GLUS,g/100 g,Glucose,G,葡萄糖,克,identity,
+13_carb,FRUS,g/100 g,Fructose,G,果糖,克,identity,
+13_carb,GALS,g/100 g,Galactose,G,半乳糖,克,identity,
+13_carb,SUCS,g/100 g,Sucrose,G,蔗糖,克,identity,
+13_carb,MALS,g/100 g,Maltose,G,麦芽糖,克,identity,
+13_carb,LACS,g/100 g,Lactose,G,乳糖,克,identity,
+13_carb,TRES,g/100 g,Trehalose,G,海藻糖,克,identity,JP-only name
+13_carb,CHOAVL,g/100 g,,,,,skip,"already in main (Carbohydrate, available, by mass||G)"
+13_carb,SORTL,g/100 g,Sorbitol,G,山梨糖醇,克,identity,JP-only name
+13_carb,MANTL,g/100 g,Mannitol,G,甘露糖醇,克,identity,JP-only name

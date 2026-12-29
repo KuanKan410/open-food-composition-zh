@@ -1,0 +1,173 @@
+source_col_or_key,source_name,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,status,note
+203,Protein,Gram,Protein,G,蛋白质,克,identity,shared,
+204,Fat (total lipids),Gram,Total lipid (fat),G,总脂质（脂肪）,克,identity,shared,CNF Fat (total lipids) 对应 FIHD Total lipid (fat)
+205,"Carbohydrate, total (by difference)",Gram,"Carbohydrate, by difference",G,碳水化合物（差值法）,克,identity,shared,"CNF Carbohydrate, total (by difference) 对应 FIHD Carbohydrate, by difference"
+207,"Ash, total",Gram,Ash,G,灰分,克,identity,shared,
+208,Energy (kilocalories),kilocalorie,Energy,KCAL,能量,千卡,identity,shared,
+210,Sucrose,Gram,Sucrose,G,蔗糖,克,identity,shared,
+211,Glucose,Gram,Glucose,G,葡萄糖,克,identity,shared,
+212,Fructose,Gram,Fructose,G,果糖,克,identity,shared,
+213,Lactose,Gram,Lactose,G,乳糖,克,identity,shared,
+214,Maltose,Gram,Maltose,G,麦芽糖,克,identity,shared,
+221,Alcohol,Gram,"Alcohol, ethyl",G,乙醇,克,identity,shared,"CNF Alcohol 对应 FIHD Alcohol, ethyl"
+255,Moisture,Gram,Water,G,水,克,identity,shared,CNF Moisture 对应 FIHD Water
+260,Mannitol,Gram,Mannitol,G,甘露糖醇,克,identity,shared,
+261,Sorbitol,Gram,Sorbitol,G,山梨糖醇,克,identity,shared,
+262,Caffeine,Milligram,Caffeine,MG,咖啡因,毫克,identity,shared,
+263,Theobromine,Milligram,Theobromine,MG,可可碱,毫克,identity,shared,
+268,Energy (kilojoules),kilojoule,Energy,kJ,能量,千焦,identity,shared,
+269,"Sugars, total",Gram,Total Sugars,G,总糖,克,identity,shared,"CNF Sugars, total 对应 FIHD Total Sugars"
+287,Galactose,Gram,Galactose,G,半乳糖,克,identity,shared,
+291,"Fibre, total dietary",Gram,"Fiber, total dietary",G,膳食纤维（总量）,克,identity,shared,"CNF Fibre（加拿大拼写）对应 FIHD Fiber, total dietary"
+301,Calcium,Milligram,"Calcium, Ca",MG,钙（Ca）,毫克,identity,shared,
+303,Iron,Milligram,"Iron, Fe",MG,铁（Fe）,毫克,identity,shared,
+304,Magnesium,Milligram,"Magnesium, Mg",MG,镁（Mg）,毫克,identity,shared,
+305,Phosphorus,Milligram,"Phosphorus, P",MG,磷（P）,毫克,identity,shared,
+306,Potassium,Milligram,"Potassium, K",MG,钾（K）,毫克,identity,shared,
+307,Sodium,Milligram,"Sodium, Na",MG,钠（Na）,毫克,identity,shared,
+309,Zinc,Milligram,"Zinc, Zn",MG,锌（Zn）,毫克,identity,shared,
+312,Copper,Milligram,"Copper, Cu",MG,铜（Cu）,毫克,identity,shared,
+315,Manganese,Milligram,"Manganese, Mn",MG,锰（Mn）,毫克,identity,shared,
+317,Selenium,Microgram,"Selenium, Se",UG,硒（Se）,微克,identity,shared,
+319,Retinol,Microgram,Retinol,UG,视黄醇,微克,identity,shared,
+320,Retinol activity equivalents,Microgram,"Vitamin A, RAE",UG,维生素A（视黄醇活性当量 RAE）,微克,identity,shared,"CNF Retinol activity equivalents 对应 FIHD Vitamin A, RAE"
+321,Beta carotene,Microgram,"Carotene, beta",UG,β-胡萝卜素,微克,identity,shared,
+322,Alpha carotene,Microgram,"Carotene, alpha",UG,α-胡萝卜素,微克,identity,shared,
+323,Alpha-tocopherol,Milligram,Vitamin E (alpha-tocopherol),MG,维生素E（α-生育酚）,毫克,identity,shared,
+324,Vitamin D (International Units),International Unit,"Vitamin D (D2 + D3), International Units",IU,维生素D（D2 + D3，国际单位）,国际单位,identity,shared,源单位 International Unit，规范为 IU；数值不做换算
+325,"Vitamin D2, ergocalciferol",Microgram,Vitamin D2 (ergocalciferol),UG,维生素D2（麦角钙化醇）,微克,identity,shared,
+326,"Vitamin D3, cholecalciferol",Microgram,Vitamin D3 (cholecalciferol),UG,维生素D3（胆钙化醇）,微克,identity,shared,
+328,Vitamin D (D2 + D3),Microgram,Vitamin D (D2 + D3),UG,维生素D（D2 + D3）,微克,identity,shared,
+330,25-hydroxyergocalciferol,Microgram,25-hydroxyergocalciferol,UG,25-羟基麦角钙化醇,微克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+334,Beta cryptoxanthin,Microgram,"Cryptoxanthin, beta",UG,β-隐黄质,微克,identity,shared,
+337,Lycopene,Microgram,Lycopene,UG,番茄红素,微克,identity,shared,
+338,Lutein and zeaxanthin,Microgram,Lutein + zeaxanthin,UG,叶黄素 + 玉米黄质,微克,identity,shared,CNF Lutein and zeaxanthin 对应 FIHD Lutein + zeaxanthin
+341,Beta-tocopherol,Milligram,"Tocopherol, beta",MG,β-生育酚,毫克,identity,shared,
+342,Gamma-tocopherol,Milligram,"Tocopherol, gamma",MG,γ-生育酚,毫克,identity,shared,
+343,Delta-tocopherol,Milligram,"Tocopherol, delta",MG,δ-生育酚,毫克,identity,shared,
+401,Vitamin C,Milligram,"Vitamin C, total ascorbic acid",MG,维生素C（总抗坏血酸）,毫克,identity,shared,
+404,Thiamine,Milligram,Thiamin,MG,硫胺素（维生素B1）,毫克,identity,shared,
+405,Riboflavin,Milligram,Riboflavin,MG,核黄素（维生素B2）,毫克,identity,shared,
+406,Niacin (nicotinic acid) preformed,Milligram,Niacin,MG,烟酸（维生素B3）,毫克,identity,shared,CNF Niacin (nicotinic acid) preformed 对应 FIHD Niacin
+409,Total niacin equivalent,Niacin Equivalents,Niacin equivalent,MG,烟酸当量,毫克,identity,shared,源单位 Niacin Equivalents 以 mg NE 计，规范为 MG；数值不做换算
+410,Pantothenic acid,Milligram,Pantothenic acid,MG,泛酸（维生素B5）,毫克,identity,shared,
+415,Vitamin B-6,Milligram,Vitamin B-6,MG,维生素B-6,毫克,identity,shared,
+416,Biotin,Microgram,Biotin,UG,生物素（维生素B7）,微克,identity,shared,
+417,Total folacin,Microgram,"Folate, total",UG,叶酸（总量）,微克,identity,shared,"CNF Total folacin 对应 FIHD Folate, total"
+418,Vitamin B-12,Microgram,Vitamin B-12,UG,维生素B-12,微克,identity,shared,
+421,"Choline, total",Milligram,"Choline, total",MG,胆碱（总量）,毫克,identity,shared,
+428,Vitamin K (menaquinone-4),Microgram,Vitamin K (Menaquinone-4),UG,维生素K（甲萘醌-4）,微克,identity,shared,
+429,Vitamin K (dihydrophylloquinone),Microgram,Vitamin K (Dihydrophylloquinone),UG,维生素K（二氢叶绿醌）,微克,identity,shared,
+430,Vitamin K (phylloquinone),Microgram,Vitamin K (phylloquinone),UG,维生素K（叶绿醌）,微克,identity,shared,
+431,Folic acid,Microgram,Folic acid,UG,叶酸（合成叶酸）,微克,identity,shared,
+432,Naturally occurring folate,Microgram,"Folate, food",UG,叶酸（食物来源）,微克,identity,shared,"CNF Naturally occurring folate 对应 FIHD Folate, food"
+435,Dietary folate equivalents,Microgram,"Folate, DFE",UG,叶酸（膳食叶酸当量 DFE）,微克,identity,shared,"CNF Dietary folate equivalents 对应 FIHD Folate, DFE"
+454,Betaine,Milligram,Betaine,MG,甜菜碱,毫克,identity,shared,
+501,Tryptophan,Gram,Tryptophan,G,色氨酸,克,identity,shared,
+502,Threonine,Gram,Threonine,G,苏氨酸,克,identity,shared,
+503,Isoleucine,Gram,Isoleucine,G,异亮氨酸,克,identity,shared,
+504,Leucine,Gram,Leucine,G,亮氨酸,克,identity,shared,
+505,Lysine,Gram,Lysine,G,赖氨酸,克,identity,shared,
+506,Methionine,Gram,Methionine,G,蛋氨酸,克,identity,shared,
+507,Cystine,Gram,Cystine,G,胱氨酸,克,identity,shared,
+508,Phenylalanine,Gram,Phenylalanine,G,苯丙氨酸,克,identity,shared,
+509,Tyrosine,Gram,Tyrosine,G,酪氨酸,克,identity,shared,
+510,Valine,Gram,Valine,G,缬氨酸,克,identity,shared,
+511,Arginine,Gram,Arginine,G,精氨酸,克,identity,shared,
+512,Histidine,Gram,Histidine,G,组氨酸,克,identity,shared,
+513,Alanine,Gram,Alanine,G,丙氨酸,克,identity,shared,
+514,Aspartic acid,Gram,Aspartic acid,G,天冬氨酸,克,identity,shared,
+515,Glutamic acid,Gram,Glutamic acid,G,谷氨酸,克,identity,shared,
+516,Glycine,Gram,Glycine,G,甘氨酸,克,identity,shared,
+517,Proline,Gram,Proline,G,脯氨酸,克,identity,shared,
+518,Serine,Gram,Serine,G,丝氨酸,克,identity,shared,
+521,Hydroxyproline,Gram,Hydroxyproline,G,羟脯氨酸,克,identity,shared,
+550,Aspartame,Milligram,Aspartame,MG,阿斯巴甜,毫克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+573,"Alpha-tocopherol, added",Milligram,"Vitamin E, added",MG,维生素E（添加）,毫克,identity,shared,"CNF Alpha-tocopherol, added 对应 FIHD Vitamin E, added；数值不做换算"
+578,"Vitamin B-12, added",Microgram,"Vitamin B-12, added",UG,维生素B-12（添加）,微克,identity,shared,
+601,Cholesterol,Milligram,Cholesterol,MG,胆固醇,毫克,identity,shared,
+605,"Fatty acids, trans, total",Gram,"Fatty acids, total trans",G,脂肪酸（总反式）,克,identity,shared,
+606,"Fatty acids, saturated, total",Gram,"Fatty acids, total saturated",G,脂肪酸（总饱和）,克,identity,shared,
+607,"Fatty acids, saturated, 4:0, butanoic",Gram,SFA 4:0,G,饱和脂肪酸 4:0,克,identity,shared,
+608,"Fatty acids, saturated, 6:0, hexanoic",Gram,SFA 6:0,G,饱和脂肪酸 6:0,克,identity,shared,
+609,"Fatty acids, saturated, 8:0, octanoic",Gram,SFA 8:0,G,饱和脂肪酸 8:0,克,identity,shared,
+610,"Fatty acids, saturated, 10:0, decanoic",Gram,SFA 10:0,G,饱和脂肪酸 10:0,克,identity,shared,
+611,"Fatty acids, saturated, 12:0, dodecanoic",Gram,SFA 12:0,G,饱和脂肪酸 12:0,克,identity,shared,
+612,"Fatty acids, saturated, 14:0, tetradecanoic",Gram,SFA 14:0,G,饱和脂肪酸 14:0,克,identity,shared,
+613,"Fatty acids, saturated, 16:0, hexadecanoic",Gram,SFA 16:0,G,饱和脂肪酸 16:0,克,identity,shared,
+614,"Fatty acids, saturated, 18:0, octadecanoic",Gram,SFA 18:0,G,饱和脂肪酸 18:0,克,identity,shared,
+615,"Fatty acids, saturated, 20:0, eicosanoic",Gram,SFA 20:0,G,饱和脂肪酸 20:0,克,identity,shared,
+617,"Fatty acids, monounsaturated, 18:1undifferentiated, octadecenoic",Gram,MUFA 18:1,G,单不饱和脂肪酸 18:1,克,identity,shared,
+618,"Fatty acids, polyunsaturated, 18:2undifferentiated, linoleic, octadecadienoic",Gram,PUFA 18:2,G,多不饱和脂肪酸 18:2,克,identity,shared,
+619,"Fatty acids, polyunsaturated, 18:3undifferentiated, linolenic, octadecatrienoic",Gram,PUFA 18:3,G,多不饱和脂肪酸 18:3,克,identity,shared,
+620,"Fatty acids, polyunsaturated, 20:4, eicosatetraenoic",Gram,PUFA 20:4,G,多不饱和脂肪酸 20:4,克,identity,shared,
+621,"Fatty acids, polyunsaturated, 22:6 n-3, docosahexaenoic (DHA)",Gram,PUFA 22:6 n-3 (DHA),G,多不饱和脂肪酸 22:6 n-3（DHA）,克,identity,shared,
+624,"Fatty acids, saturated, 22:0, docosanoic",Gram,SFA 22:0,G,饱和脂肪酸 22:0,克,identity,shared,
+625,"Fatty acids, monounsaturated, 14:1, tetradecenoic",Gram,MUFA 14:1,G,单不饱和脂肪酸 14:1,克,identity,shared,
+626,"Fatty acids, monounsaturated, 16:1undifferentiated, hexadecenoic",Gram,MUFA 16:1,G,单不饱和脂肪酸 16:1,克,identity,shared,
+627,"Fatty acids, polyunsaturated, 18:4, octadecatetraenoic",Gram,PUFA 18:4,G,多不饱和脂肪酸 18:4,克,identity,shared,
+628,"Fatty acids, monounsaturated, 20:1, eicosenoic",Gram,MUFA 20:1,G,单不饱和脂肪酸 20:1,克,identity,shared,
+629,"Fatty acids, polyunsaturated, 20:5 n-3, eicosapentaenoic (EPA)",Gram,PUFA 20:5 n-3 (EPA),G,多不饱和脂肪酸 20:5 n-3（EPA）,克,identity,shared,
+630,"Fatty acids, monounsaturated, 22:1undifferentiated, docosenoic",Gram,MUFA 22:1,G,单不饱和脂肪酸 22:1,克,identity,shared,
+631,"Fatty acids, polyunsaturated, 22:5 n-3, docosapentaenoic (DPA)",Gram,PUFA 22:5 n-3 (DPA),G,多不饱和脂肪酸 22:5 n-3（DPA）,克,identity,shared,
+636,Total plant sterol,Milligram,Phytosterols,MG,植物甾醇,毫克,identity,shared,CNF Total plant sterol 对应 FIHD Phytosterols
+638,Stigmasterol,Milligram,Stigmasterol,MG,豆甾醇,毫克,identity,shared,
+639,Campesterol,Milligram,Campesterol,MG,菜油甾醇,毫克,identity,shared,
+641,Beta-sitosterol,Milligram,Beta-sitosterol,MG,β-谷甾醇,毫克,identity,shared,
+645,"Fatty acids, monounsaturated, total",Gram,"Fatty acids, total monounsaturated",G,脂肪酸（总单不饱和）,克,identity,shared,
+646,"Fatty acids, polyunsaturated, total",Gram,"Fatty acids, total polyunsaturated",G,脂肪酸（总多不饱和）,克,identity,shared,
+652,"Fatty acids, saturated, 15:0, pentadecanoic",Gram,SFA 15:0,G,饱和脂肪酸 15:0,克,identity,shared,
+653,"Fatty acids, saturated, 17:0, heptadecanoic",Gram,SFA 17:0,G,饱和脂肪酸 17:0,克,identity,shared,
+654,"Fatty acids, saturated, 24:0, tetracosanoic",Gram,SFA 24:0,G,饱和脂肪酸 24:0,克,identity,shared,
+662,"Fatty acids, monounsaturated, 16:1t, hexadecenoic",Gram,TFA 16:1 t,G,反式脂肪酸 16:1 t,克,identity,shared,CNF 将反式单不饱和脂肪酸列在 monounsaturated 下，按 FIHD TFA 词名归类；数值不做换算
+663,"Fatty acids, monounsaturated, 18:1t, octadecenoic",Gram,TFA 18:1 t,G,反式脂肪酸 18:1 t,克,identity,shared,CNF 将反式单不饱和脂肪酸列在 monounsaturated 下，按 FIHD TFA 词名归类；数值不做换算
+664,"Fatty acids, monounsaturated, 22:1t, docosenoic",Gram,TFA 22:1 t,G,反式脂肪酸 22:1 t,克,identity,shared,CNF 将反式单不饱和脂肪酸列在 monounsaturated 下，按 FIHD TFA 词名归类；数值不做换算
+665,"Fatty acids, polyunsaturated, 18:2t not further defined, linoleic, octadecadienoic",Gram,TFA 18:2 t not further defined,G,反式脂肪酸 18:2 t（未进一步定义）,克,identity,shared,
+666,"Fatty acids, polyunsaturated, 18:2i, linoleic, octadecadienoic",Gram,PUFA 18:2 i,G,多不饱和脂肪酸 18:2 i,克,identity,shared,
+669,"Fatty acids, polyunsaturated, 18:2t,t , octadecadienenoic",Gram,"TFA 18:2 t,t",G,"反式脂肪酸 18:2 t,t",克,identity,shared,
+670,"Fatty acids, polyunsaturated, conjugated, 18:2 cla, linoleic, octadecadienoic",Gram,PUFA 18:2 CLAs,G,多不饱和脂肪酸 18:2 共轭亚油酸（CLA）,克,identity,shared,
+671,"Fatty acids, monounsaturated, 24:1c, tetracosenoic",Gram,MUFA 24:1 c,G,单不饱和脂肪酸 24:1 c,克,identity,shared,
+672,"Fatty acids, polyunsaturated, 20:2 c,c  eicosadienoic",Gram,"PUFA 20:2 n-6 c,c",G,"多不饱和脂肪酸 20:2 n-6 c,c",克,identity,shared,
+673,"Fatty acids, monounsaturated, 16:1c, hexadecenoic",Gram,MUFA 16:1 c,G,单不饱和脂肪酸 16:1 c,克,identity,shared,
+674,"Fatty acids, monounsaturated, 18:1c, octadecenoic",Gram,MUFA 18:1 c,G,单不饱和脂肪酸 18:1 c,克,identity,shared,
+675,"Fatty acids, polyunsaturated, 18:2 c,c n-6,  linoleic, octadecadienoic",Gram,"PUFA 18:2 n-6 c,c",G,"多不饱和脂肪酸 18:2 n-6 c,c",克,identity,shared,
+676,"Fatty acids, monounsaturated, 22:1c, docosenoic",Gram,MUFA 22:1 c,G,单不饱和脂肪酸 22:1 c,克,identity,shared,
+685,"Fatty acids, polyunsaturated, 18:3 c,c,c n-6, g-linolenic, octadecatrienoic",Gram,"PUFA 18:3 n-6 c,c,c",G,"多不饱和脂肪酸 18:3 n-6 c,c,c",克,identity,shared,
+687,"Fatty acids, monounsaturated, 17:1, heptadecenoic",Gram,MUFA 17:1,G,单不饱和脂肪酸 17:1,克,identity,shared,
+689,"Fatty acids, polyunsaturated, 20:3, eicosatrienoic",Gram,PUFA 20:3,G,多不饱和脂肪酸 20:3,克,identity,shared,
+693,"Fatty acids, total trans-monoenoic",Gram,"Fatty acids, total trans-monoenoic",G,脂肪酸（总反式单烯）,克,identity,shared,
+695,"Fatty acids, total trans-polyenoic",Gram,"Fatty acids, total trans-polyenoic",G,脂肪酸（总反式多烯）,克,identity,shared,
+696,"Fatty acids, saturated, 13:0 tridecanoic",Gram,SFA 13:0,G,饱和脂肪酸 13:0,克,identity,shared,
+697,"Fatty acids, monounsaturated, 15:1, pentadecenoic",Gram,MUFA 15:1,G,单不饱和脂肪酸 15:1,克,identity,shared,
+851,"Fatty acids, polyunsaturated, 18:3 c,c,c n-3  linolenic, octadecatrienoic",Gram,"PUFA 18:3 n-3 c,c,c (ALA)",G,"多不饱和脂肪酸 18:3 n-3 c,c,c（ALA）",克,identity,shared,
+852,"Fatty acids, polyunsaturated, 20:3 n-3 eicosatrienoic",Gram,PUFA 20:3 n-3,G,多不饱和脂肪酸 20:3 n-3,克,identity,shared,
+853,"Fatty acids, polyunsaturated, 20:3 n-6, eicosatrienoic",Gram,PUFA 20:3 n-6,G,多不饱和脂肪酸 20:3 n-6,克,identity,shared,
+855,"Fatty acids, polyunsaturated, 20:4 n-6, arachidonic",Gram,PUFA 20:4 n-6,G,多不饱和脂肪酸 20:4 n-6,克,identity,shared,
+856,"Fatty acids, polyunsaturated, 18:3i, linolenic, octadecatrienoic",Gram,PUFA 18:3i,G,多不饱和脂肪酸 18:3i,克,identity,shared,
+857,"Fatty acids, polyunsaturated, 21:5",Gram,PUFA 21:5,G,多不饱和脂肪酸 21:5,克,identity,shared,
+858,"Fatty acids, polyunsaturated, 22:4 n-6, docosatetraenoic",Gram,PUFA 22:4,G,多不饱和脂肪酸 22:4,克,identity,shared,"源名 22:4 n-6, docosatetraenoic；对应 FIHD PUFA 22:4（n-6）"
+859,"Fatty acids, monounsaturated,  24:1undifferentiated, tetracosenoic",Gram,MUFA 24:1,G,单不饱和脂肪酸 24:1,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+860,"Fatty acids, monounsaturated, 12:1, lauroleic",Gram,MUFA 12:1,G,单不饱和脂肪酸 12:1,克,identity,shared,
+861,"Fatty acids, polyunsaturated, 22:3,",Gram,PUFA 22:3,G,多不饱和脂肪酸 22:3,克,identity,shared,
+862,"Fatty acids, polyunsaturated, 22:2, docosadienoic",Gram,PUFA 22:2,G,多不饱和脂肪酸 22:2,克,identity,shared,
+884,"Fatty acids, monounsaturated, 18:1 10c",Gram,MUFA 18:1 10c,G,单不饱和脂肪酸 18:1 10c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+885,"Fatty acids, monounsaturated, 18:1 11c",Gram,MUFA 18:1 11c,G,单不饱和脂肪酸 18:1 11c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+886,"Fatty acids, monounsaturated, 18:1 12c",Gram,MUFA 18:1 12c,G,单不饱和脂肪酸 18:1 12c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+888,"Fatty acids, monounsaturated, 18:1 13c",Gram,MUFA 18:1 13c,G,单不饱和脂肪酸 18:1 13c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+891,"Fatty acids, monounsaturated, 18:1 14c",Gram,MUFA 18:1 14c,G,单不饱和脂肪酸 18:1 14c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+895,"Fatty acids, monounsaturated, 18:1 15c",Gram,MUFA 18:1 15c,G,单不饱和脂肪酸 18:1 15c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+896,"Fatty acids, monounsaturated, 18:1 16c",Gram,MUFA 18:1 16c,G,单不饱和脂肪酸 18:1 16c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+897,"Fatty acids, monounsaturated, 18:1 11t",Gram,MUFA 18:1-11 t (18:1t n-7),G,单不饱和脂肪酸 18:1-11 t（18:1t n-7）,克,identity,shared,18:1 11t 对应 FIHD MUFA 18:1-11 t (18:1t n-7)
+898,"Fatty acids, monounsaturated, 18:1 4t",Gram,TFA 18:1 4t,G,反式脂肪酸 18:1 4t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+899,"Fatty acids, monounsaturated, 18:1 5t",Gram,TFA 18:1 5t,G,反式脂肪酸 18:1 5t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+904,"Fatty acids, monounsaturated, 18:1 6t-8t",Gram,TFA 18:1 6t-8t,G,反式脂肪酸 18:1 6t-8t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+905,"Fatty acids, monounsaturated, 18:1 10t",Gram,TFA 18:1 10t,G,反式脂肪酸 18:1 10t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+906,"Fatty acids, monounsaturated, 18:1 12t",Gram,TFA 18:1 12t,G,反式脂肪酸 18:1 12t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+907,"Fatty acids, monounsaturated, 18:1 13t + 14t + 6c-8c",Gram,TFA 18:1 13t + 14t + 6c-8c,G,反式脂肪酸 18:1 13t + 14t + 6c-8c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+908,"Fatty acids, monounsaturated, 18:1 16t",Gram,TFA 18:1 16t,G,反式脂肪酸 18:1 16t,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+909,"Fatty acids, monounsaturated, 20:1 5c",Gram,MUFA 20:1 5c,G,单不饱和脂肪酸 20:1 5c,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+910,"Fatty acids, polyunsaturated, 18:2 9c,13c",Gram,"PUFA 18:2 9c,13c",G,"多不饱和脂肪酸 18:2 9c,13c",克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+911,"Fatty acids, polyunsaturated, 18:2 9c,14c",Gram,"PUFA 18:2 9c,14c",G,"多不饱和脂肪酸 18:2 9c,14c",克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+912,"Fatty acids, polyunsaturated, 18:2 9c,15c",Gram,"PUFA 18:2 9c,15c",G,"多不饱和脂肪酸 18:2 9c,15c",克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"
+913,"Fatty acids, polyunsaturated, 22:5n-6",Gram,PUFA 22:5 n-6,G,多不饱和脂肪酸 22:5 n-6,克,identity,shared,
+1001,Fructans (inulin),Gram,Fructans (inulin),G,果聚糖（菊粉）,克,identity,cnf_new,"FIHD 现有词表无同名 (name, unit) 对；沿用 CNF 化学/食品名称的规范中文名"

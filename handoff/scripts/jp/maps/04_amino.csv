@@ -1,0 +1,28 @@
+table_id,source_id,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,note
+04_amino,WATER,g/100 g,,,,,skip,already in main (Water||G)
+04_amino,PROTCAA,g/100 g,,,,,skip,already in main (Protein from amino acid composition)
+04_amino,PROT-,g/100 g,,,,,skip,already in main (Protein||G)
+04_amino,ILE,mg/100 g,Isoleucine,G,异亮氨酸,克,mg_to_g,
+04_amino,LEU,mg/100 g,Leucine,G,亮氨酸,克,mg_to_g,
+04_amino,LYS,mg/100 g,Lysine,G,赖氨酸,克,mg_to_g,
+04_amino,MET,mg/100 g,Methionine,G,蛋氨酸,克,mg_to_g,
+04_amino,CYS,mg/100 g,Cystine,G,胱氨酸,克,mg_to_g,
+04_amino,AAS,mg/100 g,"Amino acids, sulfur, total",G,含硫氨基酸（总量）,克,mg_to_g,JP-only name
+04_amino,PHE,mg/100 g,Phenylalanine,G,苯丙氨酸,克,mg_to_g,
+04_amino,TYR,mg/100 g,Tyrosine,G,酪氨酸,克,mg_to_g,
+04_amino,AAA,mg/100 g,"Amino acids, aromatic, total",G,芳香族氨基酸（总量）,克,mg_to_g,JP-only name
+04_amino,THR,mg/100 g,Threonine,G,苏氨酸,克,mg_to_g,
+04_amino,TRP,mg/100 g,Tryptophan,G,色氨酸,克,mg_to_g,
+04_amino,VAL,mg/100 g,Valine,G,缬氨酸,克,mg_to_g,
+04_amino,HIS,mg/100 g,Histidine,G,组氨酸,克,mg_to_g,
+04_amino,ARG,mg/100 g,Arginine,G,精氨酸,克,mg_to_g,
+04_amino,ALA,mg/100 g,Alanine,G,丙氨酸,克,mg_to_g,
+04_amino,ASP,mg/100 g,Aspartic acid,G,天冬氨酸,克,mg_to_g,
+04_amino,GLU,mg/100 g,Glutamic acid,G,谷氨酸,克,mg_to_g,
+04_amino,GLY,mg/100 g,Glycine,G,甘氨酸,克,mg_to_g,
+04_amino,PRO,mg/100 g,Proline,G,脯氨酸,克,mg_to_g,
+04_amino,SER,mg/100 g,Serine,G,丝氨酸,克,mg_to_g,
+04_amino,HYP,mg/100 g,Hydroxyproline,G,羟脯氨酸,克,mg_to_g,
+04_amino,AAT,mg/100 g,"Amino acids, total",G,氨基酸总量,克,mg_to_g,JP-only name
+04_amino,AMMON,mg/100 g,Ammonia,G,氨,克,mg_to_g,JP-only name
+04_amino,AMMON-E,mg/100 g,"Ammonia, residual",G,残余氨,克,mg_to_g,JP-only name

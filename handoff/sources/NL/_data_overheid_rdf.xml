@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+   xmlns:dcat="http://www.w3.org/ns/dcat#"
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:donl="https://data.overheid.nl/dcat.rdf#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:v="http://www.w3.org/2006/vcard/"
+>
+  <rdf:Description rdf:about="https://data.overheid.nl/dataset/nederlands-voedingsstoffenbestand3">
+    <dct:language rdf:resource="http://publications.europa.eu/resource/authority/language/NLD"/>
+    <dcat:keyword xml:lang="nl">nutriënten</dcat:keyword>
+    <dcat:theme rdf:resource="http://standaarden.overheid.nl/owms/terms/Voeding"/>
+    <donl:sourceCatalog rdf:resource="https://data.overheid.nl"/>
+    <dcat:keyword xml:lang="nl">voedingsstoffen</dcat:keyword>
+    <dct:description xml:lang="nl">Dataset met de voedingswaarde van voedingsmiddelen en gerechten in Nederland, voedingsmiddelentabel. De dataset is online te bekijken en ook te downloaden. De meest actuele versie staat online. De set bevat vooral generieke voedingsmiddelen (geen merkspecifieke) en de voedingswaardes zijn gedetaileerd (macronutriënten, vetzuren, vitamines en mineralen) per 100 gram eetbaar product. Voedingswaardes zijn verkregen door analyse, gegevens van producenten, inschatting op basis van de ingrediënten van producten/gerechten en overnames uit buitenlandse voedingsmiddelentabellen. Meer informatie staat op de website van het RIVM bij het onderwerp Nederlands voedingsstoffenbestand.&#13;
+Also available in English.</dct:description>
+    <dct:identifier>https://data.overheid.nl/dataset/nederlands-voedingsstoffenbestand3</dct:identifier>
+    <dcat:keyword xml:lang="nl">voedingswaarde</dcat:keyword>
+    <dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#datetime">2023-05-11T16:07:18</dct:modified>
+    <dct:creator rdf:resource="http://standaarden.overheid.nl/owms/terms/Rijksinstituut_voor_Volksgezondheid_en_Milieu"/>
+    <dct:license rdf:resource="http://creativecommons.org/licenses/by/4.0/deed.nl"/>
+    <dcat:keyword xml:lang="nl">voedingsmiddelentabel</dcat:keyword>
+    <dct:accessRights rdf:resource="http://publications.europa.eu/resource/authority/access-right/PUBLIC"/>
+    <dcat:contactPoint rdf:nodeID="dataset.nederlands-voedingsstoffenbestand3.contactPoint"/>
+    <dcat:distribution rdf:nodeID="dataset.nederlands-voedingsstoffenbestand3.distribution.0"/>
+    <donl:status rdf:resource="http://data.overheid.nl/status/beschikbaar"/>
+    <dct:title xml:lang="nl">Nederlands Voedingsstoffenbestand</dct:title>
+    <dcat:landingPage rdf:resource="https://www.rivm.nl/nevo"/>
+    <dcat:keyword xml:lang="nl">voedingsmiddelen</dcat:keyword>
+    <dcat:keyword xml:lang="nl">gerechten</dcat:keyword>
+    <dct:publisher rdf:resource="http://standaarden.overheid.nl/owms/terms/Rijksinstituut_voor_Volksgezondheid_en_Milieu"/>
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Dataset"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dataset.nederlands-voedingsstoffenbestand3.distribution.0">
+    <dct:license rdf:resource="http://creativecommons.org/licenses/by/4.0/deed.nl"/>
+    <dcat:accessURL rdf:resource="https://www.rivm.nl/nevo"/>
+    <dct:description xml:lang="nl">Het downloadbestand is een zip-file, met toelichting in PDF en het voedingsstoffenbestand in XLSX en CSV.</dct:description>
+    <donl:distributionType rdf:resource="https://data.overheid.nl/distributiontype/download"/>
+    <dct:format rdf:resource="http://publications.europa.eu/resource/authority/file-type/XLSX"/>
+    <rdf:type rdf:resource="http://www.w3.org/ns/dcat#Distribution"/>
+    <dct:title xml:lang="nl">Nederlands voedingsstoffenbestand</dct:title>
+    <dct:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#datetime">2023-05-11T14:11:46</dct:issued>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="dataset.nederlands-voedingsstoffenbestand3.contactPoint">
+    <rdf:type rdf:resource="http://www.w3.org/2006/vcard/Kind"/>
+    <v:fn xml:lang="nl">Gezonde en duurzame voeding</v:fn>
+    <v:email>mailto:nevo@rivm.nl</v:email>
+    <v:web rdf:resource="https://www.rivm.nl/nevo"/>
+  </rdf:Description>
+</rdf:RDF>

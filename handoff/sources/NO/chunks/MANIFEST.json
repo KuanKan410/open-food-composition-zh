@@ -1,0 +1,80 @@
+{
+  "source": "NO",
+  "dataset_code": "MTB",
+  "iso_numeric": "578",
+  "source_database": "MTB (Norway)",
+  "name_language": "nb",
+  "total_foods": 2121,
+  "chunks": [
+    {
+      "chunk": "NO-chunk-01",
+      "file": "chunks/NO-chunk-01.csv",
+      "output": "chunks/out/NO-chunk-01.csv",
+      "rows": 425,
+      "seq_from": 1,
+      "seq_to": 425,
+      "food_id_from": "578-MTB-06.178",
+      "food_id_to": "578-MTB-04.295",
+      "first_food_id": "578-MTB-06.178",
+      "last_food_id": "578-MTB-04.295",
+      "first_name": "Adzukibønner, tørr",
+      "last_name": "Fiskegryte, med sei, løk og paprikasaus"
+    },
+    {
+      "chunk": "NO-chunk-02",
+      "file": "chunks/NO-chunk-02.csv",
+      "output": "chunks/out/NO-chunk-02.csv",
+      "rows": 424,
+      "seq_from": 426,
+      "seq_to": 849,
+      "food_id_from": "578-MTB-04.296",
+      "food_id_to": "578-MTB-05.396",
+      "first_food_id": "578-MTB-04.296",
+      "last_food_id": "578-MTB-05.396",
+      "first_name": "Fiskegryte, med torsk og tomat",
+      "last_name": "Knekkebrød, rug, Ryvita"
+    },
+    {
+      "chunk": "NO-chunk-03",
+      "file": "chunks/NO-chunk-03.csv",
+      "output": "chunks/out/NO-chunk-03.csv",
+      "rows": 424,
+      "seq_from": 850,
+      "seq_to": 1273,
+      "food_id_from": "578-MTB-05.148",
+      "food_id_to": "578-MTB-06.278",
+      "first_food_id": "578-MTB-05.148",
+      "last_food_id": "578-MTB-06.278",
+      "first_name": "Knekkebrød, rug, grovt",
+      "last_name": "Paprika, gul/oransje, kokt"
+    },
+    {
+      "chunk": "NO-chunk-04",
+      "file": "chunks/NO-chunk-04.csv",
+      "output": "chunks/out/NO-chunk-04.csv",
+      "rows": 424,
+      "seq_from": 1274,
+      "seq_to": 1697,
+      "food_id_from": "578-MTB-06.277",
+      "food_id_to": "578-MTB-09.158",
+      "first_food_id": "578-MTB-06.277",
+      "last_food_id": "578-MTB-09.158",
+      "first_name": "Paprika, gul/oransje, ovnsbakt",
+      "last_name": "Sjokolade, Milky Way"
+    },
+    {
+      "chunk": "NO-chunk-05",
+      "file": "chunks/NO-chunk-05.csv",
+      "output": "chunks/out/NO-chunk-05.csv",
+      "rows": 424,
+      "seq_from": 1698,
+      "seq_to": 2121,
+      "food_id_from": "578-MTB-09.159",
+      "food_id_to": "578-MTB-06.126",
+      "first_food_id": "578-MTB-09.159",
+      "last_food_id": "578-MTB-06.126",
+      "first_name": "Sjokolade, Snickers",
+      "last_name": "Østerssopp, rå"
+    }
+  ]
+}

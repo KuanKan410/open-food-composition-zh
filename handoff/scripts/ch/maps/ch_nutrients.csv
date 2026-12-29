@@ -1,0 +1,46 @@
+source_col,source_header,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,status,note
+8,"Energy, kilojoules (kJ)",kJ,Energy,kJ,能量,千焦,identity,shared,col 8
+11,"Energy, kilocalories (kcal)",kcal,Energy,KCAL,能量,千卡,identity,shared,col 11
+14,"Fat, total (g)",g,Total lipid (fat),G,总脂质（脂肪）,克,identity,shared,col 14
+17,"Fatty acids, saturated (g)",g,"Fatty acids, total saturated",G,脂肪酸（总饱和）,克,identity,shared,col 17
+20,"Fatty acids, monounsaturated (g)",g,"Fatty acids, total monounsaturated",G,脂肪酸（总单不饱和）,克,identity,shared,col 20
+23,"Fatty acids, polyunsaturated (g)",g,"Fatty acids, total polyunsaturated",G,脂肪酸（总多不饱和）,克,identity,shared,col 23
+26,"Linoleic acid (g)",g,"PUFA 18:2 n-6 c,c",G,"多不饱和脂肪酸 18:2 n-6 c,c",克,identity,shared,col 26
+29,"Alpha-linolenic acid (g)",g,"PUFA 18:3 n-3 c,c,c (ALA)",G,"多不饱和脂肪酸 18:3 n-3 c,c,c（ALA）",克,identity,shared,col 29
+32,"Eicosapentaenoic acid EPA (g)",g,"PUFA 20:5 n-3 (EPA)",G,多不饱和脂肪酸 20:5 n-3（EPA）,克,identity,shared,col 32
+35,"Docosahexaenoic acid (DHA) (g)",g,"PUFA 22:6 n-3 (DHA)",G,多不饱和脂肪酸 22:6 n-3（DHA）,克,identity,shared,col 35
+38,"Cholesterol (mg)",mg,Cholesterol,MG,胆固醇,毫克,identity,shared,col 38
+41,"Carbohydrates, available (g)",g,"Carbohydrate, available, by difference",G,可利用碳水化合物（差值法）,克,identity,jp,col 41
+44,"Sugars (g)",g,Total Sugars,G,总糖,克,identity,shared,col 44
+47,"Starch (g)",g,Starch,G,淀粉,克,identity,shared,col 47
+50,"Dietary fibres (g)",g,"Fiber, total dietary",G,膳食纤维（总量）,克,identity,shared,col 50
+53,"Protein (g)",g,Protein,G,蛋白质,克,identity,shared,col 53
+56,"Salt (NaCl) (g)",g,Salt equivalent,G,食盐当量,克,identity,jp,col 56
+59,"Alcohol (g)",g,"Alcohol, ethyl",G,乙醇,克,identity,shared,col 59
+62,"Water (g)",g,Water,G,水,克,identity,shared,col 62
+65,"Vitamin A activity, RE (µg)",µg,"Vitamin A, RE",UG,维生素A（视黄醇当量 RE）,微克,identity,ch_new,col 65
+68,"Vitamin A activity, RAE (µg)",µg,"Vitamin A, RAE",UG,维生素A（视黄醇活性当量 RAE）,微克,identity,shared,col 68
+71,"Retinol (µg)",µg,Retinol,UG,视黄醇,微克,identity,shared,col 71
+74,"Beta- carotene activity (µg)",µg,"Carotene, beta equivalent",UG,β-胡萝卜素当量,微克,identity,jp,col 74
+77,"Beta-carotene (µg)",µg,"Carotene, beta",UG,β-胡萝卜素,微克,identity,shared,col 77
+80,"Vitamin B1 (thiamine) (mg)",mg,Thiamin,MG,硫胺素（维生素B1）,毫克,identity,shared,col 80
+83,"Vitamin B2 (riboflavin) (mg)",mg,Riboflavin,MG,核黄素（维生素B2）,毫克,identity,shared,col 83
+86,"Vitamin B6 (pyridoxine) (mg)",mg,Vitamin B-6,MG,维生素B-6,毫克,identity,shared,col 86
+89,"Vitamin B12 (cobalamin) (µg)",µg,Vitamin B-12,UG,维生素B-12,微克,identity,shared,col 89
+92,"Niacin equivalent (mg)",mg,Niacin equivalent,MG,烟酸当量,毫克,identity,jp,col 92
+95,"Niacin (mg)",mg,Niacin,MG,烟酸（维生素B3）,毫克,identity,shared,col 95
+98,"Folate (µg)",µg,"Folate, total",UG,叶酸（总量）,微克,identity,shared,col 98
+101,"Pantothenic acid (mg)",mg,Pantothenic acid,MG,泛酸（维生素B5）,毫克,identity,shared,col 101
+104,"Vitamin C (ascorbic acid) (mg)",mg,"Vitamin C, total ascorbic acid",MG,维生素C（总抗坏血酸）,毫克,identity,shared,col 104
+107,"Vitamin D (calciferol) (µg)",µg,Vitamin D (D2 + D3),UG,维生素D（D2 + D3）,微克,identity,shared,col 107
+110,"Vitamin E (α-tocopherol) (mg)",mg,Vitamin E (alpha-tocopherol),MG,维生素E（α-生育酚）,毫克,identity,shared,col 110
+113,"Potassium (K) (mg)",mg,"Potassium, K",MG,钾（K）,毫克,identity,shared,col 113
+116,"Sodium (Na) (mg)",mg,"Sodium, Na",MG,钠（Na）,毫克,identity,shared,col 116
+119,"Chloride (Cl) (mg)",mg,Chloride,MG,氯（Cl）,毫克,identity,ch_new,col 119
+122,"Calcium (Ca) (mg)",mg,"Calcium, Ca",MG,钙（Ca）,毫克,identity,shared,col 122
+125,"Magnesium (Mg) (mg)",mg,"Magnesium, Mg",MG,镁（Mg）,毫克,identity,shared,col 125
+128,"Phosphorus (P) (mg)",mg,"Phosphorus, P",MG,磷（P）,毫克,identity,shared,col 128
+131,"Iron (Fe) (mg)",mg,"Iron, Fe",MG,铁（Fe）,毫克,identity,shared,col 131
+134,"Iodide (I) (µg)",µg,"Iodine, I",UG,碘（I）,微克,identity,shared,col 134
+137,"Zinc (Zn) (mg)",mg,"Zinc, Zn",MG,锌（Zn）,毫克,identity,shared,col 137
+140,"Selenium (Se) (µg)",µg,"Selenium, Se",UG,硒（Se）,微克,identity,shared,col 140

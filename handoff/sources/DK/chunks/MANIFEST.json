@@ -1,0 +1,52 @@
+{
+  "source": "DK",
+  "dataset_code": "FCDB",
+  "iso_numeric": "208",
+  "source_database": "FCDB (Denmark)",
+  "name_language": "da",
+  "total_foods": 1390,
+  "chunks": [
+    {
+      "chunk": "DK-chunk-01",
+      "file": "chunks/DK-chunk-01.csv",
+      "output": "chunks/out/DK-chunk-01.csv",
+      "rows": 464,
+      "seq_from": 1,
+      "seq_to": 464,
+      "food_id_from": "208-FCDB-1",
+      "food_id_to": "208-FCDB-686",
+      "first_food_id": "208-FCDB-1",
+      "last_food_id": "208-FCDB-686",
+      "first_name": "Jordbær, rå",
+      "last_name": "Dressing, creme fraiche, kalorielet"
+    },
+    {
+      "chunk": "DK-chunk-02",
+      "file": "chunks/DK-chunk-02.csv",
+      "output": "chunks/out/DK-chunk-02.csv",
+      "rows": 463,
+      "seq_from": 465,
+      "seq_to": 927,
+      "food_id_from": "208-FCDB-687",
+      "food_id_to": "208-FCDB-1277",
+      "first_food_id": "208-FCDB-687",
+      "last_food_id": "208-FCDB-1277",
+      "first_name": "Æg, høne, blomme, tørret",
+      "last_name": "Camembert, 50+"
+    },
+    {
+      "chunk": "DK-chunk-03",
+      "file": "chunks/DK-chunk-03.csv",
+      "output": "chunks/out/DK-chunk-03.csv",
+      "rows": 463,
+      "seq_from": 928,
+      "seq_to": 1390,
+      "food_id_from": "208-FCDB-1284",
+      "food_id_to": "208-FCDB-2396",
+      "first_food_id": "208-FCDB-1284",
+      "last_food_id": "208-FCDB-2396",
+      "first_name": "Yoghurt med peach melba",
+      "last_name": "Karrysuppe, dybfrost"
+    }
+  ]
+}

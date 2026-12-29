@@ -1,0 +1,59 @@
+table_id,source_id,source_unit,target_name,target_unit,zh_name,unit_zh,conversion,note
+09_fatty,WATER,g/100 g,,,,,skip,already in main (Water||G)
+09_fatty,FATNLEA,g/100 g,,,,,skip,already in main (Total fat (NLEA)||G)
+09_fatty,FAT-,g/100 g,,,,,skip,already in main (Total lipid (fat)||G)
+09_fatty,FACID,g/100 g,"Fatty acid, total",G,脂肪酸总量,克,identity,JP-only name
+09_fatty,FASAT,g/100 g,"Fatty acids, total saturated",G,脂肪酸（总饱和）,克,identity,
+09_fatty,FAMS,g/100 g,"Fatty acids, total monounsaturated",G,脂肪酸（总单不饱和）,克,identity,
+09_fatty,FAPU,g/100 g,"Fatty acids, total polyunsaturated",G,脂肪酸（总多不饱和）,克,identity,
+09_fatty,FAPUN3,g/100 g,"Fatty acids, total n-3 polyunsaturated",G,总n-3多不饱和脂肪酸,克,identity,JP-only name
+09_fatty,FAPUN6,g/100 g,"Fatty acids, total n-6 polyunsaturated",G,总n-6多不饱和脂肪酸,克,identity,JP-only name
+09_fatty,F4D0,mg/100 g,SFA 4:0,G,饱和脂肪酸 4:0,克,mg_to_g,
+09_fatty,F6D0,mg/100 g,SFA 6:0,G,饱和脂肪酸 6:0,克,mg_to_g,
+09_fatty,F7D0,mg/100 g,SFA 7:0,G,饱和脂肪酸 7:0,克,mg_to_g,
+09_fatty,F8D0,mg/100 g,SFA 8:0,G,饱和脂肪酸 8:0,克,mg_to_g,
+09_fatty,F10D0,mg/100 g,SFA 10:0,G,饱和脂肪酸 10:0,克,mg_to_g,
+09_fatty,F12D0,mg/100 g,SFA 12:0,G,饱和脂肪酸 12:0,克,mg_to_g,
+09_fatty,F13D0,mg/100 g,SFA 13:0,G,饱和脂肪酸 13:0,克,mg_to_g,
+09_fatty,F14D0,mg/100 g,SFA 14:0,G,饱和脂肪酸 14:0,克,mg_to_g,
+09_fatty,F15D0,mg/100 g,SFA 15:0,G,饱和脂肪酸 15:0,克,mg_to_g,
+09_fatty,F15D0AI,mg/100 g,SFA 15:0 anteiso,G,饱和脂肪酸 15:0 反异,克,mg_to_g,JP-only name
+09_fatty,F16D0,mg/100 g,SFA 16:0,G,饱和脂肪酸 16:0,克,mg_to_g,
+09_fatty,F16D0I,mg/100 g,SFA 16:0 iso,G,饱和脂肪酸 16:0 异,克,mg_to_g,JP-only name
+09_fatty,F17D0,mg/100 g,SFA 17:0,G,饱和脂肪酸 17:0,克,mg_to_g,
+09_fatty,F17D0AI,mg/100 g,SFA 17:0 anteiso,G,饱和脂肪酸 17:0 反异,克,mg_to_g,JP-only name
+09_fatty,F18D0,mg/100 g,SFA 18:0,G,饱和脂肪酸 18:0,克,mg_to_g,
+09_fatty,F20D0,mg/100 g,SFA 20:0,G,饱和脂肪酸 20:0,克,mg_to_g,
+09_fatty,F22D0,mg/100 g,SFA 22:0,G,饱和脂肪酸 22:0,克,mg_to_g,
+09_fatty,F24D0,mg/100 g,SFA 24:0,G,饱和脂肪酸 24:0,克,mg_to_g,
+09_fatty,F10D1,mg/100 g,MUFA 10:1,G,单不饱和脂肪酸 10:1,克,mg_to_g,JP-only name
+09_fatty,F14D1,mg/100 g,MUFA 14:1,G,单不饱和脂肪酸 14:1,克,mg_to_g,
+09_fatty,F15D1,mg/100 g,MUFA 15:1,G,单不饱和脂肪酸 15:1,克,mg_to_g,
+09_fatty,F16D1,mg/100 g,MUFA 16:1,G,单不饱和脂肪酸 16:1,克,mg_to_g,
+09_fatty,F17D1,mg/100 g,MUFA 17:1,G,单不饱和脂肪酸 17:1,克,mg_to_g,
+09_fatty,F18D1,mg/100 g,MUFA 18:1,G,单不饱和脂肪酸 18:1,克,mg_to_g,
+09_fatty,F18D1CN9,mg/100 g,MUFA 18:1 c,G,单不饱和脂肪酸 18:1 c,克,mg_to_g,
+09_fatty,F18D1CN7,mg/100 g,MUFA 18:1 n-7 c,G,单不饱和脂肪酸 18:1 n-7 c,克,mg_to_g,JP-only name
+09_fatty,F20D1,mg/100 g,MUFA 20:1,G,单不饱和脂肪酸 20:1,克,mg_to_g,
+09_fatty,F22D1,mg/100 g,MUFA 22:1,G,单不饱和脂肪酸 22:1,克,mg_to_g,
+09_fatty,F24D1,mg/100 g,MUFA 24:1 c,G,单不饱和脂肪酸 24:1 c,克,mg_to_g,
+09_fatty,F16D2,mg/100 g,PUFA 16:2,G,多不饱和脂肪酸 16:2,克,mg_to_g,JP-only name
+09_fatty,F16D3,mg/100 g,PUFA 16:3,G,多不饱和脂肪酸 16:3,克,mg_to_g,JP-only name
+09_fatty,F16D4,mg/100 g,PUFA 16:4,G,多不饱和脂肪酸 16:4,克,mg_to_g,JP-only name
+09_fatty,F18D2N6,mg/100 g,"PUFA 18:2 n-6 c,c",G,"多不饱和脂肪酸 18:2 n-6 c,c",克,mg_to_g,
+09_fatty,F18D3N3,mg/100 g,"PUFA 18:3 n-3 c,c,c (ALA)",G,"多不饱和脂肪酸 18:3 n-3 c,c,c（ALA）",克,mg_to_g,
+09_fatty,F18D3N6,mg/100 g,"PUFA 18:3 n-6 c,c,c",G,"多不饱和脂肪酸 18:3 n-6 c,c,c",克,mg_to_g,
+09_fatty,F18D4N3,mg/100 g,PUFA 18:4,G,多不饱和脂肪酸 18:4,克,mg_to_g,
+09_fatty,F20D2N6,mg/100 g,"PUFA 20:2 n-6 c,c",G,"多不饱和脂肪酸 20:2 n-6 c,c",克,mg_to_g,
+09_fatty,F20D3N3,mg/100 g,PUFA 20:3 n-3,G,多不饱和脂肪酸 20:3 n-3,克,mg_to_g,
+09_fatty,F20D3N6,mg/100 g,PUFA 20:3 n-6,G,多不饱和脂肪酸 20:3 n-6,克,mg_to_g,
+09_fatty,F20D4N3,mg/100 g,PUFA 20:4 n-3,G,多不饱和脂肪酸 20:4 n-3,克,mg_to_g,JP-only name
+09_fatty,F20D4N6,mg/100 g,PUFA 20:4 n-6,G,多不饱和脂肪酸 20:4 n-6,克,mg_to_g,
+09_fatty,F20D5N3,mg/100 g,PUFA 20:5 n-3 (EPA),G,多不饱和脂肪酸 20:5 n-3（EPA）,克,mg_to_g,
+09_fatty,F21D5N3,mg/100 g,PUFA 21:5,G,多不饱和脂肪酸 21:5,克,mg_to_g,
+09_fatty,F22D2,mg/100 g,PUFA 22:2,G,多不饱和脂肪酸 22:2,克,mg_to_g,
+09_fatty,F22D4N6,mg/100 g,PUFA 22:4,G,多不饱和脂肪酸 22:4,克,mg_to_g,
+09_fatty,F22D5N3,mg/100 g,PUFA 22:5 n-3 (DPA),G,多不饱和脂肪酸 22:5 n-3（DPA）,克,mg_to_g,
+09_fatty,F22D5N6,mg/100 g,PUFA 22:5 n-6,G,多不饱和脂肪酸 22:5 n-6,克,mg_to_g,JP-only name
+09_fatty,F22D6N3,mg/100 g,PUFA 22:6 n-3 (DHA),G,多不饱和脂肪酸 22:6 n-3（DHA）,克,mg_to_g,
+09_fatty,FAUN,mg/100 g,"Fatty acid, unknown",G,未知脂肪酸,克,mg_to_g,JP-only name
