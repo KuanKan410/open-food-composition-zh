@@ -1,0 +1,119 @@
+# DanishFoodCompositionDatabase（6.1） — Licence / Terms of Use
+
+## Source
+
+- Dataset: **The Danish Food Composition Database, version 6.1 (May 2026)** — Frida
+- Publisher: **National Food Institute, Technical University of Denmark (DTU Fødevareinstituttet)**
+- Authors: **Marija Langwagen, Jette Jakobsen and Anders Poulsen**
+- DOI / dataset landing page: https://doi.org/10.11583/DTU.32312844
+- Official API: https://fcdb.fooddata.dk/api (release 11; `releaseName=FCDB v6.1 - May 2026`)
+- Version included here: FCDB v6.1 — May 2026 (API release 11)
+- Snapshot date: 2026-12-27 (`sources/DK/api/`, refetched and verified byte-identical to the
+  pre-generated chunks on 2026-12-29)
+- Scope included here: all 1,390 foods and 137,763 nutrient values from the Frida API
+  professional view (release 11), plus the nutrient-name mapping derived from the source
+  parameter vocabulary (226 distinct source parameter names)
+- Official landing page: https://fcdb.fooddata.dk/
+- Preserved snapshot: `sources/DK/api/foods.json`, `foodGroups.json`,
+  `foodDetails.jsonl.gz`, `foodParameter.professional.jsonl.gz`,
+  `_datacite_doi.json`, `_frida_home.html`; checksums in `sources/DK/CHECKSUMS.sha256`
+
+## Licence
+
+The **data files** of The Danish Food Composition Database 6.1 are published under
+**Creative Commons Attribution 4.0 International (CC BY 4.0)**:
+https://creativecommons.org/licenses/by/4.0/
+
+The **documentation files** (including the official description and documentation
+published with the dataset) are **© Technical University of Denmark 2026**. The
+documentation is not distributed under CC BY 4.0; do not present it as CC BY 4.0
+material or as an official endorsement of this repository.
+
+The CC BY 4.0 licence permits sharing and adaptation (including commercial use) provided
+that appropriate credit is given, a link to the licence is included, and changes are
+indicated. In summary, users must:
+
+- **Attribute** the source using the required attribution below;
+- **Link** to the licence (https://creativecommons.org/licenses/by/4.0/);
+- **Indicate changes** made in this repository (see "Modifications made in this
+  repository" below);
+- **Not imply endorsement** by DTU, the National Food Institute, or the authors.
+
+This file is a summary, not a substitute for the official licence. The official CC BY
+4.0 legal text prevails: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## Required attribution
+
+> Marija Langwagen, Jette Jakobsen and Anders Poulsen: The Danish Food Composition Database, version 6.1, May 2026, National Food Institute, Technical University of Denmark. https://doi.org/10.11583/DTU.32312844
+
+Attribution does not imply that DTU, the National Food Institute, the authors, or any
+other institution endorses this repository, its translations, or any product or service
+using the data. This repository is not affiliated with, sponsored by, or endorsed by
+DTU, the National Food Institute, or the authors.
+
+## Modifications made in this repository
+
+The source nutrient values are reproduced without changing their numeric meaning; the
+following harmonisation and translation changes were made:
+
+- Source API rows are reshaped into the two-file FIHD schema (`foods.csv`,
+  `food_nutrients.csv`), keyed by `food_id = 208-FCDB-<id>` (ISO 3166-1 numeric `208` +
+  dataset code `FCDB` + Frida food `id`).
+- Source amounts (per 100 g edible portion) are canonicalised as plain decimal strings
+  without scientific notation, thousands separators or trailing zeros. Explicit unit
+  conversions are recorded in `scripts/dk/maps/dk_nutrients.csv`: amino acids
+  `mg → g` (÷1000, 22 parameter rows) and acetic/citric/oxalic/propionic acids
+  `g → mg` (×1000, 4 parameter rows); all other mapped parameters are `identity`.
+- Non-nutrient parameters in the `Factors etc.` group (`Waste`, nitrogen and fatty-acid
+  conversion factors, `Density`, `pH`, `Residual`) are excluded from the harmonized
+  output (6 source parameters, 4,384 source cells).
+- Nutrient names/units are mapped to the Food Info harmonized vocabulary in
+  `scripts/dk/maps/dk_nutrients.csv`: 156 `(nutrient_name, unit)` pairs reuse existing
+  vocabulary, and 64 DK-only pairs are documented in
+  `translation/audit/VOCAB_REVIEW.csv` and `SOURCE.md`.
+- Food names (`nameDanish`) are translated into Simplified Chinese in
+  `translation/foods_zh.csv`; nutrient names and units are translated in
+  `translation/food_nutrients_zh.csv`. The source Danish names are retained in
+  `food_name_da`; English names, synonyms, group names and scientific names were used
+  only as translation context and are not carried into the final CSVs.
+- `food_category_id` and `publication_date` follow the rules documented in `SOURCE.md`;
+  `nutrient_count` is recomputed from emitted nutrient rows.
+- Brand and product names (for example, cheese, spirit and breakfast-cereal names)
+  remain the property of their respective owners and are retained in the source script;
+  their presence is not an endorsement.
+
+## Compilation and translation in this repository
+
+The harmonized schema, nutrient mapping, and Chinese translations produced for this
+repository are released under **Creative Commons Attribution 4.0 International
+(CC-BY 4.0)**: https://creativecommons.org/licenses/by/4.0/
+
+The underlying source data remain governed by the Danish Food Composition Database
+licence and attribution above. Nothing in the repository's CC-BY 4.0 licence overrides,
+relaxes, or replaces the source licence, the documentation copyright (© Technical
+University of Denmark 2026), or the required attribution; when redistributing the
+source data, comply with both the source attribution and the repository's CC-BY 4.0
+attribution.
+
+## Preserved official snapshots
+
+The Frida API release 11 snapshot consulted on 2026-12-27 is preserved locally under
+`sources/DK/`:
+
+- `api/foods.json` — 1,390 foods (Danish/English names, synonyms)
+- `api/foodGroups.json` — 141 food-group hierarchy records
+- `api/foodDetails.jsonl.gz` — 1,390 food detail records (group names, synonyms,
+  LanguaL, taxonomy)
+- `api/foodParameter.professional.jsonl.gz` — 1,390 food nutrient records (professional
+  view; 35–174 parameters per food, 226 distinct parameters across the snapshot)
+- `api/_datacite_doi.json` — DataCite DOI metadata (`10.11583/DTU.32312844`)
+- `api/_frida_home.html` — Frida landing page snapshot
+- `CHECKSUMS.sha256` — SHA-256 checksums for the preserved snapshot, chunks and
+  `foodParameter.professional.jsonl.gz`
+
+## Official terms
+
+- Danish Food Composition Database (Frida): https://fcdb.fooddata.dk/
+- Frida API: https://fcdb.fooddata.dk/api
+- DOI: https://doi.org/10.11583/DTU.32312844
+- CC BY 4.0: https://creativecommons.org/licenses/by/4.0/

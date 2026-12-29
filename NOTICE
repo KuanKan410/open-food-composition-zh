@@ -4,8 +4,10 @@ NOTICE — Legal Attribution and Licence Information
 This repository contains food composition data translated into Simplified
 Chinese from four national reference databases, from the Japanese Standard
 Tables of Food Composition (MEXT), from the Korean Food Composition Database
-10.4 (RDA), from the Swiss Food Composition Database 7.1 (FSVO), and from
-the Canadian Nutrient File 2026 (Health Canada). Each
+10.4 (RDA), from the Swiss Food Composition Database 7.1 (FSVO), from the
+Canadian Nutrient File 2026 (Health Canada), and from the Danish Food
+Composition Database 6.1 / Frida (National Food Institute, Technical
+University of Denmark). Each
 underlying dataset remains governed by its source database's own licence.
 Users must comply with all applicable licence terms when redistributing or
 reusing this data.
@@ -131,6 +133,34 @@ Note: OGL-Canada permits copying, modification, publication, translation and
         This repository is not affiliated with or endorsed by Health Canada;
         brand and product names remain the property of their respective owners.
 Full licence: see CanadianNutrientFile（2026）/LICENSE
+
+--------------------------------------------------------------------
+9. Danish Food Composition Database 6.1 (Denmark)
+--------------------------------------------------------------------
+Source: The Danish Food Composition Database, version 6.1 (May 2026)
+        — Frida (1,390 foods; 137,763 nutrient values; 220 nutrient
+        (name, unit) pairs; API release 11)
+Publisher: National Food Institute, Technical University of Denmark
+        (DTU Fødevareinstituttet)
+Authors: Marija Langwagen, Jette Jakobsen and Anders Poulsen
+Licence: Data files — Creative Commons Attribution 4.0 International
+        (CC BY 4.0); documentation files © Technical University of
+        Denmark 2026 (not released under CC BY 4.0)
+DOI / landing page: https://doi.org/10.11583/DTU.32312844
+Official API: https://fcdb.fooddata.dk/api
+Official page: https://fcdb.fooddata.dk/
+Attribution (REQUIRED):
+  "Marija Langwagen, Jette Jakobsen and Anders Poulsen: The Danish Food Composition Database, version 6.1, May 2026, National Food Institute, Technical University of Denmark. https://doi.org/10.11583/DTU.32312844"
+Note: CC BY 4.0 permits sharing and adaptation (including commercial
+        use) subject to attribution, a link to the licence, an
+        indication of changes, and no implied endorsement. This
+        repository is not affiliated with, sponsored by, or endorsed
+        by DTU, the National Food Institute, or the authors; brand and
+        product names remain the property of their respective owners.
+        Original XLSX/ODS workbook and documentation PDF could not be
+        downloaded (DOI page returned 403); the Frida API release 11
+        snapshot is used and matches the pre-generated chunks exactly.
+Full licence: see DanishFoodCompositionDatabase（6.1）/LICENSE
 
 --------------------------------------------------------------------
 Compilation and Translation
