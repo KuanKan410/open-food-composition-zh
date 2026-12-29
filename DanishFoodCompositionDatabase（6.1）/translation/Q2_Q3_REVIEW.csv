@@ -1,0 +1,116 @@
+﻿food_id,source_database,name_language,food_name_original,food_name_zh,quality_grade,note
+208-FCDB-78,FCDB (Denmark),da,"Grisefedt, afsmeltet, Raffinol",猪油，熔炼，Raffinol,Q2,Raffinol 为品牌名，保留原文
+208-FCDB-90,FCDB (Denmark),da,"Salat, mayonnaise-, makrel-",鲭鱼蛋黄酱沙拉,Q2,"原文为截断复合形式「mayonnaise-, makrel-」，按英文参考意译"
+208-FCDB-95,FCDB (Denmark),da,Ylette naturel,Ylette，原味,Q2,Ylette 为丹麦低脂发酵乳制品（ymer 类），无通行中文名，保留原文
+208-FCDB-108,FCDB (Denmark),da,"Havarti, 30+",哈瓦蒂干酪，30+,Q2,Havarti 为丹麦干酪品种，音译哈瓦蒂并保留原文名
+208-FCDB-109,FCDB (Denmark),da,"Danbo, 45+",丹博干酪，45+,Q2,Danbo 为丹麦干酪品种，音译丹博并保留原文名
+208-FCDB-118,FCDB (Denmark),da,"Esrom, 45+",埃斯罗姆干酪，45+,Q2,Esrom 为丹麦干酪品种，音译埃斯罗姆并保留原文名
+208-FCDB-131,FCDB (Denmark),da,"Elbo, 40+",埃尔博干酪，40+,Q2,Elbo 为丹麦干酪品种，音译埃尔博并保留原文名
+208-FCDB-161,FCDB (Denmark),da,"Havarti, 45+",哈瓦蒂干酪，45+,Q2,Havarti 为丹麦干酪品种，音译哈瓦蒂并保留原文名
+208-FCDB-170,FCDB (Denmark),da,Ymer naturel,Ymer，原味,Q2,Ymer 为丹麦传统发酵乳制品，无通行中文名，保留原文
+208-FCDB-173,FCDB (Denmark),da,"Hvidvin, medium",白葡萄酒，中等,Q2,原文 medium 未说明干甜程度，暂按中等译
+208-FCDB-174,FCDB (Denmark),da,"Småkage, finsk brød",甜饼干，芬兰面包,Q2,finsk brød 为丹麦甜饼干品种，无通行中文名，直译芬兰面包
+208-FCDB-181,FCDB (Denmark),da,"Wienerbrød, spandauer",丹麦酥，方形,Q2,spandauer 为丹麦酥方形品种，按英文 square 意译
+208-FCDB-184,FCDB (Denmark),da,"Fynbo, 45+",菲英干酪，45+,Q2,Fynbo 为丹麦干酪品种（以菲英岛命名），音译菲英并保留原文名
+208-FCDB-203,FCDB (Denmark),da,"Maribo, 45+",马里博干酪，45+,Q2,Maribo 为丹麦干酪品种，音译马里博并保留原文名
+208-FCDB-204,FCDB (Denmark),da,"Sennep, brun, færdiglavet",芥末，棕色，预制,Q2,færdiglavet 按参考译作预制（锁定示例）
+208-FCDB-208,FCDB (Denmark),da,"Millionbøf, uspec.",肉末肉汁，未指定,Q2,millionbøf 为丹麦肉末肉汁菜，无通行中文名，按英文参考意译
+208-FCDB-209,FCDB (Denmark),da,"Samsø, 45+",萨姆索干酪，45+,Q2,Samsø 为丹麦干酪品种（以萨姆索岛命名），音译萨姆索并保留原文名
+208-FCDB-212,FCDB (Denmark),da,"Sherry, medium",雪莉酒，中等,Q2,原文 medium 未说明干甜程度，暂按中等译
+208-FCDB-221,FCDB (Denmark),da,"Sveske, rå",西梅，生的,Q2,Sveske 指李子干/西梅，原文又标 rå（生的），照原文译
+208-FCDB-229,FCDB (Denmark),da,Campari,金巴利,Q2,Campari 为意大利苦味利口酒品牌，音译金巴利
+208-FCDB-230,FCDB (Denmark),da,Tebirkes,罂粟籽丹麦酥,Q2,Tebirkes 为丹麦传统罂粟籽酥点，无通行中文名，意译
+208-FCDB-240,FCDB (Denmark),da,"Bitter, Gammel Dansk Bitter Dram",苦味酒，Gammel Dansk Bitter Dram,Q2,Gammel Dansk 为丹麦苦味酒品牌，保留原文
+208-FCDB-248,FCDB (Denmark),da,"Svenbo, 45+",斯文博干酪，45+,Q2,Svenbo 为丹麦干酪品种，音译斯文博并保留原文名
+208-FCDB-260,FCDB (Denmark),da,"Bitter, krabask bitter",苦味酒，Krabask Bitter,Q2,Krabask Bitter 为丹麦苦味酒品牌，保留原文
+208-FCDB-263,FCDB (Denmark),da,"Morgenmadsprodukt, Rice Krispies",早餐谷物，Rice Krispies,Q2,Rice Krispies 为品牌早餐谷物名，保留原文
+208-FCDB-270,FCDB (Denmark),da,"Esrom, 60+",埃斯罗姆干酪，60+,Q2,Esrom 为丹麦干酪品种，音译埃斯罗姆并保留原文名
+208-FCDB-279,FCDB (Denmark),da,"Wienerbrød, kanelsnegl",丹麦酥，肉桂卷,Q2,kanelsnegl 为丹麦酥肉桂卷品种，按英文 cinnamon roll 意译
+208-FCDB-281,FCDB (Denmark),da,"Skærekage, formkage, uspec.",蛋糕，模制蛋糕，未指定,Q2,formkage 为丹麦模烤蛋糕，无通行中文名，按字面意译
+208-FCDB-291,FCDB (Denmark),da,"Havarti, 60+",哈瓦蒂干酪，60+,Q2,Havarti 为丹麦干酪品种，音译哈瓦蒂并保留原文名
+208-FCDB-301,FCDB (Denmark),da,"Pølse, tepølse",香肠，茶香肠,Q2,tepølse 即德式茶肠（Teewurst），无通行中文名，按英文参考意译
+208-FCDB-320,FCDB (Denmark),da,"Småkage, vanillekranse",甜饼干，香草花环,Q2,vanillekranse 为丹麦香草花环饼干，无通行中文名，意译
+208-FCDB-330,FCDB (Denmark),da,"Flødeboller, skumboller",丹麦奶油泡球,Q2,flødeboller 为丹麦巧克力涂层蛋白糖泡点心，无通行中文名，意译
+208-FCDB-343,FCDB (Denmark),da,"Wienerbrød, kringle/stang",丹麦酥，环形酥/条状酥,Q2,kringle/stang 为丹麦酥不同造型（环形/条状），无通行中文名，意译
+208-FCDB-351,FCDB (Denmark),da,"Tørkage, linse",干点心，linse,Q2,linse 为丹麦透镜形小酥点，无通行中文名，保留原文
+208-FCDB-356,FCDB (Denmark),da,"Wienerbrød, julekage",丹麦酥，圣诞蛋糕,Q2,julekage 为丹麦圣诞酥点，按英文 christmas cake 意译
+208-FCDB-392,FCDB (Denmark),da,"Wienerbrød, smørkrans",丹麦酥，黄油环,Q2,smørkrans 为丹麦酥黄油环品种，按英文 butter ring 意译
+208-FCDB-398,FCDB (Denmark),da,"Forloren skildpadde, uspec.",仿龟肉炖菜，未指定,Q2,forloren skildpadde 为丹麦仿龟肉炖菜，无通行中文名，按英文参考意译
+208-FCDB-416,FCDB (Denmark),da,"Bitter, jägermeister",苦味酒，Jägermeister,Q2,Jägermeister 为德国草药利口酒品牌（中文常称野格），保留原文
+208-FCDB-426,FCDB (Denmark),da,Krydder,Krydder（小麦面包干）,Q2,Krydder 为丹麦小麦面包干（wheat rusk），无通行中文名，保留原名并意译
+208-FCDB-427,FCDB (Denmark),da,Tvebakker,Tvebakker（双烤面包干）,Q2,Tvebakker 为丹麦双烤面包干（wheat rusk），无通行中文名，保留原名并意译
+208-FCDB-433,FCDB (Denmark),da,"Sennep, gul, færdiglavet",芥末，黄色，预制,Q2,færdiglavet 按参考译作预制，与锁定的棕色芥末同类处理
+208-FCDB-462,FCDB (Denmark),da,"Bondebrød, industrifremstillet",农夫面包，工业化生产,Q2,bondebrød 为丹麦农夫面包，无通行中文名，直译农夫面包
+208-FCDB-575,FCDB (Denmark),da,"Sperling, kød, rå",挪威小鳕，肉，生的,Q2,sperling 即 Norway pout（Trisopterus esmarkii），无通行中文名，按英文参考意译
+208-FCDB-577,FCDB (Denmark),da,"Tørkage, mazariner",干点心，mazariner,Q2,mazariner 为丹麦杏仁塔点心，无通行中文名，保留原文
+208-FCDB-588,FCDB (Denmark),da,"Skærekage, mazarinkage",蛋糕，马扎林蛋糕,Q2,mazarinkage 为丹麦杏仁蛋糕（mazarin），无通行中文名，音译马扎林并保留原名
+208-FCDB-593,FCDB (Denmark),da,"Kakifrugt (Sharon), rå",柿子（Sharon），生的,Q2,Sharon（沙伦柿）为柿子商品名，保留原文
+208-FCDB-667,FCDB (Denmark),da,Surbrød,酸面包,Q2,surbrød 为丹麦酸味黑麦小麦面包，无通行中文名，直译酸面包
+208-FCDB-668,FCDB (Denmark),da,"Æg, høne, langæg, kogt, dybfrost",鸡蛋，母鸡，长蛋，水煮，冷冻,Q2,langæg 为丹麦长条成型蛋制品，无通行中文名，直译长蛋
+208-FCDB-676,FCDB (Denmark),da,Sigtebrød,过筛面包,Q2,sigtebrød 为丹麦过筛小麦粉白面包，无通行中文名，意译
+208-FCDB-694,FCDB (Denmark),da,"Bækforel, rå",溪鳟，生的,Q2,bækforel 学名 Salmo trutta fario（褐鳟/溪鳟），英文参考作 Charr，无单一通行中文名
+208-FCDB-731,FCDB (Denmark),da,"Flødeskumskage, kartoffelkage",奶油蛋糕，马铃薯蛋糕,Q2,kartoffelkage 为丹麦传统糕点（外覆杏仁膏与可可，形似马铃薯），无通行中文名，直译
+208-FCDB-744,FCDB (Denmark),da,"Tørkage, napoleonshatte",干点心，拿破仑帽,Q2,napoleonshat 为丹麦传统杏仁膏糕点（形似拿破仑帽），无通行中文名，直译
+208-FCDB-749,FCDB (Denmark),da,"Hamburgerryg, røget",猪里脊（hamburgerryg），熏制,Q2,hamburgerryg 为丹麦式腌制熏猪里脊，无通行中文名，保留原名
+208-FCDB-750,FCDB (Denmark),da,"Hamburgerryg, kogt",猪里脊（hamburgerryg），水煮,Q2,hamburgerryg 为丹麦式腌制猪里脊，无通行中文名，保留原名
+208-FCDB-819,FCDB (Denmark),da,"Oksekød, klump uden kappe, rå",牛肉，厚腹肉（上后腿肉），去盖，生的,Q2,okseklump 为丹麦牛肉分割部位（英文 thick flank/top rump），中文无统一对应名称
+208-FCDB-823,FCDB (Denmark),da,"Morgenmadsprodukt, Guldkorn",早餐谷物，Guldkorn,Q2,Guldkorn 为丹麦早餐谷物产品名，保留原文
+208-FCDB-827,FCDB (Denmark),da,"Flødeskumskage, walesbolle/-kringle",奶油蛋糕，walesbolle/-kringle,Q2,walesbolle/-kringle 为丹麦奶油点心名，无通行中文名，保留原文
+208-FCDB-836,FCDB (Denmark),da,"Hvedebrød, trekornsbrød",小麦面包，三谷面包,Q2,trekornsbrød 直译三谷面包；英文参考作 with whole kernels，含义存疑
+208-FCDB-837,FCDB (Denmark),da,"Bondebrød med fedtrige frø, industrifremstillet",农夫面包，含高脂籽，工业化生产,Q2,bondebrød 为丹麦乡村面包（含小麦粉的黑麦面包），无通行中文名，直译农夫面包
+208-FCDB-847,FCDB (Denmark),da,"Bøfsandwich med salat og dressing, fastfood",牛肉三明治配沙拉和酱汁，快餐,Q2,bøfsandwich 为丹麦牛肉三明治快餐，无通行中文名，意译
+208-FCDB-871,FCDB (Denmark),da,"Oksekød, højrebsfilet, afpudset, rå",牛肉，西冷（striploin），修整，生的,Q2,højrebsfilet 英文作 striploin（西冷/外脊），与 tyndstegsfilet 区分
+208-FCDB-975,FCDB (Denmark),da,Gaffelbidder,腌渍鲱鱼块，罐头,Q2,gaffelbidder 为丹麦腌渍鲱鱼块（罐头），无通行中文名，意译
+208-FCDB-980,FCDB (Denmark),da,"Oksekød, tykbov (marvpibebov), rå",牛肉，厚肩肉（marvpibebov），生的,Q2,"tykbov 为牛肩肉腹侧部位（英文 shoulder, ventral part）；marvpibebov 为丹麦分割名，保留原文"
+208-FCDB-982,FCDB (Denmark),da,"Medisterpølse, rå",丹麦肉肠（medisterpølse），生的,Q2,medisterpølse 为丹麦传统猪肉香肠，无通行中文名，保留原名
+208-FCDB-1025,FCDB (Denmark),da,"Kødrand, dybfrost",肉末肉糕（kødrand），冷冻,Q2,kødrand 为丹麦传统肉末肉糕（加面粉和鸡蛋水煮成环形），无通行中文名，意译
+208-FCDB-1045,FCDB (Denmark),da,"Flødeskumskage, gåsebryst",奶油蛋糕，鹅胸糕,Q2,gåsebryst 为丹麦传统糕点（含果酱、覆杏仁膏），直译鹅胸，无通行中文名
+208-FCDB-1060,FCDB (Denmark),da,"Bayonneskinke, udbenet",巴约纳火腿，去骨,Q2,Bayonne 指法国巴约纳式火腿（Bayonne ham），通行音译
+208-FCDB-1066,FCDB (Denmark),da,"Minimælk, 0.5 % fedt",低脂牛奶（minimælk），0.5 % 脂肪,Q2,Minimælk 为丹麦 0.5 % 低脂牛奶品名，译作低脂牛奶并附原名
+208-FCDB-1071,FCDB (Denmark),da,"Flødeskumskage, medalje",奶油蛋糕，奖章酥饼,Q2,medalje 为丹麦巧克力涂层酥饼糕点（形似奖章），无通行中文名，意译
+208-FCDB-1083,FCDB (Denmark),da,"Tørkage, kransekage",干点心，花环蛋糕（kransekage）,Q2,kransekage 为丹麦传统杏仁膏花环蛋糕，无通行中文名，译作花环蛋糕并附原名
+208-FCDB-1104,FCDB (Denmark),da,"Malakoffpølse, pålæg",马拉科夫香肠，冷切,Q2,malakoffpølse 为以马拉科夫命名的猪肉香肠，音译
+208-FCDB-1122,FCDB (Denmark),da,"Kiks til ost, Cream Crackers",奶酪饼干，Cream Crackers,Q2,Cream Crackers 为苏打饼干产品名，保留原文
+208-FCDB-1126,FCDB (Denmark),da,"Morgenmadsprodukt, Havrefras",早餐谷物，Havrefras,Q2,Havrefras 为燕麦早餐谷物产品名，保留原文
+208-FCDB-1128,FCDB (Denmark),da,"Pølse, cervelatpølse, pålæg",香肠，塞维拉特香肠，冷切,Q2,cervelatpølse 即塞维拉特香肠（cervelat/saveloy 型），音译
+208-FCDB-1135,FCDB (Denmark),da,Vekao,Vekao,Q2,Vekao 为丹麦可可/巧克力涂抹脂产品名（英文作 Vecao），保留原文
+208-FCDB-1136,FCDB (Denmark),da,"Medisterpølse, røget",丹麦肉肠（medisterpølse），熏制,Q2,medisterpølse 为丹麦传统猪肉香肠，无通行中文名，保留原名
+208-FCDB-1138,FCDB (Denmark),da,"Sandwich med skinke og ost, toasted, fastfood (Parisertoast)",火腿奶酪三明治，烤制，快餐（Parisertoast）,Q2,Parisertoast 为丹麦烤火腿奶酪三明治习称，保留原文
+208-FCDB-1161,FCDB (Denmark),da,"Pølse, bratwurst, thüringer",香肠，图林根布拉特香肠,Q2,bratwurst 音译布拉特香肠；thüringer 即图林根风味
+208-FCDB-1188,FCDB (Denmark),da,"Bækforel, filet, røget",溪鳟，鱼柳，熏制,Q2,bækforel 学名 Salmo trutta fario（褐鳟/溪鳟），英文参考作 Charr，无单一通行中文名
+208-FCDB-1203,FCDB (Denmark),da,"Danbo, 20+",丹博干酪，20+,Q2,Danbo 为丹麦干酪品种，音译丹博并保留原文名
+208-FCDB-1207,FCDB (Denmark),da,"Gærekstrakt, marmite",酵母提取物，Marmite,Q2,Marmite 为英国酵母提取物涂抹酱品牌名，保留原文
+208-FCDB-1224,FCDB (Denmark),da,Kammerjunkere,甜饼干（kammerjunkere）,Q2,kammerjunkere 为丹麦传统双烤小脆饼（常配酸奶食用），无通行中文名，保留原名
+208-FCDB-1259,FCDB (Denmark),da,"Danbo, 30+",丹博干酪，30+,Q2,Danbo 为丹麦干酪品种，音译丹博并保留原文名
+208-FCDB-1288,FCDB (Denmark),da,"Maribo, 30+",马里博干酪，30+,Q2,Maribo 为丹麦奶酪名（源自地名），音译作马里博干酪
+208-FCDB-1291,FCDB (Denmark),da,"A38, acidophilus tykmælk af sødmælk, 3,5% fedt",A38，嗜酸菌浓酸奶，全脂牛奶，3.5% 脂肪,Q2,"A38 为丹麦嗜酸菌乳产品名，保留原文；tykmælk 译作浓酸奶；原文 3,5% 记为 3.5%"
+208-FCDB-1315,FCDB (Denmark),da,"Lammekød, slag, råt",羊肉，胁腹，生的,Q2,slag 含义较泛，据英文参考 flank 译作胁腹
+208-FCDB-1318,FCDB (Denmark),da,"Samsø, 30+",萨姆索干酪，30+,Q2,Samsø 为丹麦奶酪名（源自岛名），音译作萨姆索干酪
+208-FCDB-1334,FCDB (Denmark),da,Theboller o.l. (bløddejsboller),茶点小圆面包等（软面团小圆面包）,Q2,Theboller 为丹麦茶点甜面包，o.l. 意为「等」
+208-FCDB-1406,FCDB (Denmark),da,"Melboller, dybfrost",面丸，冷冻,Q2,Melboller 为丹麦汤用面丸（面粉丸），按描述译作面丸
+208-FCDB-1570,FCDB (Denmark),da,"Hvid hvede, melmix",白小麦，混合粉,Q2,melmix 指混合粉（预拌粉）
+208-FCDB-1576,FCDB (Denmark),da,"Småkage, brunkage, industrifremstillet",甜饼干，棕饼干，工业化生产,Q2,brunkage 为丹麦传统棕色香料饼干，无通行中文名，译作棕饼干
+208-FCDB-1577,FCDB (Denmark),da,"Småkage, pebernød, industrifremstillet",甜饼干，胡椒小圆饼干（pebernød），工业化生产,Q2,pebernød 为丹麦传统圣诞小圆香料饼干，无通行中文名，译作胡椒小圆饼干并附原名
+208-FCDB-1578,FCDB (Denmark),da,"Småkage, klejne, industrifremstillet",甜饼干，油炸脆片（klejne），工业化生产,Q2,klejne 为丹麦/北欧传统油炸脆片，无通行中文名，译作油炸脆片并附原名
+208-FCDB-1581,FCDB (Denmark),da,"Kage, trøffelprodukt / koldprodukt, industrifremstillet",蛋糕，松露状制品/冷制制品，工业化生产,Q2,trøffelprodukt 指巧克力松露状制品，koldprodukt 指不经烘烤的冷制制品
+208-FCDB-1582,FCDB (Denmark),da,"Kransekage, industrifremstillet",花环蛋糕（kransekage），工业化生产,Q2,kransekage 为丹麦传统杏仁花环蛋糕，无通行中文名，译作花环蛋糕并附原名
+208-FCDB-1636,FCDB (Denmark),da,"Pitasandwich med falafel, salat og dressing, fastfood",皮塔三明治，油炸鹰嘴豆丸子（falafel），生菜和沙拉酱，快餐,Q2,falafel 为中东油炸鹰嘴豆丸子，按描述意译并附原名
+208-FCDB-1638,FCDB (Denmark),da,"Dürumrulle med kebab, salat og dressing, fastfood",杜兰卷饼，烤肉串，生菜和沙拉酱，快餐,Q2,Dürüm 即土耳其薄饼卷（dürüm），音译杜兰并译作卷饼
+208-FCDB-1642,FCDB (Denmark),da,"Pølsemix med pommes frites, fastfood",香肠混合，炸薯条，快餐,Q2,Pølsemix 为丹麦快餐组合（香肠配炸薯条），按描述译作香肠混合
+208-FCDB-1643,FCDB (Denmark),da,"Kebabmix med pommes frites, friturestegt, fastfood",烤肉串混合，炸薯条，油炸，快餐,Q2,Kebabmix 为丹麦快餐组合（烤肉配炸薯条），按描述译作烤肉串混合
+208-FCDB-1655,FCDB (Denmark),da,"Laks, atlantisk, opdræt, gravad",大西洋鲑，养殖，腌渍（gravad）,Q2,gravad 为北欧糖盐腌渍鱼法（gravlaks），保留原名并注译
+208-FCDB-1656,FCDB (Denmark),da,"Skrubbe, filet, paneret, rå, dybfrost",川鲽，鱼柳，裹面包屑，生的，冷冻,Q2,skrubbe 为欧洲川鲽（European flounder），译作川鲽以别于欧鲽（rødspætte）
+208-FCDB-1682,FCDB (Denmark),da,Koldskål,酪乳冷甜汤（koldskål）,Q2,Koldskål 为丹麦夏季酪乳冷甜汤，无通行中文名，译作酪乳冷甜汤并附原名
+208-FCDB-1756,FCDB (Denmark),da,"Kalvekød, tyndstegsfilet, rå",小牛肉，薄切里脊，生的,Q2,tyndstegsfilet 为丹麦分割部位名，词形对应厚切里脊（tykstegsfilet），译作薄切里脊；英文参考 shortloin
+208-FCDB-1766,FCDB (Denmark),da,"A38, acidophilus tykmælk af letmælk, 1,5% fedt",A38，嗜酸菌浓酸奶，低脂牛奶，1.5% 脂肪,Q2,"A38 为丹麦产品名，保留原文；tykmælk 译作浓酸奶；原文 1,5% 记为 1.5%"
+208-FCDB-1767,FCDB (Denmark),da,"A38, acidophilus tykmælk af minimælk, 0,5% fedt",A38，嗜酸菌浓酸奶，低脂牛奶（minimælk），0.5% 脂肪,Q2,"A38 为丹麦产品名，保留原文；minimælk 指 0.5% 脂肪低脂牛奶，译作低脂牛奶并附原名；原文 0,5% 记为 0.5%"
+208-FCDB-1805,FCDB (Denmark),da,"Linser, beluga, tørrede, rå",贝卢加扁豆，干制，生的,Q2,beluga 为扁豆品种名（黑扁豆，形似鱼子酱），音译贝卢加
+208-FCDB-1839,FCDB (Denmark),da,"Rodfrugtfritter, dybfrost",根茎蔬菜薯条，冷冻,Q2,fritter 按薯条状切条理解（英文参考作 fritters）
+208-FCDB-1861,FCDB (Denmark),da,"Lollandske rosiner (beige-brun ært), tørret",洛兰葡萄干（米棕色豌豆），干制,Q2,Lollandske rosiner 为丹麦洛兰岛传统豌豆（beige-brun ært）的俗称，实为豌豆而非葡萄干，直译并注原义
+208-FCDB-1879,FCDB (Denmark),da,"Frugtnektar, tilsat sukker",果汁饮料（nectar），添加糖,Q2,frugtnektar 即果汁饮料（nectar），按成分译作果汁饮料
+208-FCDB-1880,FCDB (Denmark),da,"Frugtnektar, tilsat kunstig sødestof",果汁饮料（nectar），添加人工甜味剂,Q2,frugtnektar 即果汁饮料（nectar），按成分译作果汁饮料
+208-FCDB-1911,FCDB (Denmark),da,"Mørk hvidtøl, 1-2 % alk. vol.",深色麦芽啤酒（hvidtøl），1-2 % alk. vol.,Q2,hvidtøl 为丹麦传统低度麦芽啤酒（white beer），无通行中文名，保留原名
+208-FCDB-1917,FCDB (Denmark),da,"Julebryg, 5-6% alk. vol.",圣诞啤酒（julebryg），5-6% alk. vol.,Q2,julebryg 为丹麦圣诞季啤酒，无通行中文名，译作圣诞啤酒并附原名
+208-FCDB-1968,FCDB (Denmark),da,Remoulade,雷莫拉酱,Q2,Remoulade 为蛋黄酱类调味酱（含酸黄瓜等），音译雷莫拉酱
+208-FCDB-1969,FCDB (Denmark),da,"Remoulade, fedtreduceret",雷莫拉酱，减脂,Q2,Remoulade 为蛋黄酱类调味酱（含酸黄瓜等），音译雷莫拉酱
+208-FCDB-2392,FCDB (Denmark),da,"Tomatsuppe, køl",番茄汤，冷藏,Q2,原文 køl 疑为 kølet（冷藏/冷却）之略写
