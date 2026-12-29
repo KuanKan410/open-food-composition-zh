@@ -11,7 +11,7 @@
 - **韩国国家标准食品成分 DB 10.4**：농촌진흥청（RDA）《국가표준식품성분 DB 10.4》，
   收录 131 个营养列（含食盐当量，排除废弃率）。
 - **瑞士食品成分数据库（Swiss Food Composition Database 7.1）**：瑞士联邦食品安全与兽医局（Federal Food Safety and Veterinary Office, FSVO）发布的 V 7.1（01.07.2026）英文工作簿（官方入口见 [naehrwertdaten.ch](https://naehrwertdaten.ch/en/)），收录 Generic Foods 1,216 条与 Branded foods 30 条（26 条矿泉水、4 条酒精饮料），共 1,246 条食物、45 个营养列。
-- **加拿大营养文件（Canadian Nutrient File 2026）**：加拿大卫生部（Health Canada / Santé Canada）发布的 CNF 2026（官方数据集页见 [open.canada.ca](https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109)），收录 5,993 条食物、565,409 行营养值、172 个 `(nutrient_name, unit)` 组合；Open Government Licence – Canada（OGL-Canada），署名要求见 `CanadianNutrientFile（2026）/LICENSE`。
+- **加拿大营养文件（Canadian Nutrient File 2026）**：加拿大卫生部（Health Canada / Santé Canada）发布的 CNF 2026（`source_database=CNF (Canada)`；官方数据集页见 [open.canada.ca](https://open.canada.ca/data/en/dataset/1b6139bd-ed7e-4043-bc28-ff00e10f3109)），收录 5,993 条食物、565,409 行营养值、172 个 `(nutrient_name, unit)` 组合；Open Government Licence – Canada（OGL-Canada），署名要求见 `CanadianNutrientFile（2026）/LICENSE`。
 
 八个来源统一整理为相同的 `foods.csv` + `food_nutrients.csv` 长表 schema（每 100 g 可食部），
 并在各库 `translation/` 下提供简体中文翻译、`quality_grade` 质量分级与 `note` 复核注释；
@@ -138,22 +138,9 @@
 
 ## 翻译方法
 
-术语层锁定 → 切块（500 条/块）→ 子 agent 逐块翻译 → 合并 → 重复名三分类复核 →
-跨块短语审计 → 不变量测试。翻译仅改动 `food_name_zh`、`nutrient_name_zh`、`unit_zh`
-及 `quality_grade`/`note` 列，`food_id`、`amount_per_100g` 等元数据逐字节保留。
+整体思路：先锁定术语和格式，再把食物名切块并行翻译（只填 `food_name_zh`、`quality_grade`、`note`），合并后做重名、状态词与短语一致性审计，复核 Q2/Q3，最后通过不变量测试和构建校验。翻译过程不改 `food_id`、英文原名和营养数值等元数据。能确定规范中文名的记 Q1；需保留原文、音译、描述性译名、品牌或存疑的记 Q2 并附 `note`；无法确定的记 Q3。
 
-日本食品標準成分表（八訂）沿用同样流程完成食物名翻译：2,538 条按 6 块（每块 423 条）切块翻译后合并；
-`food_id` 规则为 `392-MEXT-<食品番号>`（`source_database=MEXT (Japan)`、`countries=JP`、`name_language=ja`）；
-跨块短语审计已检查「生 / ゆで / 焼き」等状态词译法（主译法分别为 生的 / 水煮 / 烤制）。
-Q2 43 条复核：5 条有可靠中文规范名的物种条目（两型豆×2、怒平鲉、羽鼬䲁、银鰤鲳）提升为 Q1，其余 38 条保持 Q2（含 11 条暂无通行中文名、保留原文或采用描述性译法的日本地方食品，以及 3 条原表含 `カラダ` 的疑似笔误条目）；明细见本地审计文件（不入库，`.gitignore`）。
-营养素表以源表 `表全体` 的 53 个营养成分列为基线（不含 `REFUSE`；43 个映射到 FIHD 既有词汇、10 个为 JP 新增词汇），并按食品番号并入 5 张每 100 g 基准的分表（`_04` 氨基酸第1表、`_09` 脂肪酸第1表、`_13` 炭水化物本表、`_14` 食物繊維別表1、`_15` 有機酸別表2），最终 253,360 行、171 个 (营养素, 单位) 组合（119 个使用四库共享词名、52 个 JP 独有：22 个已确认、30 个暂定）；`_05`–`_07`（按 g 基准氮/蛋白质）与 `_10`–`_11`（按 100 g 脂肪酸 / 1 g 脂质基准）因基准不同未并入。括号推定值保留数值、`Tr` 按 0、`-` / `*` 记为缺失；`_14` 的 `FIBTG` 与主表 `Fiber, total dietary` 有 184/1451 个食物数值不同，保留主表值；详见 `translation/audit/qa_report.md` §9。
-已修订 3 组译名同名冲突：猪/羊「ロース」统一译「外脊」（与「ヒレ」里脊区分），にんじん「根 皮」译「根皮」（与「皮つき」带皮区分）；修订后 `food_name_zh` 无同名冲突。
-
-韩国食品标准成分表（10.4）沿用同一流程：3,366 条按 7 块（481×6 + 480）串行翻译后合并；`food_id` 规则为 `410-RDA-<DB10.4 색인>`（`source_database=RDA (Korea)`、`countries=KR`、`name_language=ko`）；术语锁定「생것→生的、말린것→干制、삶은것→水煮、데친것→焯水、구운것→烤制、찐것→蒸制、볶은것→炒制、튀긴것→油炸」及 등심→外脊 / 안심→里脊 等部位词，跨块短语审计一致；Q2 691 条复核：688 条维持 Q2（韩国品种名、肉类细分部位、无通行中文名的鱼类与地方食品等保留原文并附依据），410-RDA-925（瓜木）、410-RDA-3347（水正果）、410-RDA-2964（米露/食醯）3 条经核实规范中文名后升为 Q1；合并后 `food_name_zh` 同名冲突 0。营养素表基于主表 `국가표준식품성분 Database 10.4` 的 131 个营养列（列 5–135，`폐기율` 列 136 排除；`식염상당량` 列为 `Salt equivalent||G`），映射到共享词表：114 对共享、7 对复用 JP-only、10 对 KR-only（5 confirmed / 5 provisional），共 307,785 行、131 个 (营养素, 单位) 组合；括号推定值保留数值、`Tr`/`(Tr)` 按 0、`-` 缺失不输出、`(6,229)` 千分位去逗号、浮点噪声规范化；氨基酸与个别脂肪酸按 `mg→g`（÷1000）精确换算，单位仅用 G/MG/UG/KCAL；`nutrient_count` 已回填（6–131，均值 91.44）。
-
-瑞士食品成分数据库（7.1）沿用同一流程并基于英文工作簿：1,246 条按 3 块（416 + 415 + 415）翻译后合并，覆盖 Generic Foods（1,216 条）与 Branded foods（30 条：26 条矿泉水、4 条酒精饮料）；`food_id` 规则为 `756-FSVO-G<ID>`（Generic）/ `756-FSVO-B<ID>`（Branded），`source_database=FSVO (Switzerland)`、`countries=CH`、`name_language=en`、`publication_date=2026-07-01`、`food_category_id` 留空；术语锁定「raw→生的、steamed→蒸制、baked→烘焙、roasted→烤制、fried→油炸（煎制语境译「煎制」）」等状态词，Branded 品牌名保留原文或通行音译并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 139 条（Q3 0）中提升 25 条至 Q1（24 条 `promote_Q1` + 1 条 `fix_translation_promote_Q1`）、初版改译 6 条（含升 Q1 的 G1053），另统一 1 条 Q1→Q2（Nutella，台账共 140 条），最终 Q1=1,131 / Q2=115 / Q3=0；明细见本地审计文件（不入库，`.gitignore`）。营养素表基于工作簿 45 个营养列映射为 45 个 (营养素, 单位) 对（39 个共享四库词、4 个复用 JP-only、2 个 CH-only 新词），共 54,603 行（Generic 53,575 + Branded 1,028）；`tr.` 与 `<x` 记 `0`、`n.d.`/空/`-` 缺失不输出，估算与计算值均保留且按 FIHD 原 schema 不增加 `Derivation`/`Source` 列，`nutrient_count` 已回填（8–45，均值 43.82）、仅 ID 1539 的 `Matrix unit` 为空按 100 g 可食部处理；详见 `SOURCE.md` 与本地 `translation/audit/qa_report.md`。
-
-加拿大营养文件（CNF 2026）沿用同一流程并基于英文 CSV 关系表：5,993 条按 12 块（500×5 + 499×7）翻译后合并；`food_id` 规则为 `124-CNF-<Food_Code>`，`source_database=CNF (Canada)`、`countries=CA`、`name_language=en`、`publication_date=2026-05-14`（官方 Open Canada 元数据 `date_published`）、`food_category_id` 留空；术语锁定「raw→生的、cooked→熟制、roasted→烤制、baked→烘焙、broiled→炙烤、fried→油炸、pan-fried→煎制、braised→炖制、stewed→炖煮、simmered→文火炖煮、boiled→水煮、steamed→蒸制」等状态词，`Indigenous` 统一译「原住民」，品牌/商品名保留原文并记 Q2，合并后 `food_name_zh` 同名冲突 0。Q2 复核从初始 516 条（Q3 0）中提升 2 条至 Q1（`promote_Q1`）、补录 9 条 Q1→Q2（`reclassify_Q2`，与同库同类条目统一口径），最终 Q1=5,470 / Q2=523 / Q3=0，台账共 525 条；明细见本地审计文件（不入库，`.gitignore`）。营养素表由 `Food_Name.csv` / `Nutrient_Amount.csv` 按 `(Food_Code, Nutrient_Code)` 连接为 565,409 行、172 个 (营养素, 单位) 对（150 个共享既有词表、22 个 CNF-only：3 confirmed / 19 provisional；`Nutrient_Code=329` 源表 0 行不纳入）；每 100 g 可食部原值精确规范为十进制（无浮点舍入/缩放/插值），2026 快照无缺失或非数值单元格，源 `STD_Error`/`Observations`/`Measure_*` 等元数据不进入 FIHD 核心 schema；`nutrient_count` 已回填（14–162，均值 94.34）；详见 `CanadianNutrientFile（2026）/SOURCE.md` 与本地 `translation/audit/qa_report.md`。
+营养素按源表词表统一映射到 FIHD 的名称和单位，单位换算、缺失值和异常值处理在映射表与构建脚本中显式记录。各库的术语、解析细节、Q2/Q3 复核和已知限制见对应 `SOURCE.md`、`LICENSE` 及本地 `translation/audit/qa_report.md`。
 
 ## Q2 / Q3 复核清单
 
