@@ -26,3 +26,10 @@
 - 3 个切片：`chunks/DK-chunk-01..03.csv`，行数 `464 + 463 + 463 = 1,390`；UTF-8 BOM + CRLF。
 - 列：`seq,food_id,source_row,source_id,food_name_da,food_name_en,danish_synonyms,english_synonyms,food_group_en,parent_food_group_en,scientific_name,food_name_zh,quality_grade,note`
 - 译文三列留空；`chunks/out/` 预留；`chunks/MANIFEST.json`；校验：`CHECKSUMS.sha256`。
+
+
+## 本地翻译模型试点（2026-12-30）
+
+- 本地 Hy-MT2-1.8B 只按 `food_name_en` 生成草稿（官方语言列表不含丹麦语）；草稿存 `translation/mt_drafts/`，不直接写 `chunks/out/`。
+- `DK-chunk-01`（464 条）已完成试点：模型 61.57 s、覆盖 100%；原始草稿术语违规 35.6%、重名 9 组；Agent 校订后 `chunks/out/DK-chunk-01.csv` 通过结构校验，Q1=429 / Q2=35 / Q3=0，0 术语违规、0 重名、0 半角标点；420/464 行（90.5%）被改写。
+- 草稿只作初稿，Agent 必须对照 `food_name_da` 逐条校订并填写 Q1/Q2/Q3/note。工具与约束见 `scripts/local_mt/README.md`、`sources/DK/TERMINOLOGY.md` 与更新后的计划任务 2。

@@ -266,3 +266,14 @@ node scripts/ch/verify_dataset.js
 - 合并：`node scripts/merge_food_chunks.js CA` → `sources/CA/translation/foods_zh.csv`（并复制到 `repo/CanadianNutrientFile（2026）/translation/foods_zh.csv`，由构建脚本回填 `nutrient_count`/`publication_date`）。
 - 审计：`node scripts/ca/audit_food_names.js`（生成 `phrase_consistency.csv` 与 `Q2_REVIEW.csv`），复核记录写入 `Q2_REVIEW_RESOLVED.csv`；任何改译回写对应 `chunks/out` 后重新合并。
 - 最终校验：`node --test scripts/ca/tests/*.test.js`、`node scripts/ca/verify_dataset.js`。
+
+---
+
+## 9. 本地翻译模型（Hy-MT2-1.8B）草稿 + Agent 校订（2026-12-30 试点通过）
+
+- 模型位置与使用：`F:/Models/Hy-MT2-1.8B`（`F:/Models/README.md`）；本地批量工具与命令见 `scripts/local_mt/README.md`。模型为 Apache-2.0、离线，加载一次约 4 秒、占用约 3.4 GiB 显存。
+- **语言限制**：官方 33 种语言不含丹麦语（da）、芬兰语（fi）、挪威语（nb）、瑞典语（sv）；直接翻译这些语言会严重误译。因此 DK/FI/NO/SE 的模型输入统一使用切片中的英文参考列 `food_name_en`（四库覆盖率 100%）；`food_name_da/fi/nb/sv`、同义词、组名、学名仍作为 Agent 校订依据，最终 `food_name` 仍取本地语言原名列。NL 计划取得数据后若有英文列优先用英文，否则用荷兰语列（nl 在支持列表内，但仍需校订）。
+- **批量工具**：`scripts/local_mt/prepare_requests.js`（切片→请求 JSONL）、`scripts/local_mt/hy_mt2_batch.py`（单模型进程批量翻译、贪心解码、可 `--resume`）、`scripts/local_mt/apply_drafts.js`（生成带草稿的 `draft.csv` 与统计，保护列不变）。**同一时间只启动一个批量进程**，不要 12 个会话各自调用 `translate.cmd`（每次都要重新加载模型）。
+- **草稿不是最终译文**：模型只输出纯文本 `food_name_zh`，不产出 `quality_grade`、`note`，也不保证术语、全角标点、重名、品牌保留或语义准确。草稿保留在 `sources/<SRC>/translation/mt_drafts/`；Agent 按 `TERMINOLOGY.md` 逐条校订后再写入 `chunks/out/`，并判断 Q1/Q2/Q3/note。
+- **DK-chunk-01 试点（464 条）**：模型 61.57 s（0.133 s/条）、覆盖 100%；原始草稿锁定术语违规 165/464（35.6%）、草稿重名 9 组、66 条使用「、」、存在语义误译（Turkey→土耳其、Squash→壁球、Currant→葡萄干等）；Agent 校订后输出结构有效，Q1=429/Q2=35/Q3=0，保护列 0 改动、空译文 0、块内重名 0、术语违规 0、半角标点 0、21/21 锁定示例符合，420/464 行（90.5%）被改写。单 Agent 校订耗时约 21 分 24 秒（439,797 tokens）；试点证明**必须保留 Agent 逐条校订与原有测试/QA 门槛**，不得直接合并模型草稿，模型的主要收益是减少从零起草。
+- 相关计划（DK/FI/NO/SE/NL）的脚本、文件列表和任务 2 已按此流程重写；远端开工包 `handoff/next-datasets` 包含更新后的计划与 `scripts/local_mt/`。

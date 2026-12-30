@@ -26,6 +26,14 @@
 - 所有新分支均只指向 `main` 当前提交，**尚未提交任何内容，也未 push 到远端**；当前 `repo` 仍停留在已有分支 `fix/q2-translation-fixes`，切换每库分支时勿丢失该分支工作。
 - 计划文档均位于本地被 `.gitignore` 忽略的 `docs/superpowers/plans/`。
 
+## 本地翻译模型接入（2026-12-30 试点通过）
+
+- 本机部署 `Hy-MT2-1.8B`（`F:/Models/Hy-MT2-1.8B`，Apache-2.0）；用法与批量工具见 `scripts/local_mt/README.md`，运行工具：`prepare_requests.js`、`hy_mt2_batch.py`、`apply_drafts.js`。
+- 模型是纯文本翻译器，不输出 Q1/Q2/Q3/note，且北欧语言（da/fi/nb/sv）不在官方支持语言列表内；DK/FI/NO/SE 必须以 `food_name_en` 作为模型输入（四库英文名覆盖率均为 100%），再由 Agent 对照本地语言原文逐条校订并定级。
+- **DK-chunk-01 试点（464 条）**：模型耗时 61.57 s、覆盖 100%；原始草稿术语违规 35.6%、重名 9 组；Agent 校订后 Q1=429/Q2=35/Q3=0，0 术语违规/0 重名/0 半角标点，但 420/464（90.5%）行被改写。结论：模型只能作为初稿生成器，不能直接合并；计划已改为「先生成草稿 → Agent 逐条校订 → 原校验」。
+- 丹麦、芬兰、挪威、瑞典计划已更新任务 2 与本地模型章节；NL 计划补充了取得数据后的本地模型说明（官方支持荷兰语，但同样需校订）。
+- 已推送 `handoff/next-datasets` 分支作为远端开工包（计划、切片、说明、工具；不含原始大快照）；完成后的分支 push 策略由负责人决定。
+
 ## 阻塞项
 
 - **NL / NEVO**：`www.rivm.nl` / `nevo-online.rivm.nl` 在当前环境不可达（直连超时、代理 TLS 失败；Google Translate 代理无法提交条款表单 POST）。需在可访问 RIVM 的网络中通过官方下载表单取得 NEVO-online 2025/9.0 zip，保存到 `sources/NL/` 后再执行 `2026-12-27-nl-nevo.md` 的任务 0 及后续任务。不得使用非官方镜像替代。
