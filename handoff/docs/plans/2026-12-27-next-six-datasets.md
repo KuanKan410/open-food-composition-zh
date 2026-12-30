@@ -33,6 +33,7 @@
 - **DK-chunk-01 试点（464 条）**：模型耗时 61.57 s、覆盖 100%；原始草稿术语违规 35.6%、重名 9 组；Agent 校订后 Q1=429/Q2=35/Q3=0，0 术语违规/0 重名/0 半角标点，但 420/464（90.5%）行被改写。结论：模型只能作为初稿生成器，不能直接合并；计划已改为「先生成草稿 → Agent 逐条校订 → 原校验」。
 - 丹麦、芬兰、挪威、瑞典计划已更新任务 2 与本地模型章节；NL 计划补充了取得数据后的本地模型说明（官方支持荷兰语，但同样需校订）。
 - **DK 远端完成**：`origin/feat/dk-fcdb` 已有完整 DK 提交（`8b5d5f6..df8aeb5`，待合并 `main`），后续无需再分派 DK 任务；本次 DK 试点用于验证本地方案，其余 FI/NO/SE/NL 仍待执行。
+- **本地模型辅助审计流程（任务 3.5）**：合并后先跑结构/术语/Q2 确定性测试；再用 `scripts/local_mt/prepare_audit.js` 生成正向（en→zh）与回译（zh→en）请求，`hy_mt2_batch.py` 批量推理，`score_audit.js` 输出 `audit-candidates.csv`；Agent 复核全部 high 与抽样 medium/Q2，对照本地语言/英文/组名/学名写入 `AUDIT_REVIEW.csv`，确认后才回写 chunks/out 并重新 merge/build/verify。模型只做疑点排序，不能自动判定错译，也不检查 Q1/Q2/note/许可/营养数据。
 - 已推送 `handoff/next-datasets` 分支作为远端开工包（计划、切片、说明、工具；不含原始大快照）；完成后的分支 push 策略由负责人决定。
 
 ## 阻塞项

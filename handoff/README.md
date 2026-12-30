@@ -69,6 +69,10 @@ mkdir -p ../sources/DK/chunks/out
 - DK-chunk-01 试点（464 条）：模型 61.6 s、覆盖 100%；原始草稿术语违规 35.6%、重名 9 组；Agent 校订后 Q1=429/Q2=35/Q3=0、0 术语违规/0 重名、420/464（90.5%）行被改写；单 Agent 校订约 21 分钟（439,797 tokens）。计划已按此重写任务 2。
 - 模型只存在于本机 `F:`；远端电脑不能直接加载。远端 Agent 需要本机先批量生成草稿（由本机把 `mt_drafts` 提交/同步到对应分支），或后续新增内网 HTTP 服务；当前推荐本机跑批、Agent 校订。
 
+### 本地模型辅助审计（合并后，任务 3.5）
+
+计划中每个待翻译库在合并后都有任务 3.5：先跑确定性测试，再用 `scripts/local_mt/prepare_audit.js` 生成正向(en→zh)/回译(zh→en)请求，`hy_mt2_batch.py` 批量推理，`score_audit.js` 输出 `audit-candidates.csv`；Agent 复核全部 high + 抽样 medium + Q2/Q3，对照本地语言/英文/组名/学名写入 `AUDIT_REVIEW.csv`。模型分数只用于排序，**不能自动判错或改数据**，也不检查 Q1/Q2/note/许可/营养数值；确认后才回写 chunks/out 并重新 merge/build/verify。用法见 `scripts/local_mt/README.md`。
+
 ## 各库切片速查
 
 | 库 | `food_id` 规则 | 主翻译列 | 切片行数 |

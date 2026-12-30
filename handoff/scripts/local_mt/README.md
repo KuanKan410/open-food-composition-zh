@@ -34,6 +34,34 @@ node scripts/local_mt/apply_drafts.js \
 
 `hy_mt2_batch.py` 还支持 `--limit N`（先跑前 N 条）、`--model-dir`、`--quiet`；输入每行 `{"seq","food_id","source_text"}`，输出每行保留 `seq`/`food_id` 并附 `draft_zh`（失败时 `error`）。`--resume` 会跳过输出文件中已存在的 `seq`。
 
+## 本地模型辅助审计（合并后执行，输入不改）
+
+审计是**辅助筛查**，不替代结构/术语/重名/Q2 台账等确定性校验，也不能单独判断 Q1/Q2/Q3、note、许可等；模型自身会误译，低分只表示“值得复核”，不是错译结论。北欧库仍以 `food_name_en` 作为模型对照语言。
+
+```bash
+# 1) 合并后的 foods_zh + 切片/英文名 CSV -> 正向(en->zh)与回译(zh->en)请求
+node scripts/local_mt/prepare_audit.js \
+  sources/<SRC>/translation/foods_zh.csv \
+  sources/<SRC>/chunks \
+  sources/<SRC>/translation/audit/mt_audit food_name_en
+
+# 2) 模型正向/回译（单进程；全量约 8 分钟/1390 条）
+F:/pdinfra/.venv-cuda/Scripts/python.exe scripts/local_mt/hy_mt2_batch.py \
+  --input sources/<SRC>/translation/audit/mt_audit/forward.requests.jsonl \
+  --output sources/<SRC>/translation/audit/mt_audit/forward.drafts.jsonl --resume
+F:/pdinfra/.venv-cuda/Scripts/python.exe scripts/local_mt/hy_mt2_batch.py \
+  --input sources/<SRC>/translation/audit/mt_audit/back.requests.jsonl \
+  --output sources/<SRC>/translation/audit/mt_audit/back.drafts.jsonl \
+  --prompt-lang zh --target 英语 --resume
+
+# 3) 计算相似度并输出复核候选清单（UTF-8 BOM + CRLF）
+node scripts/local_mt/score_audit.js sources/<SRC>/translation/audit/mt_audit
+```
+
+输出 `audit-candidates.csv`（`priority,food_id,food_name_en,food_name_zh,quality_grade,forward_zh,back_en,fwd_sim,back_sim,score,issue_hint`）与 `audit-stats.json`。优先级规则（仅用于排序复核）：正向+回译都低分或回译极低为 `high`，任一低分为 `medium`，其余 `low`。Agent 至少复核全部 `high` + 抽样 `medium`（并覆盖 Q2/Q3），对照丹麦语/芬兰语/挪威语/瑞典语原名、英文名、同义词、组名、学名逐条裁决；确认的错译回写 `chunks/out` 后重新 merge/build/verify，并记录 `AUDIT_REVIEW.csv`（`food_id,issue_type,severity,evidence,decision,proposed_zh,reviewer`）和审计统计到 QA。不得根据模型分数自动改数据。
+
+抽样校准（远端 DK `df8aeb5` 148 条，115 Q1+33 Q2）：正向 148 条 25.96 s，回译 23.47 s；正向中文 bigram 相似度均值 0.35（106/148 <0.5），回译 token Jaccard 均值 0.48（80/148 <0.5）；误报较多，但能发现如 `208-FCDB-1158`、`208-FCDB-406`、`208-FCDB-95`、`208-FCDB-221`、`208-FCDB-514` 等可疑条目。
+
 ## 试点结果（DK-chunk-01，464 条；2026-12-30 通过）
 
 - **模型草稿阶段**：覆盖 464/464（100%）；加载 4.06 s，总计 61.57 s（0.133 s/条）。

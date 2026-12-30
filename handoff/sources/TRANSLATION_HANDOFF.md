@@ -277,3 +277,16 @@ node scripts/ch/verify_dataset.js
 - **草稿不是最终译文**：模型只输出纯文本 `food_name_zh`，不产出 `quality_grade`、`note`，也不保证术语、全角标点、重名、品牌保留或语义准确。草稿保留在 `sources/<SRC>/translation/mt_drafts/`；Agent 按 `TERMINOLOGY.md` 逐条校订后再写入 `chunks/out/`，并判断 Q1/Q2/Q3/note。
 - **DK-chunk-01 试点（464 条）**：模型 61.57 s（0.133 s/条）、覆盖 100%；原始草稿锁定术语违规 165/464（35.6%）、草稿重名 9 组、66 条使用「、」、存在语义误译（Turkey→土耳其、Squash→壁球、Currant→葡萄干等）；Agent 校订后输出结构有效，Q1=429/Q2=35/Q3=0，保护列 0 改动、空译文 0、块内重名 0、术语违规 0、半角标点 0、21/21 锁定示例符合，420/464 行（90.5%）被改写。单 Agent 校订耗时约 21 分 24 秒（439,797 tokens）；试点证明**必须保留 Agent 逐条校订与原有测试/QA 门槛**，不得直接合并模型草稿，模型的主要收益是减少从零起草。
 - 相关计划（DK/FI/NO/SE/NL）的脚本、文件列表和任务 2 已按此流程重写；远端开工包 `handoff/next-datasets` 包含更新后的计划与 `scripts/local_mt/`。
+
+### 9.1 本地模型辅助审计（合并后，任务 3.5）
+
+1. 先跑确定性校验（`food_names.test.js`、术语/重名/Q2 台账、最终 `verify_dataset.js` 等）；模型审计只做语义疑点排序，不能替代这些检查。
+2. 生成请求与运行模型（北欧库仍用 `food_name_en`，NL 用英文列或 `food_name_nl`）：
+   ```bash
+   node scripts/local_mt/prepare_audit.js sources/<SRC>/translation/foods_zh.csv sources/<SRC>/chunks sources/<SRC>/translation/audit/mt_audit food_name_en
+   # 单进程运行 forward(en->zh) 与 back(zh->en，--prompt-lang zh --target 英语)，详见 scripts/local_mt/README.md
+   node scripts/local_mt/score_audit.js sources/<SRC>/translation/audit/mt_audit
+   ```
+3. `audit-candidates.csv` 按 `priority=high/medium/low` 排序；Agent 复核全部 `high` + 抽样 `medium` + 全部 Q2/Q3，对照本地语言原文、英文名、同义词、组名、学名和 `TERMINOLOGY.md`，写入 `AUDIT_REVIEW.csv`（`food_id,issue_type,severity,evidence,decision,proposed_zh,reviewer`）。
+4. 模型分数仅作排序，**不得自动判错或自动改数据**；确认后的修译回写 `chunks/out`，重新 merge/build/verify，并把候选数、复核数、确认错误数、误报率写入 QA。模型不能判断 Q1/Q2/Q3/note/许可/营养数据。
+5. 抽样校准（DK `df8aeb5` 148 条：115 Q1+33 Q2）：正向 25.96 s、回译 23.47 s；正向中文 bigram 均值 0.35（106/148<0.5），回译 token Jaccard 均值 0.48（80/148<0.5）；误报较多但能筛出 `208-FCDB-1158/406/95/221/514` 等可疑条目。
