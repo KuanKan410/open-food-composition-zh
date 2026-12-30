@@ -27,6 +27,8 @@
 | Sweden — Livsmedelsdatabasen | `origin/feat/se-slv` | 2,606 | `SE-chunk-01..06`（6 块） | `docs/plans/2026-12-27-se-slv.md` |
 | Netherlands — NEVO 2025/9.0 | `origin/feat/nl-nevo` | 待下载 | 未生成（RIVM 网络阻塞） | `docs/plans/2026-12-27-nl-nevo.md`（从任务 0 开始） |
 
+**状态更新（2026-12-30）**：`origin/feat/dk-fcdb` 已有完整 DK 提交（`8b5d5f6..df8aeb5`，尚未合并 `main`），不再需要分派 DK 翻译；本包中的 DK 资料保留作参考与试点证据。约 21 分钟校订试点见 `reference/DK_LOCAL_MT_PILOT.md`；其余 FI/NO/SE/NL 仍待执行，计划已改为本地模型草稿 + Agent 校订。
+
 说明：原计划中写的“不 push”是最初本地执行约束；本次 handoff 只负责发资料，完成后是否 push 由主会话/负责人另行指定。CA 已完成（`main` 中 `CanadianNutrientFile（2026）/`），`2026-12-27-ca-cnf.md` 可供实现参考。
 
 ## 远端电脑开工步骤
